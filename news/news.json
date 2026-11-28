@@ -1,5 +1,46 @@
 [
   {
+    "id": 100,
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
+    "summary": "**International Tribunal Rejects Argentina’s Bid to Halt UK Oil Drilling Near the Falkland Islands**",
+    "content": "**International Tribunal Rejects Argentina’s Bid to Halt UK Oil Drilling Near the Falkland Islands**\n\nThe International Tribunal for the Law of the Sea (ITLOS) has dismissed Argentina’s request for an injunction against a United Kingdom‑led oil‑exploration effort in the waters surrounding the Falkland Islands, clearing the way for the project, known as the Sea Lion venture, to proceed.\n\nArgentina filed the case after the UK consortium behind Sea Lion began offshore drilling near the islands, arguing that the activity infringed on Argentine sovereign claims and posed a risk of irreversible environmental damage. The tribunal, after holding hearings, issued a decision that rejected the Argentine request in its entirety. The ruling was reported by Reuters, Deutsche Welle, UN News, CNN, the BBC and other outlets.\n\nIn reaching its judgment, ITLOS examined the legal framework of the United Nations Convention on the Law of the Sea (UNCLOS) and considered the status of the 18 offshore drilling sites cited by Argentina. While the tribunal’s detailed reasoning has not been made public, the consensus among the reporting agencies indicates that it found insufficient legal grounds to grant the relief sought by Buenos Aires. Consequently, the UK consortium may continue its drilling operations in the contested maritime zone.\n\nThe dispute over the Falkland Islands—known in Argentina as the Malvinas—has persisted for decades. The islands have been under British administration since 1833, but Argentina continues to assert sovereignty, both diplomatically and through international legal avenues. The latest legal confrontation underscores how natural‑resource interests intersect with territorial claims.\n\nFor the United Kingdom, the decision removes a major legal obstacle, allowing a project that could augment its energy portfolio and stimulate economic activity in the South Atlantic. Argentina, meanwhile, faces a narrowed set of legal options. The government may appeal the ruling to a higher international judicial body and could also pursue renewed diplomatic negotiations to address its concerns over sovereignty and environmental protection.\n\nObservers note that the outcome may influence future disputes involving offshore resource extraction in contested waters, offering a precedent for how international courts balance sovereign claims against commercial interests under UNCLOS.\n\nIn sum, the ITLOS ruling affirms the United Kingdom’s right to continue oil exploration near the Falkland Islands while closing Argentina’s immediate legal pathway to halt the Sea Lion project. The decision adds a new chapter to a long‑standing sovereignty dispute and will shape the diplomatic and legal strategies of both nations in the months ahead.",
+    "category": "🌍 World",
+    "image": "assets/images/news_100.jpg",
+    "date": "2026-11-28",
+    "time": "18:47",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "An international tribunal rejected Argentina's request to stop oil drilling near the Falkland Islands.",
+      "The request was aimed at halting a UK‑led oil exploration project often referred to as the Sea Lion project.",
+      "The decision was reported by multiple news agencies (Reuters, DW, UN News, Yahoo News New Zealand, NewsCord, The Independent, CNN, CBS News, Brazil Energy Insight, BBC).",
+      "All sources agree that the tribunal’s ruling was a rejection of Argentina’s bid.",
+      "The tribunal involved is an international court that adjudicates disputes under the United Nations Convention on the Law of the Sea (ITLOS).",
+      "The oil project is located in the maritime area surrounding the Falkland Islands (also called the Malvinas).",
+      "NewsCord mentions that the tribunal compared 18 offshore drilling outlets in its decision."
+    ],
+    "timeline": [
+      {
+        "event": "Argentina filed a request with the international tribunal to halt UK oil drilling near the Falkland Islands",
+        "date": "not specified"
+      },
+      {
+        "event": "Tribunal hearings on the case",
+        "date": "not specified"
+      },
+      {
+        "event": "Tribunal issued its decision rejecting Argentina's bid",
+        "date": "not specified"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=100",
+    "featured": true
+  },
+  {
     "id": 99,
     "title": "Pensions and benefits services still down after 'cyber incident'",
     "summary": "**UK Department for Work and Pensions Takes Universal Credit and State‑Pension Platforms Offline After “Serious Cyber Incident”**",
@@ -40,7 +81,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=99",
-    "featured": true
+    "featured": false
   },
   {
     "id": 98,

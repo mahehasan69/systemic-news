@@ -1,5 +1,47 @@
 [
   {
+    "id": 101,
+    "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+    "summary": "**Cyber‑attack knocks DWP’s pension and benefits portals offline, affecting millions**",
+    "content": "**Cyber‑attack knocks DWP’s pension and benefits portals offline, affecting millions**\n\nLondon – The Department for Work and Pensions (DWP) confirmed that a deliberate cyber‑attack forced the shutdown of its online pension and benefits services, leaving millions of UK residents unable to access state‑provided welfare information. The outage, reported by the BBC, The Guardian, The Independent, The Times, DW, the Associated Press and Yahoo, is being described as one of the most significant disruptions to the country’s social‑security infrastructure in recent years.\n\n**Incident and immediate response**\n\nThe DWP detected the intrusion in early 2024 and, to contain the breach, moved its digital platforms offline. While the exact moment of detection has not been disclosed, the department’s statement confirmed that the attack was targeted, prompting an immediate closure of the portals used to manage state pensions, claim benefits and update personal details.\n\nSince the shutdown, users attempting to log in encounter error messages, forcing many to resort to slower, offline channels. The department has not provided a definitive timetable for full restoration, and the outage persisted across multiple reporting periods.\n\n**Investigation and possible motives**\n\nA formal investigation has been launched to identify the perpetrators, assess any data compromise and determine whether a hostile state actor was involved. The Telegraph and The Times have suggested the possibility of state‑sponsored involvement, describing the incident as a “targeted attack.” The BBC and The Guardian noted that the motive remains unclear, underscoring the uncertainty surrounding the threat actor’s objectives.\n\n**Impact on citizens and the welfare system**\n\nThe DWP’s online platforms are a cornerstone of the United Kingdom’s welfare system, handling transactions for state pensions, Universal Credit, disability benefits and other entitlements. By taking these services offline, the department has effectively halted the primary avenue through which millions of citizens interact with the state for financial support. The disruption raises concerns that benefit payments and pension updates could be delayed, potentially affecting household finances during an already uncertain economic period.\n\n**Broader context and policy implications**\n\nThe attack arrives amid a global rise in cyber‑espionage and state‑sponsored assaults on critical infrastructure. In the UK, the incident adds to growing concerns about the resilience of public‑sector digital services and has prompted calls for stronger defensive measures and clearer accountability. If a hostile state is confirmed as the source, the breach could prompt a reassessment of existing safeguards and encourage tighter intelligence sharing between government agencies.\n\n**DWP’s multi‑phase response**\n\nThe department outlined a three‑stage response plan:\n\n1. **Forensic investigation** – Specialists will trace the attack’s origin, evaluate any data loss and assess the likelihood of state involvement.  \n2. **Technical restoration** – Teams are working to bring the pension and benefits portals back online, though progress remains limited.  \n3. **Policy review** – Findings are expected to inform future security measures and may lead to reforms in how public‑sector digital services are protected.\n\n**Looking ahead**\n\nThe cyber‑attack serves as a stark reminder that essential public services are increasingly vulnerable to sophisticated digital threats. As the investigation proceeds, the incident is likely to shape the United Kingdom’s cyber‑defence strategy, influencing both immediate remediation efforts and longer‑term strategic planning. For the millions who rely on the DWP’s online systems, the priority remains the swift and secure restoration of access, while policymakers grapple with the broader implications for national security and public trust.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_101.jpg",
+    "date": "2026-11-29",
+    "time": "00:23",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The Department for Work and Pensions (DWP) publicly confirmed a cyber‑attack on its systems.",
+      "Pension and benefits online services were taken offline as a result.",
+      "The incident affected UK welfare and pension services.",
+      "Multiple UK news outlets (BBC, The Guardian, DW, AP, The Independent, Yahoo, The Times) reported the outage."
+    ],
+    "timeline": [
+      {
+        "event": "Cyber‑attack detected and DWP announces systems offline",
+        "date": "unknown (reported early 2024)"
+      },
+      {
+        "event": "Media outlets publish reports confirming outage",
+        "date": "unknown (same reporting period)"
+      },
+      {
+        "event": "DWP announces investigation into possible state involvement",
+        "date": "unknown"
+      },
+      {
+        "event": "Restoration efforts begin (services still down in later reports)",
+        "date": "unknown"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=101",
+    "featured": true
+  },
+  {
     "id": 100,
     "title": "Argentina's bid to stop Falklands oil drilling rejected",
     "summary": "**International Tribunal Rejects Argentina’s Bid to Halt UK Oil Drilling Near the Falkland Islands**",
@@ -38,7 +80,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=100",
-    "featured": true
+    "featured": false
   },
   {
     "id": 99,

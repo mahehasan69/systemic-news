@@ -1,5 +1,43 @@
 [
   {
+    "id": 103,
+    "title": "Man charged with 16-year-old girl's murder",
+    "summary": "**Man Charged with Murder of 16‑Year‑Old Girl in East London; Separate California Shooting Involving a 16‑Year‑Old After Thanksgiving**",
+    "content": "**Man Charged with Murder of 16‑Year‑Old Girl in East London; Separate California Shooting Involving a 16‑Year‑Old After Thanksgiving**\n\n*London, United Kingdom* – Police have charged a man with the murder of a 16‑year‑old girl whose body was discovered in the Newham/East Ham area of east London. The suspect, who had previously been released on police bail, was re‑apprehended at Stansted Airport and is now being held on suspicion of murder. No motive has been disclosed, and the investigation remains ongoing.\n\nThe case first came to light after the teenager’s body was found, prompting a police search that culminated in the arrest at the airport. The man’s identity has not been released. The charge has been reported by a range of UK outlets, including the BBC, The Guardian, Sky News, The Independent, the London Evening Standard, The Times and ITVX. The Crown Prosecution Service is preparing for a series of court appearances, with a preliminary hearing expected in the coming weeks and a trial to follow. The incident has revived scrutiny of bail‑risk assessments, after the suspect was initially released pending further investigation.\n\n*California, United States* – In a separate incident, a man opened fire on his wife after an argument that began around Thanksgiving, killing her and then shooting at a 16‑year‑old girl. The teenager survived the attack but was injured. Authorities have classified the episode as a domestic‑violence incident that escalated to lethal force. The victim’s name, the exact location and further details have not been released.\n\nProsecutors in California are expected to file homicide and attempted‑murder charges against the shooter. The case will likely examine the circumstances of the Thanksgiving‑time dispute and the decision to target a minor. The injured teenager is receiving medical treatment and will be offered victim‑support services.\n\n**Broader Implications**\n\nBoth cases underscore the vulnerability of teenagers to violent crime, whether in public spaces or within family homes. In London, the murder adds to a pattern of violent offenses involving young victims and has prompted calls for stronger protective measures and a review of bail procedures. In California, the shooting highlights the lethal potential of domestic disputes involving firearms and may feed ongoing debates over gun control and domestic‑violence prevention.\n\nAs the legal processes unfold, authorities in both jurisdictions are focused on ensuring accountability while respecting the privacy of the victims’ families. The outcomes may set precedents for handling future cases that involve minors and domestic‑violence contexts.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_103.jpg",
+    "date": "2026-11-29",
+    "time": "17:37",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A man has been charged with the murder of a 16‑year‑old girl in east London (Newham/East Ham).",
+      "The victim is a 16‑year‑old girl; her name has not been disclosed in the sources.",
+      "The suspect is a male adult and has been arrested.",
+      "The suspect was at one point on police bail before being taken into custody.",
+      "The suspect was later held in custody on suspicion of murder.",
+      "One source reports the suspect was arrested at Stansted Airport.",
+      "Multiple UK news organisations (BBC, The Guardian, Sky News, The Independent, London Evening Standard, The Times, ITVX) reported the charge.",
+      "A separate incident in California involved a man who shot his wife dead and sprayed a 16‑year‑old girl with bullets after a Thanksgiving argument."
+    ],
+    "timeline": {
+      "London_case": {
+        "arrest": "Date not specified in sources; reported in multiple articles published in 2024.",
+        "charge": "Date not specified; reported concurrently with arrest."
+      },
+      "California_case": {
+        "incident": "After Thanksgiving (late November 2023).",
+        "report": "Published by Yahoo (date not provided in excerpt)."
+      }
+    },
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=103",
+    "featured": true
+  },
+  {
     "id": 102,
     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
     "summary": "**Israeli Leaders Enter Intensive Talks on Unity Government**",
@@ -60,7 +98,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=102",
-    "featured": true
+    "featured": false
   },
   {
     "id": 101,

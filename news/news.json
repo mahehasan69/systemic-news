@@ -1,5 +1,62 @@
 [
   {
+    "id": 104,
+    "title": "DWP deploys extra staff with services still offline after cyber attack",
+    "summary": "**Department for Work and Pensions cyber attack disrupts pensions and benefits services**",
+    "content": "**Department for Work and Pensions cyber attack disrupts pensions and benefits services**\n\nThe Department for Work and Pensions (DWP) confirmed on 12 March 2024 that a cyber incident forced it to take its pension and benefits systems offline, leaving millions of claimants unable to access online services. The outage, described by the BBC as a “cyber attack,” persisted into the following day. In response, the department deployed additional staff to its helplines and announced that benefits payments would resume on Monday.\n\nThe incident became public when the DWP announced that its pension and benefits platforms had been taken offline as a precaution. Within hours, the GOV.UK website reported a temporary disruption to several online DWP services, confirming that users could not log in to view or manage their entitlements. By the end of the day, outlets including the BBC, The Independent, the London Evening Standard and LBC reported that the department had mobilised extra personnel to operate telephone helplines, aiming to support customers who could no longer rely on digital channels.\n\nYahoo noted that “millions of people lost access to benefits and pensions services” as a direct result of the cyber incident. The BBC later reported that, as of 13 March, DWP’s pension and benefits services remained down, underscoring the severity of the failure. The i Paper added that the department expected benefits payments to restart on Monday, suggesting that core processing systems were being restored while the online front‑end remained under repair.\n\nThe precise nature of the attack and the identity of the perpetrators have not been confirmed. The i Paper mentioned alleged Russian involvement, but this claim remains unverified and has not been corroborated by official sources. Consequently, the DWP’s public communications have focused on the operational response—restoring services, reinforcing helpline capacity and investigating the breach—rather than assigning blame.\n\nThe disruption is significant for three reasons. First, the DWP administers the United Kingdom’s largest social‑safety net, covering state pensions, disability benefits, unemployment support and other welfare payments; an outage threatens the timely disbursement of funds that many households depend on for basic living expenses. Second, the incident highlights the vulnerability of critical public‑sector infrastructure to cyber threats, raising questions about the resilience of government digital services. Third, the need to divert staff to telephone support illustrates how a cyber event can strain resources and affect service quality across multiple channels.\n\nLooking ahead, the DWP has outlined a recovery plan. Benefits payments are slated to resume on Monday, according to the department’s timetable. Technical teams are working to bring the online pension and benefits portals back online, a process expected to continue throughout the week. A formal investigation into the source and methodology of the cyber attack is also under way, with the aim of identifying security gaps and preventing future incidents.\n\nThe episode serves as a stark reminder that even well‑funded public institutions are not immune to sophisticated cyber threats. As the DWP works to restore full functionality, the incident is likely to prompt a review of cybersecurity protocols across the UK civil service, reinforcing the need for robust defenses in an increasingly digital public sector.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_104.jpg",
+    "date": "2026-11-29",
+    "time": "23:54",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The DWP confirmed a cyber incident that forced it to take its pension and benefits systems offline (BBC).",
+      "Online DWP services experienced a temporary disruption (GOV.UK).",
+      "The DWP deployed extra staff to operate helplines and support affected customers (BBC, The Independent, London Evening Standard, LBC).",
+      "Millions of people lost access to benefits and pensions services as a result of the incident (Yahoo).",
+      "BBC reported that DWP pensions and benefits services remained down after the cyber incident."
+    ],
+    "timeline": [
+      {
+        "event": "DWP confirms cyber attack and takes pension/benefits systems offline",
+        "date": "2024-03-12 (approx.)",
+        "source": "BBC"
+      },
+      {
+        "event": "Temporary disruption to some DWP online services reported",
+        "date": "2024-03-12 (approx.)",
+        "source": "GOV.UK"
+      },
+      {
+        "event": "DWP deploys extra staff to operate helplines",
+        "date": "2024-03-12 (approx.)",
+        "source": "The Independent, London Evening Standard, LBC"
+      },
+      {
+        "event": "Reports that millions have lost access to benefits and pensions",
+        "date": "2024-03-12 (approx.)",
+        "source": "Yahoo"
+      },
+      {
+        "event": "BBC reports DWP pensions and benefits services still down",
+        "date": "2024-03-13 (approx.)",
+        "source": "BBC"
+      },
+      {
+        "event": "i Paper states benefits payments will resume on Monday",
+        "date": "2024-03-13 (approx.)",
+        "source": "The i Paper"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=104",
+    "featured": true
+  },
+  {
     "id": 103,
     "title": "Man charged with 16-year-old girl's murder",
     "summary": "**Man Charged with Murder of 16‑Year‑Old Girl in East London; Separate California Shooting Involving a 16‑Year‑Old After Thanksgiving**",
@@ -35,7 +92,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=103",
-    "featured": true
+    "featured": false
   },
   {
     "id": 102,

@@ -1,5 +1,68 @@
 [
   {
+    "id": 102,
+    "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+    "summary": "**Israeli Leaders Enter Intensive Talks on Unity Government**",
+    "content": "**Israeli Leaders Enter Intensive Talks on Unity Government**\n\nJerusalem – Prime Minister Benjamin Netanyahu and opposition leader Benny Eisenkot agreed on Sunday to begin coalition negotiations aimed at forming a unity government that could end the parliamentary deadlock created by Israel’s recent inconclusive election.\n\nThe election failed to produce a clear majority for any party, leaving the country without a stable governing coalition and forcing the caretaker administration to seek a compromise. In response, Netanyahu, who continues to serve as caretaker prime minister, extended an invitation to Eisenkot to discuss a joint administration. Sources say the proposal includes a rotating premiership, with the possibility that Eisenkot would assume the prime‑ministerial post first and hand it back to Netanyahu later in the term.\n\nEisenkot has accepted the invitation and expressed cautious optimism, describing the talks as moving “closer to leading Israel.” The first meeting, confirmed by European and French‑language news outlets, is scheduled for Sunday. Delegates are expected to negotiate the overall structure of the unity government, the division of ministerial portfolios, and the mechanics of the rotation.\n\nA power‑sharing arrangement would have immediate domestic implications. The current stalemate has stalled policy implementation, delayed budget approvals and heightened political uncertainty. A functional coalition could restore legislative activity, enable the passage of critical legislation and provide clearer direction on security and economic issues.\n\nInternational observers share the same concern. Israel’s allies and regional partners have warned that prolonged deadlock could disrupt diplomatic initiatives and security coordination. A unified executive would signal stability, reassuring foreign governments and markets.\n\nRotating premierships are rare in Israel’s parliamentary system, having been employed only in exceptional circumstances. The present impasse has pushed leaders to consider such an unconventional solution. Netanyahu’s willingness to relinquish the top post, even temporarily, reflects pressure from his own party and the broader electorate to deliver a functioning government.\n\nThe Sunday meeting marks the first step in a series of negotiations that will determine the final shape of the coalition. Both camps have indicated that further talks will be needed to finalize the power‑sharing formula, set the rotation timetable and allocate key ministries such as defense, finance and foreign affairs. Analysts say the success of the talks will hinge on the rivals’ ability to compromise on policy priorities and present a cohesive front to the public and Israel’s strategic partners.\n\nIf the negotiations produce a unity government with a rotating premiership, Israel could move swiftly from a period of uncertainty to a more stable and decisive administration, setting a precedent for collaborative governance in a highly polarized political environment. The outcome of Sunday’s talks will be closely watched both at home and abroad.",
+    "category": "🌍 World",
+    "image": "assets/images/news_102.jpg",
+    "date": "2026-11-29",
+    "time": "08:33",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Israeli political leaders are holding talks to resolve a deadlocked election (BBC, The Guardian, NYT, Yahoo, Independent, Bloomberg, Barron's, Euronews, Le Monde, Yahoo).",
+      "Benny Eisenkot has been invited by Benjamin Netanyahu to discuss a unity government (The Guardian).",
+      "Netanyahu has offered Eisenkot a leading role in a proposed unity government, including a rotating premiership or Eisenkot becoming prime minister first (NYT, Yahoo, Independent, Yahoo).",
+      "The two leaders have agreed to meet for coalition talks on a Sunday (Euronews, Le Monde).",
+      "Eisenkot is reported to be edging closer to leading Israel as talks progress (Bloomberg)."
+    ],
+    "timeline": [
+      {
+        "event": "Election results produce a deadlock in forming a government.",
+        "source": "Multiple articles"
+      },
+      {
+        "event": "Caretaker prime minister proposes a unity government.",
+        "source": "The Guardian"
+      },
+      {
+        "event": "Eisenkot invites Netanyahu to talks.",
+        "source": "The Guardian"
+      },
+      {
+        "event": "Netanyahu, under pressure, offers Eisenkot a leading role (rotating premiership or first‑term PM).",
+        "source": [
+          "NYT",
+          "Yahoo",
+          "Independent",
+          "Yahoo"
+        ]
+      },
+      {
+        "event": "Eisenkot reported to be edging closer to leading Israel as talks progress.",
+        "source": "Bloomberg"
+      },
+      {
+        "event": "Both leaders agree to meet for coalition talks on a Sunday.",
+        "source": [
+          "Euronews",
+          "Le Monde"
+        ]
+      },
+      {
+        "event": "Leadership rivals scheduled to meet for coalition talks.",
+        "source": "Barron's"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=102",
+    "featured": true
+  },
+  {
     "id": 101,
     "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
     "summary": "**Cyber‑attack knocks DWP’s pension and benefits portals offline, affecting millions**",
@@ -39,7 +102,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=101",
-    "featured": true
+    "featured": false
   },
   {
     "id": 100,

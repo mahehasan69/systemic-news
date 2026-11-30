@@ -1,5 +1,39 @@
 [
   {
+    "id": 105,
+    "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+    "summary": "**Vox Poised to Break Half‑Century Political Barrier in Spain**",
+    "content": "**Vox Poised to Break Half‑Century Political Barrier in Spain**\n\nSpain’s far‑right Vox party is on the cusp of a historic breakthrough that could see it join the next government—the first time a party with such a profile has held cabinet posts since the Franco era, more than five decades ago.\n\nThe possibility hinges on the outcome of the upcoming Spanish general election, which analysts describe as a turning point that could elevate Vox from opposition to king‑maker. If the party’s vote share translates into a sufficient number of parliamentary seats, it could be invited to participate in a governing coalition, marking the first far‑right presence in a Spanish cabinet in roughly 51 years.\n\nVox, led by Santiago Abascal, has surged amid a broader shift in voter sentiment toward the right. Media outlets across Europe and the United States—including the BBC, Al Jazeera, The Guardian and Reuters—report that the party’s growing appeal is linked to perceived dissatisfaction with the eight‑year rule of Prime Minister Pedro Sánchez. This appetite for change appears to be reshaping Spain’s political landscape and positioning Vox as a potential decisive force in post‑election negotiations.\n\nShould Vox enter government, analysts say the implications could be far‑reaching. A far‑right coalition partner may prompt a re‑orientation of Spain’s domestic agenda, influencing policies on immigration, regional autonomy and social issues. On the international stage, Vox’s inclusion could also affect Spain’s foreign‑policy stance, depending on the terms of any coalition agreement. While the precise policy shifts remain uncertain, the historical significance of a far‑right party joining the executive branch underscores the weight of the upcoming vote.\n\nElection results are expected in the coming days, after which coalition talks will begin. Negotiators will assess whether Vox’s participation aligns with the priorities of larger parties seeking a stable majority. The outcome of those discussions will determine whether Spain’s centre‑right will accommodate the far‑right for the first time since the mid‑20th century.\n\nIn sum, the looming election is more than a routine contest; it is a potential watershed moment for Spanish democracy. The prospect of Vox moving from the periphery to the heart of government reflects deepening ideological currents and a public appetite for new directions after years under Sánchez’s leadership. The composition of the next cabinet will reveal whether Spain embraces this historic shift or opts for a more traditional coalition, shaping the nation’s trajectory for years to come.",
+    "category": "🌍 World",
+    "image": "assets/images/news_105.jpg",
+    "date": "2026-11-30",
+    "time": "07:34",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Vox, Spain's far‑right party, is reported by BBC, Al Jazeera, The Guardian, Reuters, AFR, Yahoo, U.S. News & World Report and other outlets to be within reach of a role in government.",
+      "The potential inclusion of Vox would be the first far‑right government participation in Spain since the Franco era, approximately 51 years ago.",
+      "Santiago Abascal is identified as the leader of Vox in the Reuters article.",
+      "Multiple sources describe the upcoming Spanish election as a turning point that could bring the far‑right into power."
+    ],
+    "timeline": [
+      {
+        "event": "Spanish general election scheduled (date not specified in sources)",
+        "status": "upcoming"
+      },
+      {
+        "event": "Vox positioned as potential king‑maker after election results",
+        "status": "projected"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=105",
+    "featured": true
+  },
+  {
     "id": 104,
     "title": "DWP deploys extra staff with services still offline after cyber attack",
     "summary": "**Department for Work and Pensions cyber attack disrupts pensions and benefits services**",
@@ -54,7 +88,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=104",
-    "featured": true
+    "featured": false
   },
   {
     "id": 103,

@@ -1,5 +1,37 @@
 [
   {
+    "id": 108,
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "summary": "**Tech Giants Urge Immediate Adoption of Post‑Quantum Encryption Amid Rising AI‑Powered Cyber Threats**",
+    "content": "**Tech Giants Urge Immediate Adoption of Post‑Quantum Encryption Amid Rising AI‑Powered Cyber Threats**\n\nLeading technology firms are warning that artificial‑intelligence (AI) tools are creating new, automated attack vectors that could outpace current security measures. In a coordinated series of statements that appeared in outlets such as U.S. News & World Report, the BBC, CNN, The Guardian, CBC, Reuters, NBC News, CNBC, Sky News and Axios, companies including OpenAI, Anthropic and Microsoft urged organizations worldwide to “do not ignore this” and to accelerate the deployment of advanced, post‑quantum encryption solutions.\n\nThe call to action reflects the convergence of two fast‑moving threats. First, AI’s rapid evolution is enabling hackers to scale and refine traditional techniques. Second, the anticipated arrival of practical quantum computers threatens to break many of today’s cryptographic algorithms. Together, these developments have heightened concerns across both the private and public sectors. A recent warning from the National Security Agency (NSA) reinforced the perception that existing safeguards may soon be inadequate, prompting the tech firms’ emphasis on post‑quantum encryption.\n\nU.S. officials have echoed the industry’s alarm. A report in U.S. News & World Report noted that federal agencies are calling for an upgrade of encryption systems to address mounting cybersecurity anxieties. In parallel, The Hill reported that Senator Bernie Sanders is preparing a declaration of a national emergency on AI, a step that could accelerate policy discussions around encryption standards. The alignment of corporate advocacy and governmental attention underscores a growing consensus that the status quo cannot withstand the dual pressures of AI‑enabled attacks and future quantum decryption capabilities.\n\nThe warnings have already affected markets. Cryptocurrency prices fell, according to Dawn, as investors expressed concern that quantum‑related security risks could undermine confidence in digital assets. The decline illustrates how perceived vulnerabilities in cryptographic foundations can ripple through financial markets, raising the stakes for enterprises and individual users alike.\n\nAnalysts expect the heightened focus on encryption to translate into concrete legislative and regulatory actions in the United States. Potential measures include the development of new encryption standards, incentives for enterprises to adopt post‑quantum cryptographic solutions, and possibly mandatory compliance requirements for critical infrastructure. At the same time, businesses across sectors are likely to accelerate internal upgrades, integrating advanced encryption protocols to protect data against AI‑driven exploits and future quantum threats. Ongoing statements from the tech companies are expected to keep pressure on policymakers as the threat landscape evolves.\n\nThe collective message from OpenAI, Anthropic, Microsoft and their peers is clear: the window for proactive defense is narrowing. By urging organizations not to delay, they aim to preempt a scenario in which cyber‑criminals exploit AI and quantum technologies to breach even the most robust defenses. The call to “do not ignore this” serves both as a warning and a catalyst for immediate action, emphasizing that the cost of inaction could far exceed the investment required for advanced encryption.\n\nIn sum, the coordinated push for post‑quantum encryption marks a pivotal moment in cybersecurity. As AI capabilities expand and quantum computing moves closer to practical application, the traditional cryptographic safeguards that underpin modern digital communication are increasingly vulnerable. The combined pressure from industry leaders, federal agencies and emerging legislative initiatives signals that the transition to next‑generation encryption is no longer optional—it is becoming an imperative for the security of data, financial systems and national infrastructure.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_108.jpg",
+    "date": "2026-12-03",
+    "time": "11:12",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Multiple major technology companies have publicly urged organizations to adopt advanced or post‑quantum encryption to protect against emerging AI‑related cyber threats (U.S. News & World Report; BBC; CNN; The Guardian; CBC; Reuters; NBC News; CNBC; Sky News; Axios).",
+      "OpenAI, Anthropic and Microsoft are specifically mentioned as calling for an urgent switch to advanced encryption (The Guardian).",
+      "The United States government has issued a call for upgrading encryption systems in response to mounting cybersecurity fears (U.S. News & World Report).",
+      "Senator Bernie Sanders is reported to be planning to declare a national emergency on AI (The Hill).",
+      "The National Security Agency (NSA) issued a warning that prompted tech firms to recommend post‑quantum encryption (CNBC).",
+      "Crypto market prices fell after U.S. tech companies raised alarms about quantum‑related security risks (Dawn).",
+      "The repeated phrase \"Do not ignore this\" is used by the companies and media outlets to emphasize the urgency of the encryption upgrade (multiple sources)."
+    ],
+    "timeline": {
+      "event_start": null,
+      "event_end": null,
+      "notes": "All articles were published within a short news cycle (exact dates not provided in the excerpts)."
+    },
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=108",
+    "featured": true
+  },
+  {
     "id": 107,
     "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
     "summary": "**Channel 4 Pulls Huw Edwards Documentary Amid Backlash from Victims’ Groups**",
@@ -54,7 +86,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=107",
-    "featured": true
+    "featured": false
   },
   {
     "id": 106,

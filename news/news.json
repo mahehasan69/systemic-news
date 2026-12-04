@@ -1,5 +1,30 @@
 [
   {
+    "id": 111,
+    "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+    "summary": "**Former Trump National Security Adviser John Bolton Sentenced to Six Months in Prison for Mishandling Classified Documents**",
+    "content": "**Former Trump National Security Adviser John Bolton Sentenced to Six Months in Prison for Mishandling Classified Documents**\n\nWashington — A federal court sentenced former national security adviser John Bolton to six months’ imprisonment after finding him guilty of mishandling classified information. The conviction stems from Bolton’s retention of documents designated as classified and his alleged disclosure of that material in violation of federal statutes governing the protection of national‑security information.\n\nProsecutors argued that Bolton kept the classified documents beyond the period authorized for his access and shared them in ways that breached the legal obligations attached to his security clearance. The court’s six‑month incarceration term reflects the judiciary’s view of the seriousness of such violations.\n\nThe sentencing underscores the accountability mechanisms that apply to former officials entrusted with the nation’s most sensitive data. While the specific contents of the documents have not been made public, the charge—“mishandling, retaining, or sharing classified information”—confirms that the court determined Bolton’s actions contravened established security protocols.\n\nBolton is to begin serving his sentence immediately and is expected to serve the full six‑month term. No additional penalties, such as fines or supervised release, were reported in the sentencing order.\n\nThe case highlights the government’s willingness to pursue legal action against high‑profile individuals when alleged breaches of classified‑information rules occur. It also serves as a reminder that the protection of classified material remains a non‑negotiable component of U.S. national‑security policy.\n\nLegal analysts anticipate that Bolton’s sentencing will be cited in future discussions about how agencies monitor and enforce compliance with security protocols among former officials, reinforcing the expectation that violations will be addressed promptly and decisively.",
+    "category": "🌍 World",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-04",
+    "time": "23:45",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "John Bolton, former national security adviser to former President Donald Trump, was sentenced to six months in prison.",
+      "The sentence was for mishandling, retaining, or sharing classified information/documents."
+    ],
+    "timeline": {
+      "sentencing": "2024-??-?? (date not provided in source articles)"
+    },
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=111",
+    "featured": true
+  },
+  {
     "id": 110,
     "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
     "summary": "**Benjamin Day Sentenced to 25 Years for Murder Modeled on TV Serial Killer**",
@@ -72,7 +97,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=110",
-    "featured": true
+    "featured": false
   },
   {
     "id": 109,

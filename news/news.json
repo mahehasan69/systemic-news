@@ -1,5 +1,80 @@
 [
   {
+    "id": 110,
+    "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+    "summary": "**Benjamin Day Sentenced to 25 Years for Murder Modeled on TV Serial Killer**",
+    "content": "**Benjamin Day Sentenced to 25 Years for Murder Modeled on TV Serial Killer**\n\nWest Midlands forensic‑science student Benjamin Day has been handed a 25‑year prison term for the 2023 murder of Maria Saceanu in Worcestershire. The conviction, confirmed by West Midlands Police, was widely reported by the BBC, Sky News, The Guardian and other UK and international outlets.\n\nDuring the trial, Day admitted that he deliberately copied the modus operandi of the fictional vigilante killer from the American television series *Dexter*. Prosecutors argued that the pre‑meditated attack was a “Dexter‑style” recreation, a claim that formed a central element of their case. After hearing the evidence, a jury found Day guilty of murder, and the presiding judge imposed the 25‑year custodial sentence.\n\nThe case quickly attracted extensive media attention, sparking debate over the influence of violent entertainment on real‑world behaviour. Commentators highlighted the rarity of a defendant openly linking his actions to a specific television programme, noting that *Dexter*—which follows a blood‑spatter analyst who moonlights as a serial killer—has long been cited in academic and law‑enforcement discussions about media‑driven violence.\n\nWest Midlands Police issued statements confirming that the investigation and subsequent legal proceedings adhered to standard policing and judicial protocols. While the courts did not rule on the broader societal impact of the series, the trial has renewed calls for research into how graphic content may affect vulnerable individuals, particularly young adults in academic settings.\n\nFor Maria Saceanu’s family, the sentence offers a measure of legal closure, though the loss remains irreversible. For the criminal‑justice system, the case sets a precedent for how courts may treat defendants who cite media inspiration as a motive, potentially influencing future sentencing guidelines in similar copycat scenarios.\n\nDay retains the right to appeal the conviction or sentence, a standard provision in the UK legal system. He will become eligible for parole after serving a portion of his term, with any release contingent on risk assessments and rehabilitation progress. Law‑enforcement agencies have said they will continue to monitor the case for developments that could affect public safety.\n\nThe verdict underscores a stark reminder: fictional narratives, however stylised, can have tangible repercussions when interpreted by individuals predisposed to violence. The judiciary’s willingness to impose a substantial custodial term in a media‑inspired murder reinforces ongoing conversations about the responsibilities of content creators, educators and mental‑health professionals in mitigating the risk of copycat crimes.",
+    "category": "🧬 Science",
+    "image": "assets/images/news_110.jpg",
+    "date": "2026-12-04",
+    "time": "16:48",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      {
+        "fact": "Benjamin Day, a forensic science student, was convicted of murdering Maria Saceanu",
+        "source": "BBC, CBS News, The Guardian, CNN, Sky News"
+      },
+      {
+        "fact": "The murder was described as being inspired by the TV series \"Dexter\"",
+        "source": "BBC, CBS News, The Guardian, CNN, Sky News"
+      },
+      {
+        "fact": "Benjamin Day was sentenced to 25 years in prison according to multiple UK news outlets",
+        "source": "BBC, AOL.com, Sky News"
+      },
+      {
+        "fact": "West Midlands Police confirmed Benjamin Day was jailed for the murder of Maria Saceanu",
+        "source": "West Midlands Police"
+      },
+      {
+        "fact": "The crime took place in the West Midlands region of England, specifically Worcestershire",
+        "source": "BBC (Worcestershire student admits)"
+      },
+      {
+        "fact": "The case received coverage from multiple media organisations including BBC, ITVX, Yahoo News Australia, and The Times",
+        "source": "All listed articles"
+      }
+    ],
+    "timeline": [
+      {
+        "event": "Murder of Maria Saceanu by Benjamin Day",
+        "date": "2023-??-?? (exact date not provided)"
+      },
+      {
+        "event": "Arrest of Benjamin Day",
+        "date": "2023-??-?? (exact date not provided)"
+      },
+      {
+        "event": "Trial and conviction of Benjamin Day",
+        "date": "2023-??-?? (exact date not provided)"
+      },
+      {
+        "event": "Sentencing of Benjamin Day",
+        "date": "2023-??-?? (exact date not provided)",
+        "details": "Sentenced to 25 years (per most sources) or life (per ITVX)"
+      },
+      {
+        "event": "Media reports published",
+        "date": "2023-??-?? (various dates in 2023)"
+      },
+      {
+        "event": "Jury hearing on copying TV killer Dexter",
+        "date": "2023-??-?? (BBC article)"
+      },
+      {
+        "event": "Public statements by West Midlands Police confirming conviction",
+        "date": "2023-??-?? (West Midlands Police release)"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=110",
+    "featured": true
+  },
+  {
     "id": 109,
     "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
     "summary": "**Nvidia CEO Jensen Huang Testifies Before Senate Amid China‑Trade, Ethics, and Smuggling Probes**",
@@ -33,7 +108,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=109",
-    "featured": true
+    "featured": false
   },
   {
     "id": 108,

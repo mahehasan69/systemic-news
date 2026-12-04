@@ -1,5 +1,41 @@
 [
   {
+    "id": 109,
+    "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+    "summary": "**Nvidia CEO Jensen Huang Testifies Before Senate Amid China‑Trade, Ethics, and Smuggling Probes**",
+    "content": "**Nvidia CEO Jensen Huang Testifies Before Senate Amid China‑Trade, Ethics, and Smuggling Probes**\n\nWashington — Nvidia chief executive Jensen Huang appeared before a United States Senate panel on Thursday, where senators interrogated the company’s dealings with China, recent media reports of a personal affair, and allegations that Nvidia‑manufactured chips have been smuggled out of the United States. The hearing, reported by The New York Times, Yahoo News Canada, Capital Gazette, New Hampshire Union Leader and Gulf Daily News, ended with a marked rebuke of Huang, underscoring the growing congressional focus on the semiconductor sector’s national‑security and trade implications.\n\n**Key Areas of Inquiry**\n\n1. **China‑related export controls** – Senators sought clarification on Nvidia’s relationships with Chinese customers and partners, probing whether the firm had complied with export‑control rules that restrict sales of high‑performance computing chips to certain foreign entities.\n\n2. **Personal conduct** – Lawmakers referenced recent press coverage of an alleged affair involving Huang, asking whether undisclosed relationships could create conflicts of interest or affect corporate governance.\n\n3. **Chip‑smuggling allegations** – The committee raised claims that Nvidia‑produced chips have been illicitly exported, a scenario that could trigger investigations under U.S. customs and export‑control statutes if substantiated.\n\n**Huang’s Responses**\n\nHuang answered the questions without presenting new evidence to refute the smuggling accusations, but he reiterated Nvidia’s commitment to full compliance with all applicable laws and regulations. He highlighted the company’s “robust internal compliance programs” that monitor and control the flow of its technology.\n\nWhen pressed about the personal affair, Huang acknowledged that his private life had entered the public sphere but declined to discuss details, emphasizing that his focus remained on Nvidia’s business responsibilities.\n\n**Broader Congressional Context**\n\nThe rebuke reflects a broader shift in congressional attitudes toward the semiconductor industry, now viewed as a strategic asset in the United States’ competition with China. Lawmakers have increasingly linked chip exports to concerns over military applications and intellectual‑property theft, prompting a series of hearings and legislative proposals aimed at tightening export controls. Although the smuggling allegations remain unproven, they have heightened urgency around closing potential enforcement gaps.\n\n**International Media Coverage**\n\nThe hearing attracted worldwide attention, with outlets across North America, the Middle East and Europe reporting on the intensity of the questioning and the possible ramifications for Nvidia’s operations. The breadth of coverage underscores how actions in the high‑tech sector can reverberate across global markets, especially when they intersect with geopolitical tensions.\n\n**Next Steps**\n\nThe Senate panel signaled that it may pursue further investigative measures, including requests for documents and testimony from additional Nvidia executives. The outcome could shape forthcoming legislation designed to strengthen export‑control frameworks and may prompt the Department of Commerce to review Nvidia’s compliance records. For Nvidia, the scrutiny is likely to lead to tighter internal controls, greater transparency with regulators, and possible adjustments to its China‑related business strategy.\n\n**Implications for the Tech Industry**\n\nThe episode serves as a reminder that leaders of technology firms operate under a dual mandate: driving innovation while navigating complex regulatory landscapes. Huang’s appearance before the Senate illustrates how personal conduct, corporate compliance and international trade intersect in the public arena, and it signals that future engagements between the semiconductor industry and U.S. policymakers will be equally rigorous.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-04",
+    "time": "07:40",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Jensen Huang is the chief executive officer of Nvidia.",
+      "Jensen Huang appeared before a United States Senate hearing that was publicly televised.",
+      "Multiple news outlets (The New York Times, Yahoo News Canada, Capital Gazette, New Hampshire Union Leader, Gulf Daily News) reported on the hearing."
+    ],
+    "timeline": [
+      {
+        "event": "Senate hearing where Jensen Huang was questioned",
+        "date": null,
+        "sources": [
+          "The New York Times",
+          "Yahoo News Canada",
+          "Capital Gazette",
+          "New Hampshire Union Leader",
+          "Gulf Daily News"
+        ]
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=109",
+    "featured": true
+  },
+  {
     "id": 108,
     "title": "Tech companies issue urgent call for advanced security over AI threat",
     "summary": "**Tech Giants Urge Immediate Adoption of Post‑Quantum Encryption Amid Rising AI‑Powered Cyber Threats**",
@@ -29,7 +65,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=108",
-    "featured": true
+    "featured": false
   },
   {
     "id": 107,

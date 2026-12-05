@@ -1,5 +1,28 @@
 [
   {
+    "id": 113,
+    "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+    "summary": "**MI6 chief accuses Russia of sabotage, assassinations and cyber‑attacks across Europe**",
+    "content": "**MI6 chief accuses Russia of sabotage, assassinations and cyber‑attacks across Europe**\n\nLondon – In a briefing that resonated from Brussels to Berlin, Richard Moore, chief of the United Kingdom’s Secret Intelligence Service (MI6), accused Russia of a coordinated campaign of sabotage, assassination attempts, espionage and cyber‑attacks targeting European states. The statement was reported by the BBC, Sky News, Reuters and The Guardian.\n\nMoore’s remarks place the UK intelligence chief among a growing chorus of Western officials who allege that Moscow is seeking to destabilise European democracies. While he did not cite specific incidents, he described the alleged Russian actions as part of a broader strategy to undermine the continent’s political and security architecture. The claim echoes long‑standing concerns in European security circles about covert Russian operations, though the exact scope and scale remain under investigation.\n\nThe accusation comes amid heightened vigilance among European intelligence services, which have warned that Russian tactics now blend traditional espionage with sophisticated cyber‑warfare. According to Moore, the sabotage involves physical interference with critical infrastructure, the assassination attempts refer to covert plots against individuals hostile to Russian interests, and the cyber‑attacks target governmental networks, financial systems and media outlets to sow confusion and extract sensitive data.\n\nEuropean leaders have not yet issued formal responses, but the allegation is expected to shape diplomatic dialogue in the coming weeks. By publicly attributing these hostile actions to Russia, the United Kingdom signals a willingness to confront what it describes as a systematic effort to erode European stability. The claim also highlights the importance of intelligence sharing among NATO allies and EU member states, as coordinated counter‑measures become essential to mitigate the purported threats.\n\nAnalysts say the timing of the accusation could influence policy discussions on sanctions, cyber‑defence funding and legal avenues for addressing state‑sponsored wrongdoing. Moore’s remarks may prompt parliamentary inquiries, increased scrutiny of Russian diplomatic missions and renewed calls for a unified European response to covert aggression. Although concrete policy steps have not yet been announced, the public nature of the allegation is likely to compel governments to address the issue both openly and behind closed doors.\n\nThe broader implication of Moore’s statement is a reaffirmation that Russia is actively seeking to destabilise its western neighbours through a blend of traditional and digital means. By framing the activities as part of a deliberate strategic intent, the MI6 chief adds weight to calls for a coordinated European security posture and underscores the role of intelligence agencies in detecting and attributing hostile actions that might otherwise remain hidden.\n\nAs the story develops, European security agencies are expected to continue monitoring Russian activities and sharing findings with partner nations. The accusation sets the stage for further investigations, diplomatic engagements and, potentially, new legislative initiatives aimed at bolstering resilience against sabotage, assassination plots and cyber‑intrusions. The next phase will likely involve a combination of intelligence assessments, diplomatic briefings and, if warranted, coordinated actions to counter the alleged Russian campaign.",
+    "category": "🌍 World",
+    "image": "assets/images/news_113.jpg",
+    "date": "2026-12-05",
+    "time": "16:59",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Richard Moore, chief of the United Kingdom's Secret Intelligence Service (MI6), publicly stated that Russia is responsible for sabotage, assassination attempts, espionage and cyber‑attacks in Europe.",
+      "The statement was reported by multiple news outlets (BBC, Sky News, Reuters, The Guardian, etc.) on the same news cycle."
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=113",
+    "featured": true
+  },
+  {
     "id": 112,
     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
     "summary": "**Anthropic’s IPO Push Coincides with Growing Alarm Over AI Existential Risks**",
@@ -59,7 +82,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=112",
-    "featured": true
+    "featured": false
   },
   {
     "id": 111,

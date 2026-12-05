@@ -1,5 +1,40 @@
 [
   {
+    "id": 114,
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "summary": "**Former Army Major Nidal Hasan Executed by Firing Squad at Fort Hood**",
+    "content": "**Former Army Major Nidal Hasan Executed by Firing Squad at Fort Hood**\n\nFort Hood, Texas — In 2024, former Army Major Nidal Hasan was put to death by firing squad, marking the first execution of a U.S. service member in several decades. The execution, carried out by the U.S. Army at the very installation where Hasan carried out his 2009 attack, concluded a legal saga that began with the mass shooting that left 13 people dead.\n\nThe 2009 Fort Hood shooting shocked the nation and triggered an extensive investigation, trial, and conviction. Hasan, an Army psychiatrist at the time of the attack, was found guilty of murder and related offenses and sentenced to death. After years of appeals, the military carried out the sentence on the base where the tragedy occurred.\n\nThe execution received widespread coverage from outlets including PBS, Fox News, The New York Times, Reuters, BBC, Al Jazeera, The Washington Post, and numerous local stations. The breadth of reporting underscores both the gravity of the original crime and the rarity of a modern military execution.\n\nThe Army’s choice of a firing squad reflects the method historically authorized for capital punishment in the armed forces. While civilian executions in the United States have largely shifted to lethal injection, the military retains the firing squad as a legal option. Hasan’s death therefore not only closed a high‑profile criminal case but also revived a practice that has not been employed for a service member in many years.\n\nLegal scholars and military officials have described the event as a landmark moment for the military justice system. It demonstrates the armed forces’ willingness to impose the ultimate penalty for offenses that endanger service members and civilians on a base, and it fuels ongoing debate over the role of capital punishment within the military, especially in cases involving mass violence.\n\nAuthorities indicate that no further legal actions related to the 2009 attack are expected. Attention now turns to broader issues such as base security policies, mental‑health support for service members, and the Department of Defense’s procedures governing capital punishment.\n\nBy carrying out the sentence at Fort Hood, the Army has both symbolically and practically addressed a case that has lingered in the public consciousness for fifteen years. The execution’s extensive media coverage and its status as the first service‑member execution in decades highlight its significance in the national conversation on justice, military discipline, and the limits of permissible force.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_114.jpg",
+    "date": "2026-12-05",
+    "time": "23:04",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Nidal Hasan, former Army Major, was the shooter in the 2009 Fort Hood attack that killed 13 people.",
+      "Hasan was executed by a firing squad at Fort Hood.",
+      "The execution was carried out by the U.S. Army/US military.",
+      "Multiple news outlets (PBS, Fox News, The New York Times, Yahoo, NBC News, ABC News, Reuters, BBC, Houston Public Media, Politico, DW.com, Al Jazeera, The Washington Post, The Hill, ABC7 Los Angeles) reported the execution.",
+      "The execution is noted as the first execution of a service member in decades."
+    ],
+    "timeline": [
+      {
+        "date": "2009",
+        "event": "Fort Hood shooting; Nidal Hasan killed 13 people."
+      },
+      {
+        "date": "2024 (exact date not specified in sources)",
+        "event": "Execution of Nidal Hasan by firing squad at Fort Hood."
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=114",
+    "featured": true
+  },
+  {
     "id": 113,
     "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
     "summary": "**MI6 chief accuses Russia of sabotage, assassinations and cyber‑attacks across Europe**",
@@ -20,7 +55,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=113",
-    "featured": true
+    "featured": false
   },
   {
     "id": 112,

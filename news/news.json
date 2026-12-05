@@ -1,5 +1,67 @@
 [
   {
+    "id": 112,
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "summary": "**Anthropic’s IPO Push Coincides with Growing Alarm Over AI Existential Risks**",
+    "content": "**Anthropic’s IPO Push Coincides with Growing Alarm Over AI Existential Risks**\n\nSilicon Valley’s Anthropic, the developer of the Claude series of large‑language models, is preparing what could become the largest initial public offering in history. At the same time, a chorus of warnings from investors, executives and former employees has intensified calls for global regulation of artificial intelligence.\n\nThe alarm was first voiced by an Anthropic investor on the BBC, who urged governments worldwide to adopt comprehensive AI safeguards. The investor warned that unchecked development of advanced AI systems could ultimately lead to human extinction. The same concern resurfaced in a PBS report on Anthropic’s IPO filing, which noted that the company’s chief executive—who has repeatedly highlighted AI’s existential threat—described the offering as a “critical moment” for the industry to confront safety challenges.\n\nThe debate broadened when Investor’s Business Daily recorded statements from both OpenAI’s and Anthropic’s CEOs, each acknowledging that the trajectory of AI could culminate in irreversible harm to humanity. A former Anthropic security leader, speaking to Fox News, warned that AI agents are gaining autonomy faster than current oversight mechanisms can manage, making it increasingly difficult to retain control over their actions.\n\nInternal dynamics at Anthropic have also drawn scrutiny. Fortune reported that the company’s culture is divided among three factions: “true believers” who champion rapid AI progress, effective altruists who prioritize long‑term societal impact, and staff whose focus has shifted to the upcoming IPO. The tension reflects a broader industry struggle to balance commercial ambitions with safety imperatives.\n\nAdding to the chorus of concern, an AI researcher who resigned from Anthropic told KTAR News 92.3 FM that the technology “could potentially kill all humans.” Android Authority highlighted a warning from Claude’s own creator that advanced AI could become a catastrophic threat.\n\nThe proliferation of these warnings has sparked a wider media conversation about an AI “tipping point.” CBC, Axios and Time each published analyses exploring scenarios in which AI could either directly cause human extinction or trigger cascading crises that jeopardize civilization. The pieces identify two primary drivers: the rapid, largely unregulated advancement of AI capabilities, and the growing autonomy of AI agents that may operate beyond human command.\n\nThe heightened focus matters for two reasons. First, an IPO of Anthropic’s magnitude would inject unprecedented financial resources and market influence into a firm at the forefront of AI development. The influx of capital could accelerate research and deployment, magnifying both the benefits and the risks associated with increasingly powerful models. Second, public statements from investors and executives have amplified awareness among policymakers, potentially shaping forthcoming legislative agendas. As investors demand clearer safety frameworks, regulators may feel pressure to craft international standards that address the unique challenges posed by autonomous AI systems.\n\nLooking ahead, several key events are poised to shape the debate. Anthropic’s IPO process is expected to conclude later this year, a milestone that will test the company’s ability to reconcile profit motives with the safety concerns voiced by its leadership and stakeholders. Simultaneously, the investor’s call for global AI regulation is likely to feed into legislative discussions in multiple jurisdictions, where policymakers are already grappling with how to balance innovation against existential risk. Further statements from AI leaders—both within Anthropic and across the broader ecosystem—are anticipated as the industry confronts mounting pressure to demonstrate concrete safety measures.\n\nThe emerging consensus underscores a stark reality: rapid AI evolution, unaccompanied by robust oversight, could precipitate outcomes ranging from catastrophic failures to existential threats. Anthropic’s dual role as a market heavyweight and a vocal proponent of caution places it at the nexus of this pivotal moment. Its forthcoming IPO will not only test investor confidence but also serve as a barometer for how the tech sector and regulators might jointly navigate the precarious path between breakthrough innovation and the preservation of humanity’s long‑term future.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_112.jpg",
+    "date": "2026-12-05",
+    "time": "07:08",
+    "reading_time": "4 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "An investor in Anthropic publicly called for global AI regulations, warning that unregulated AI could lead to human extinction (BBC).",
+      "Anthropic filed paperwork for an initial public offering that could be the largest IPO ever, and its CEO warned that AI poses an existential risk to humanity (PBS).",
+      "The internal culture at Anthropic includes tensions among \"true believers,\" effective altruists, and employees focused on the upcoming IPO (Fortune).",
+      "The CEOs of OpenAI and Anthropic have both warned about the risk of AI causing human extinction (Investor's Business Daily).",
+      "A former Anthropic security leader warned that AI agents are becoming increasingly autonomous, making it difficult for humans to maintain control (Fox News).",
+      "An AI researcher resigned and warned that the technology could potentially kill all humans (KTAR News 92.3 FM).",
+      "Anthropic’s Claude maker warned that advanced AI could represent a catastrophic threat to humanity (Android Authority).",
+      "Multiple outlets (CBC, Axios, Time) have published pieces discussing the possibility that AI could kill all humans or reach a tipping point, indicating a broader debate on AI extinction risk."
+    ],
+    "timeline": [
+      {
+        "event": "Anthropic investor publicly urges global AI regulation, citing extinction risk",
+        "source": "BBC"
+      },
+      {
+        "event": "Fortune reports internal cultural divisions at Anthropic among true believers, effective altruists, and IPO‑focused staff",
+        "source": "Fortune"
+      },
+      {
+        "event": "Anthropic files for an IPO that could be the largest ever; CEO warns of AI existential risk",
+        "source": "PBS"
+      },
+      {
+        "event": "OpenAI and Anthropic CEOs both issue statements about AI extinction risk",
+        "source": "Investor's Business Daily"
+      },
+      {
+        "event": "Former Anthropic security leader warns about autonomous AI agents outpacing human oversight",
+        "source": "Fox News"
+      },
+      {
+        "event": "AI researcher quits and warns that AI could kill humanity",
+        "source": "KTAR News 92.3 FM"
+      },
+      {
+        "event": "Claude maker (Anthropic) warns advanced AI could be a catastrophic threat",
+        "source": "Android Authority"
+      },
+      {
+        "event": "CBC, Axios, and Time publish analyses on AI’s potential to cause human extinction or reach a tipping point",
+        "source": "CBC/Axios/Time"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=112",
+    "featured": true
+  },
+  {
     "id": 111,
     "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
     "summary": "**Former Trump National Security Adviser John Bolton Sentenced to Six Months in Prison for Mishandling Classified Documents**",
@@ -22,7 +84,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=111",
-    "featured": true
+    "featured": false
   },
   {
     "id": 110,

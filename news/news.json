@@ -1,5 +1,50 @@
 [
   {
+    "id": 117,
+    "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+    "summary": "**U.S. Senate Democratic Leader Chuck Schumer Announces He Will Not Seek Re‑Election in 2028**",
+    "content": "**U.S. Senate Democratic Leader Chuck Schumer Announces He Will Not Seek Re‑Election in 2028**\n\nSenate Majority Leader Chuck Schumer, the senior Democratic senator from New York, announced in 2024 that he will retire from the Senate and will not run for re‑election in the 2028 cycle. The decision, reported by outlets including *The New York Times*, NPR, CNN, Reuters, NBC New York, NewsNation and WUSA‑9, marks the first time in more than two decades that New York’s Class 1 Senate seat will be open.\n\nIn his statement, Schumer said, “It is time to pass the torch,” emphasizing a personal choice rather than any immediate political pressure. He will complete his current term, which ends after the 2028 election, leaving the seat vacant and prompting a competitive Democratic primary. The announcement also triggers a leadership transition within the Senate Democratic caucus, which will need to elect a new Majority Leader—or Minority Leader, depending on the 2028 results.\n\nSchumer has served as Senate Majority Leader since 2021 and as New York’s senior senator since 1999. His tenure has been pivotal to the Democratic agenda, shaping legislation on health care, infrastructure and judicial appointments, and securing federal resources for his home state. His departure opens the door for a new generation of Democratic lawmakers to assume senior roles, potentially shifting the caucus’s strategic direction.\n\nThe open New York seat—traditionally a stronghold for Democrats—will likely attract a crowded field, intensifying intra‑party competition and influencing the balance of power in the Senate. The announcement comes amid a broader wave of senior members of Congress stepping down, signaling a generational shift on Capitol Hill.\n\nIn the weeks ahead, the Senate Democratic caucus is expected to convene a leadership election to choose Schumer’s successor. While the exact timing will depend on the party’s internal calendar, the vote is anticipated before the start of the 117th Congress in January 2029. Concurrently, New York’s Democratic Party will begin vetting and endorsing candidates for the 2028 primary, a race that will determine who contests the open Senate seat in November.\n\nThe 2028 election cycle will be closely watched as a barometer of Democratic strength in a key Northeastern state. An open seat in New York could become a focal point for national fundraising and campaign strategy, especially if control of the Senate remains contested. The forthcoming leadership change in the Senate may also affect legislative priorities and the party’s ability to marshal votes on contentious issues during the final two years of the current congressional term.\n\nSchumer’s decision underscores a moment of transition for both Senate Democratic leadership and New York’s representation in Washington. As the party prepares for a new Senate leader and a new senator from New York, emerging Democratic figures will be tasked with filling the institutional and political void left by one of the chamber’s most experienced architects.",
+    "category": "🏥 Health",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-06",
+    "time": "23:11",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Chuck Schumer, Senate Majority Leader and senior U.S. Senator from New York, announced he will retire and will not run for re‑election in the 2028 Senate election (reported by The New York Times, NPR, CNN, Reuters, NBC New York, NewsNation, WUSA9).",
+      "The announcement was made publicly in 2024 (the year of the articles) and includes a statement that he will step down after the 2028 election cycle.",
+      "Schumer’s retirement plan has been reported by multiple independent outlets (The New York Times, Reuters, The Washington Post, The Guardian, Politico, Al Jazeera, NBC News, Fox News, Fox One, Newsweek, etc.)."
+    ],
+    "timeline": [
+      {
+        "event": "Public announcement of retirement and decision not to seek re‑election",
+        "date": "2024 (exact date not specified in source excerpts)",
+        "sources": [
+          "The New York Times",
+          "NPR",
+          "CNN",
+          "Reuters",
+          "NBC New York",
+          "NewsNation",
+          "WUSA9"
+        ]
+      },
+      {
+        "event": "2028 U.S. Senate election in New York (Schumer’s seat will be open)",
+        "date": "2028",
+        "sources": [
+          "All articles"
+        ]
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=117",
+    "featured": true
+  },
+  {
     "id": 116,
     "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
     "summary": "**Fort Hood Shooter Nidal Hasan Executed by Military Firing Squad**",
@@ -46,7 +91,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=116",
-    "featured": true
+    "featured": false
   },
   {
     "id": 115,

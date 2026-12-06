@@ -1,5 +1,54 @@
 [
   {
+    "id": 116,
+    "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+    "summary": "**Fort Hood Shooter Nidal Hasan Executed by Military Firing Squad**",
+    "content": "**Fort Hood Shooter Nidal Hasan Executed by Military Firing Squad**\n\n*Fort Hood, Texas –* Former Army Reserve Major Nidal Hasan was put to death by a U.S. military firing squad on Tuesday, ending a legal saga that began with his 2009 mass‑shooting at the same installation. The execution marks the first use of a firing squad for a federal execution by the U.S. military in several decades.\n\nHasan, a psychiatrist who opened fire during a training session at Fort Hood on November 5, 2009, was convicted of murdering 13 service members and wounding more than 30 others. He received a death sentence in 2013. When his defense team petitioned the Supreme Court for a stay, the Court declined to intervene, allowing the military to proceed as scheduled.\n\nAccording to Army officials, Hasan refused both a last meal and last rites. Witnesses at the firing range reported that he made no sound as the volley of shots was discharged, and the execution concluded without incident.\n\n**Survivors’ Mixed Reactions**\n\nThe response among the 2009 attack’s survivors was sharply divided. A group of survivors who attended the execution said the event provided a sense of closure after more than a decade of legal proceedings. Others, however, condemned the method. Hasan’s attorney described the firing squad as a “barbaric and politicized spectacle,” arguing that it was inhumane and served a political purpose rather than delivering justice. Several survivors echoed this criticism, questioning whether a firing squad—rarely used in modern U.S. executions—is appropriate for a military setting.\n\n**National and International Coverage**\n\nThe execution was reported by a wide array of outlets, including *The New York Times, Associated Press, Reuters, PBS, The Independent* and *Military Times*. Coverage focused not only on the procedural details of the firing squad but also on the broader debate over capital punishment within the armed forces. While military regulations permit firing squads under specific circumstances, Hasan’s case has reignited discussions about the transparency and humanity of execution protocols.\n\n**Origins and Aftermath**\n\nThe 2009 Fort Hood shooting remains one of the deadliest attacks on a U.S. military base. Hasan’s assault prompted a nationwide review of security at military installations and intensified scrutiny of radicalization among service members. His conviction and death sentence were intended both as retribution for the victims and as a deterrent against future violence within the ranks.\n\nIn the immediate aftermath, the military will complete standard post‑execution procedures, including the handling of Hasan’s remains and the documentation of the event for historical and legal records. The execution is expected to spur policy discussions about the continued use of firing squads. Lawmakers, Department of Defense officials and civil‑rights groups are likely to revisit statutes governing capital punishment, weighing the symbolic weight of a firing squad against evolving standards of decency and international human‑rights norms.\n\n**Looking Forward**\n\nThe Hasan execution underscores the persistent tension between retributive justice and evolving conceptions of humane punishment. While some survivors view the firing squad as a long‑awaited resolution, others see it as a reminder that the United States’ methods of administering the ultimate penalty remain contested. As the nation reflects on this high‑profile case, the debate over how capital punishment is carried out—particularly in the military context—continues to be a focal point for legal, ethical and policy deliberations.",
+    "category": "🏥 Health",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-06",
+    "time": "16:18",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Former Army Major Nidal Hasan was executed by a U.S. military firing squad at Fort Hood.",
+      "Hasan killed 13 people in the 2009 Fort Hood shooting.",
+      "The execution was carried out despite objections from some survivors and Hasan's attorney, who called it a \"barbaric and politicized spectacle\".",
+      "The U.S. Supreme Court declined to halt the execution.",
+      "Hasan turned down a last meal and last rites, according to the Army.",
+      "Witnesses reported that Hasan made no sounds during his execution.",
+      "The execution was reported by multiple outlets including The New York Times, AP News, Reuters, PBS, The Independent, and Military Times."
+    ],
+    "timeline": [
+      {
+        "event": "Supreme Court denies request to halt execution",
+        "date": "unknown"
+      },
+      {
+        "event": "Execution of Nidal Hasan by firing squad at Fort Hood",
+        "date": "unknown"
+      },
+      {
+        "event": "Witnesses describe Hasan's final moments (no sounds)",
+        "date": "unknown"
+      },
+      {
+        "event": "Attorney publicly condemns execution as barbaric",
+        "date": "unknown"
+      },
+      {
+        "event": "Survivors gather and express mixed reactions (closure and opposition)",
+        "date": "unknown"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=116",
+    "featured": true
+  },
+  {
     "id": 115,
     "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
     "summary": "**BBC Funding Debate Escalates as Government Proposes Streaming Levy; US Police Release Farmington Shooting Footage; Review Suggests Convicted Paedophile Had UK Victims**",
@@ -26,7 +75,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=115",
-    "featured": true
+    "featured": false
   },
   {
     "id": 114,

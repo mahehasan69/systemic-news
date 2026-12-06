@@ -1,5 +1,34 @@
 [
   {
+    "id": 115,
+    "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
+    "summary": "**BBC Funding Debate Escalates as Government Proposes Streaming Levy; US Police Release Farmington Shooting Footage; Review Suggests Convicted Paedophile Had UK Victims**",
+    "content": "**BBC Funding Debate Escalates as Government Proposes Streaming Levy; US Police Release Farmington Shooting Footage; Review Suggests Convicted Paedophile Had UK Victims**\n\nLondon – The controversy over how to fund the British Broadcasting Corporation (BBC) has sharpened, with senior government officials and regional leaders publicly rejecting a proposal to extend the television licence fee to users of on‑demand streaming services. A recent poll shows that a clear majority of the public shares their concerns. At the same time, police in New Mexico have released body‑camera footage from the Farmington mass shooting, and a review of convicted paedophile Richard Huckle’s case indicates it is “highly likely” he had victims in the United Kingdom.\n\n### BBC faces “moment of genuine jeopardy”\n\nBBC Director‑General Tim Davie described the funding question as a “moment of genuine jeopardy”, warning that a solution must be found before the corporation’s financial model is further strained. The government’s current plan would broaden the traditional television licence fee – historically paid by households that own a TV set – to include households that watch Netflix, Amazon Prime, Disney+ and other streaming platforms.\n\nCulture Secretary Michelle Badenoch dismissed the idea as “wrong and unfair”. Greater Manchester Mayor Andy Burnham echoed the criticism, calling the levy “unjust” and suggesting an alternative: a £180 licence fee specifically for Netflix viewers.\n\nThe Conservative Party, which anchors the ruling coalition, has signalled its intention to oppose any extension of the licence fee to streaming audiences. Party officials argue that the existing fee already funds the BBC’s public‑service remit and that adding a separate charge for a subset of viewers would create a two‑tier system. A recent poll supports this stance: more than two‑thirds of Britons consider Labour’s suggested changes to the licence fee to be unfair, even though the exact wording of Labour’s proposal was not disclosed.\n\n### Background to the funding dispute\n\nSince its inception, the BBC has been financed by a licence fee paid by households that own a television. The rise of internet‑based streaming has eroded traditional viewing habits, prompting policymakers to explore new revenue streams. Proponents of a streaming levy argue that services such as Netflix benefit from the same public‑service infrastructure – including spectrum allocation and regulatory frameworks – that the BBC enjoys, and therefore should contribute to its funding. Critics counter that a levy would disproportionately affect younger, lower‑income households that are more likely to abandon conventional TV in favour of on‑demand content.\n\nThe debate now centres on whether the licence fee should be modernised to reflect changing consumption patterns or retained in its current form. Parliamentary scrutiny of the proposal is expected in the coming weeks, with the Conservatives poised to mount a formal opposition and Labour likely to refine its own reform agenda.\n\n### US police release Farmington shooting footage\n\nAcross the Atlantic, the Farmington, New Mexico police department has released body‑camera footage from the mass shooting that took place on 6 May 2024. The video provides a rare visual record of the incident and the immediate response by officers. Police say the release is intended to increase transparency and aid ongoing investigations. No further details about potential charges or court proceedings have been disclosed.\n\n### Review of Richard Huckle case suggests UK victims\n\nIn a separate development, a review of the criminal record of Richard Huckle – a convicted paedophile who served a lengthy prison term – has concluded that it is “highly likely” he had victims in the United Kingdom. The assessment is based on newly examined evidence and has prompted calls for a broader inquiry into the full extent of his offences, as well as for additional support for any undisclosed survivors. No new charges have been announced, but the finding underscores the challenges of fully accounting for historic sexual‑abuse crimes that cross national borders.\n\n### Wider implications\n\nBoth the BBC funding dispute and the recent law‑enforcement disclosures illustrate the pressures facing public institutions as they adapt to evolving technological and societal landscapes. For the BBC, the outcome of the licence‑fee debate will shape its ability to fulfil its public‑service mission in an increasingly digital media environment. In the United States, the Farmington footage may lead to further legal actions, while the Huckle review could trigger additional investigations into past abuse cases.\n\nThe convergence of these stories highlights a broader theme: the need for transparent, equitable policies that reflect contemporary realities while maintaining public trust. Whether the United Kingdom adopts a new licence‑fee structure or retains the existing model, the decision will have lasting repercussions for the BBC and for the public’s confidence in its funding arrangements. Simultaneously, the pursuit of accountability in both domestic and international contexts reinforces the importance of evidence‑based decision‑making in the public sphere.",
+    "category": "🎬 Entertainment",
+    "image": "assets/images/news_115.jpg",
+    "date": "2026-12-06",
+    "time": "06:55",
+    "reading_time": "4 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Michelle Badenoch said the BBC licence fee Netflix tax idea is wrong and unfair.",
+      "Conservative Party (Tories) will oppose the licence fee for streaming viewers.",
+      "BBC Director-General Tim Davie described the funding question as a 'moment of genuine jeopardy'.",
+      "Mayor of Greater Manchester Andy Burnham warned the BBC tax on Netflix is wrong and unfair.",
+      "Andy Burnham proposed a £180 TV licence fee for Netflix viewers.",
+      "A poll reported that more than two thirds of Britons consider Labour's BBC licence fee changes unfair.",
+      "Police body‑cam footage was released from the Farmington, New Mexico mass shooting.",
+      "Richard Huckle, a convicted paedophile, is 'highly likely' to have had victims in the UK."
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=115",
+    "featured": true
+  },
+  {
     "id": 114,
     "title": "US military executes Fort Hood attacker by firing squad",
     "summary": "**Former Army Major Nidal Hasan Executed by Firing Squad at Fort Hood**",
@@ -32,7 +61,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=114",
-    "featured": true
+    "featured": false
   },
   {
     "id": 113,

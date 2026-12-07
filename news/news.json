@@ -1,5 +1,84 @@
 [
   {
+    "id": 119,
+    "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+    "summary": "**Washington, D.C. –** The White House announced that the $300 million received from a federal TikTok settlement will be allocated to a series of high‑profile construction and beautification projects in the nation’s capital. The plan includes a commemorative arch and a ballroom, elements the administration describes as part of a broader “Washington makeover” or “DC beautification” effort.",
+    "content": "**Washington, D.C. –** The White House announced that the $300 million received from a federal TikTok settlement will be allocated to a series of high‑profile construction and beautification projects in the nation’s capital. The plan includes a commemorative arch and a ballroom, elements the administration describes as part of a broader “Washington makeover” or “DC beautification” effort.\n\nThe allocation follows a “thoroughly vetted” review by the Department of Justice, which concluded that the settlement funds could be redirected to capital‑development projects. The settlement itself resolves a set of federal lawsuits against TikTok, resulting in the $300 million payment to the U.S. government.\n\nSenator J.D. Vance publicly defended the decision, arguing that the projects serve a public‑interest purpose by enhancing Washington’s infrastructure and aesthetic appeal. His endorsement highlights a partisan split: while some lawmakers question whether the use of settlement money aligns with its original intent—addressing alleged national‑security and privacy violations by a foreign‑owned app—others view the infusion of funds as a welcome boost for the city’s visibility and tourism.\n\nABC News reported that the DOJ’s vetting process is intended to ensure compliance with legal and fiscal standards. The allocation has been covered by a range of outlets, including *The Washington Post*, *The New York Times*, the BBC, the *Baltimore Sun*, and local station WBFF, all of which emphasize the symbolic nature of the proposed arch and ballroom. Despite extensive coverage, a precise construction timeline has not been disclosed.\n\nCritics contend that directing settlement proceeds toward projects associated with former President Donald Trump blurs the line between public benefit and partisan advantage, raising concerns about fiscal transparency and the politicization of public resources. Supporters counter that the capital’s infrastructure can benefit from high‑visibility projects that may stimulate tourism and foster civic pride.\n\nLawmakers are expected to pursue congressional oversight, with possible inquiries or hearings to examine the decision‑making process, the DOJ’s methodology, and the broader appropriateness of using settlement funds for such purposes. The implementation phase will involve design, contracting, and construction of the arch, ballroom, and related beautification works. Stakeholders anticipate that the projects could become operational within the next few years, though specific milestones remain undefined.\n\nThe redirection of $300 million from the TikTok settlement to fund Trump‑linked construction in Washington, D.C., underscores the intersection of legal settlements, executive discretion, and partisan politics. While the DOJ’s review provides a procedural safeguard, the initiative has already sparked debate over fiscal stewardship and the symbolic messaging of public works. Upcoming congressional scrutiny and the practical rollout of the arch and ballroom will determine whether the “Washington makeover” fulfills its public‑interest goals or serves as a cautionary example of politicized resource allocation.",
+    "category": "🌍 World",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-07",
+    "time": "21:39",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      {
+        "fact": "The White House allocated $300 million from a TikTok settlement to fund construction projects in Washington, D.C. linked to former President Donald Trump, including an arch and a ballroom.",
+        "sources": [
+          "The Washington Post",
+          "The New York Times",
+          "Los Angeles Times",
+          "BBC",
+          "CNN",
+          "CNBC",
+          "NBC News",
+          "ABC News",
+          "The Guardian",
+          "Forbes",
+          "Newsweek",
+          "Baltimore Sun",
+          "i24NEWS",
+          "The Verge"
+        ]
+      },
+      {
+        "fact": "The Department of Justice (DOJ) reviewed and “thoroughly vetted” the use of the settlement funds for the D.C. projects.",
+        "sources": [
+          "ABC News"
+        ]
+      },
+      {
+        "fact": "Senator JD Vance publicly defended the use of the settlement money for the projects.",
+        "sources": [
+          "Newsweek"
+        ]
+      },
+      {
+        "fact": "The settlement amount referenced is $300 million.",
+        "sources": [
+          "All listed articles"
+        ]
+      },
+      {
+        "fact": "The projects are described as a “Washington makeover” or “DC beautification” effort.",
+        "sources": [
+          "The New York Times",
+          "Baltimore Sun",
+          "WBFF"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "event": "TikTok settlement reached (amount $300 million).",
+        "date": "2023‑??‑??"
+      },
+      {
+        "event": "White House announces allocation of settlement funds to D.C. projects linked to Trump.",
+        "date": "2023‑??‑??"
+      },
+      {
+        "event": "Media reports (Washington Post, NYT, etc.) publish details of the allocation.",
+        "date": "2023‑??‑??"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=119",
+    "featured": true
+  },
+  {
     "id": 118,
     "title": "Eisenkot says he is ready to form Israeli government",
     "summary": "**Gadi Eisenkot Moves to Form Emergency Government, Threatening Netanyahu’s Grip on Power**",
@@ -23,7 +102,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=118",
-    "featured": true
+    "featured": false
   },
   {
     "id": 117,

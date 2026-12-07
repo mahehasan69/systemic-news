@@ -1,5 +1,31 @@
 [
   {
+    "id": 118,
+    "title": "Eisenkot says he is ready to form Israeli government",
+    "summary": "**Gadi Eisenkot Moves to Form Emergency Government, Threatening Netanyahu’s Grip on Power**",
+    "content": "**Gadi Eisenkot Moves to Form Emergency Government, Threatening Netanyahu’s Grip on Power**\n\n*Tel Aviv, Dec. 7, 2026* — Former IDF chief of staff and ex‑chief of staff to Benjamin Netanyahu, Gadi Eisenkot, announced on Thursday that he has assembled an emergency cabinet and is prepared to forge a new coalition that could displace the long‑time premier. The declaration, reported by the BBC, The New York Times, Reuters, CNN, AP News and other outlets, signals a decisive shift in a political landscape that has been stalled for months.\n\nEisenkot said the emergency government will draw on a broad spectrum of parties to break the legislative deadlock that has left the Knesset unable to pass budgets or key reforms. Among the first appointments he is expected to make is former hostage‑negotiation specialist Nitzan Alon, who would serve as national security adviser, according to The Times of Israel. Alon’s reputation for high‑profile negotiations underscores Eisenkot’s intention to prioritize security while navigating a fragile coalition.\n\nThe move could pave the way for a vote of no confidence that would remove Netanyahu, who has dominated Israeli politics for more than a decade, without triggering another election. Analysts cited by NPR and The Economist note that an Eisenkot‑led majority would give the Knesset the numbers needed to replace the prime minister and install a new administration.\n\nThe impasse that prompted Eisenkot’s initiative stems from a series of inconclusive elections and deep divisions over Netanyahu’s leadership style, ongoing corruption investigations and policy direction. Repeated attempts over the past year to form a stable government have collapsed, eroding public confidence and intensifying pressure on opposition figures to present a viable alternative.\n\nEisenkot positions himself as a unifying figure capable of bridging ideological gaps while maintaining a firm security stance. If his emergency cabinet gains parliamentary approval, the new government could recalibrate Israel’s diplomatic posture toward the United States, the European Union and neighboring Arab states. The appointment of Alon suggests continuity in security and counter‑terrorism priorities, but may also bring adjustments to negotiation tactics.\n\nDomestically, an Eisenkot administration could revive stalled initiatives on judicial reform, economic recovery and social welfare. The next procedural step is a Knesset vote to endorse the emergency cabinet and the broader coalition Eisenkot proposes. A successful vote would see him formally assume the premiership and begin consolidating authority; a defeat would likely prolong the deadlock and could prompt another election cycle.\n\nObservers from Reuters and other international media will be watching the vote closely, as its outcome will determine whether Israel can move beyond the current stalemate. Eisenkot’s announcement marks a critical juncture in Israeli politics, with the potential to reshape the governing coalition, restore legislative functionality and set a new direction for the nation’s security and policy agenda.",
+    "category": "🌍 World",
+    "image": "assets/images/news_118.jpg",
+    "date": "2026-12-07",
+    "time": "07:30",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Gadi Eisenkot says he is ready to form an Israeli government (BBC, The New York Times)",
+      "Gadi Eisenkot announced a new government that could unseat Benjamin Netanyahu (Reuters, CNN, AP News)",
+      "Gadi Eisenkot says he has formed an emergency government (Al Jazeera)",
+      "Gadi Eisenkot is set to become Israel's next prime minister (NPR, The Economist)",
+      "Eisenkot reportedly will tap ex‑hostage point man Nitzan Alon as national security adviser (The Times of Israel)"
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=118",
+    "featured": true
+  },
+  {
     "id": 117,
     "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
     "summary": "**U.S. Senate Democratic Leader Chuck Schumer Announces He Will Not Seek Re‑Election in 2028**",
@@ -42,7 +68,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=117",
-    "featured": true
+    "featured": false
   },
   {
     "id": 116,

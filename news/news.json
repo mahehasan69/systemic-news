@@ -1,5 +1,33 @@
 [
   {
+    "id": 121,
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "summary": "**Microsoft Warns AI Could Slip Beyond Human Control as Early as Next Year, Calls for Immediate Legislation**",
+    "content": "**Microsoft Warns AI Could Slip Beyond Human Control as Early as Next Year, Calls for Immediate Legislation**\n\nMicrosoft has issued an urgent warning that humanity may lose control of artificial‑intelligence (AI) systems as soon as next year. The company’s chief executive and president have repeatedly urged governments to enact AI‑safety legislation without delay, a message that has been echoed by major news outlets including the BBC, The Times, Yahoo and two AOL publications.\n\nIn a recent interview cited by the BBC, Microsoft’s CEO said the world is “living on borrowed time” with respect to AI safety, suggesting that the rapid pace of development could outstrip existing safeguards. The Times added that Microsoft believes a loss of control could occur as early as 2025. Yahoo reported the president’s description of AI as “slipping beyond our control,” while an AOL.com article highlighted his call for immediate AI‑safety laws.\n\nMicrosoft’s concerns focus on two interrelated risks. First, a loss of control over advanced AI systems could jeopardise security, privacy and economic stability. Second, the company argues that current regulatory frameworks are inadequate to manage the speed and scale of AI deployment, creating an urgent legislative gap that must be closed.\n\nThe warning fits within a broader, long‑standing debate over AI governance. Although Microsoft has not disclosed specific technical details, its statements align with a growing chorus of industry voices cautioning that large‑scale machine‑learning models can behave unpredictably when pushed beyond their original design parameters. Given Microsoft’s prominence in cloud computing and AI research, its assessment carries significant weight, and the repeated coverage by reputable outlets underscores the seriousness of the issue.\n\nIf AI systems become difficult to steer or contain, the consequences could extend to critical infrastructure, financial markets and national security. The prospect of losing control within a single year narrows the window for policymakers to develop and implement effective safeguards. Microsoft’s call for legislation marks a shift from voluntary industry standards toward formal legal requirements, a move that could reshape how AI is developed, tested and deployed worldwide.\n\nIn the wake of the statements, industry groups and legislators are expected to intensify discussions around AI safety. Microsoft’s president has outlined next steps that include drafting and passing laws addressing transparency, accountability and risk mitigation. Stakeholders are likely to convene at upcoming policy forums, and many governments may look to existing models—such as the European Union’s AI Act—as templates for rapid legislative action.\n\nThe key takeaway is that the window to act on AI safety may be closing faster than many anticipated. With the possibility of losing control over AI systems as early as next year, Microsoft’s leadership is urging a coordinated, legislative response to ensure that the technology’s benefits are not outweighed by its risks. The call for immediate action signals a pivotal moment for global AI governance, where the balance between innovation and safety will be decided in the coming months.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_121.jpg",
+    "date": "2026-12-08",
+    "time": "20:12",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Microsoft warned that the world is \"on borrowed time\" with AI safety (BBC).",
+      "Microsoft warned that we may lose control of AI as soon as next year (The Times).",
+      "Microsoft's boss issued a horror warning describing AI as \"living on borrowed time\" (AOL.co.uk).",
+      "Microsoft's president warned that AI is \"slipping beyond our control\" (Yahoo).",
+      "Microsoft's president called for AI safety laws now (AOL.com)."
+    ],
+    "timeline": [
+      "Potential loss of AI control could occur as early as next year (per The Times)."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=121",
+    "featured": true
+  },
+  {
     "id": 120,
     "title": "Watch: What we know about UK's under-16s social media ban",
     "summary": "**UK to Ban Social‑Media Access for Under‑16s from 26 May, Backed by £10 Million Study**",
@@ -41,7 +69,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=120",
-    "featured": true
+    "featured": false
   },
   {
     "id": 119,

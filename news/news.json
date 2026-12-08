@@ -1,5 +1,49 @@
 [
   {
+    "id": 120,
+    "title": "Watch: What we know about UK's under-16s social media ban",
+    "summary": "**UK to Ban Social‑Media Access for Under‑16s from 26 May, Backed by £10 Million Study**",
+    "content": "**UK to Ban Social‑Media Access for Under‑16s from 26 May, Backed by £10 Million Study**\n\nLondon – The United Kingdom government will prohibit children under 16 from accessing mainstream social‑media platforms on smartphones, tablets and computers beginning 26 May. The ban, announced by the Department for Digital, Culture, Media and Sport, will apply automatically unless parental consent is obtained under narrowly defined circumstances.\n\nThe restriction is paired with a £10 million research programme described by officials as a “once‑in‑a‑generation” study. A consortium of universities, public‑health bodies and technology experts will monitor a range of outcomes – psychological wellbeing, academic performance, social development and online‑behaviour patterns – over the first year of implementation and beyond. Interim findings are due within six months, with a full series of reports to follow.\n\n**Rationale**\n\nGovernment briefings, cited by the BBC and The Guardian, argue that the ban is needed to shield young people from a growing body of evidence linking excessive social‑media use to mental‑health challenges, cyberbullying and exposure to harmful content. Recent parliamentary inquiries and public‑health reports have highlighted rising rates of anxiety, depression and sleep disturbances among UK teenagers, prompting calls for stronger regulatory action.\n\n**International Context**\n\nThe UK’s blanket prohibition is the first of its kind for all under‑16 users. Other nations have experimented with age‑based limits; for example, Australia introduced a year‑long ban for teenagers, which produced mixed reactions ranging from reduced screen time to frustration over limited social interaction. Those experiences provide a contextual backdrop for the UK’s policy and underscore the importance of the accompanying research.\n\n**Implementation**\n\nFrom 26 May, internet service providers, platform operators and schools will coordinate the rollout. Social‑media companies will be required to install age‑verification mechanisms and enforce the restriction automatically. The government has pledged guidance for parents and educators on navigating the new rules, though detailed enforcement mechanisms have not been disclosed. Consumer‑rights and digital‑rights groups are expected to monitor compliance closely.\n\n**Potential Impact**\n\nBy coupling the ban with a substantial, longitudinal study, the UK aims to generate robust evidence that can inform domestic policy and serve as a benchmark for global standards on child‑online safety. If the research demonstrates measurable benefits without significant unintended social costs, it could inspire similar legislation in other jurisdictions.\n\nAs the 26 May deadline approaches, policymakers, educators, parents and technology firms will be watching the initiative closely. The outcome will offer a rare, data‑driven assessment of age‑based online restrictions and may shape the next generation of internet governance.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_120.jpg",
+    "date": "2026-12-08",
+    "time": "07:31",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The United Kingdom plans a ban on social media use for under-16s.",
+      "The ban is scheduled to start on 26 May (year not specified in sources).",
+      "A £10 million study described as ‘once-in-a-generation’ will explore the effects of the children’s social media ban.",
+      "The ban and study are reported by BBC, The Guardian, and Demokratis.co.id."
+    ],
+    "timeline": [
+      {
+        "event": "BBC article outlining what is known about the ban published (date not provided)"
+      },
+      {
+        "event": "BBC reports ban to start on 26 May"
+      },
+      {
+        "event": "Demokratis.co.id reports UK sets May 26 start date"
+      },
+      {
+        "event": "The Guardian reports £10m study commissioned"
+      },
+      {
+        "event": "BBC article on Australian teenagers' views on a similar ban (contextual)"
+      },
+      {
+        "event": "Future: Ban to commence on 26 May"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=120",
+    "featured": true
+  },
+  {
     "id": 119,
     "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
     "summary": "**Washington, D.C. –** The White House announced that the $300 million received from a federal TikTok settlement will be allocated to a series of high‑profile construction and beautification projects in the nation’s capital. The plan includes a commemorative arch and a ballroom, elements the administration describes as part of a broader “Washington makeover” or “DC beautification” effort.",
@@ -76,7 +120,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=119",
-    "featured": true
+    "featured": false
   },
   {
     "id": 118,

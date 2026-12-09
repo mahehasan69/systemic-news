@@ -1,5 +1,83 @@
 [
   {
+    "id": 123,
+    "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+    "summary": "**BBC’s £150 Council‑Tax Levy Stirs Controversy Among Local Authorities and Politicians**",
+    "content": "**BBC’s £150 Council‑Tax Levy Stirs Controversy Among Local Authorities and Politicians**\n\nThe British Broadcasting Corporation has put forward a £150 household levy to be added to council tax bills, a move that could replace the long‑standing television licence fee. The proposal, confirmed by the BBC and publicly supported by Labour shadow culture minister Lisa Nandy, has provoked sharp criticism from local councils, opposition politicians and members of the public.\n\n**Political backing and media coverage**\n\nFollowing the BBC’s announcement that a household levy is under consideration as part of its wider funding reform, Lisa Nandy affirmed the plan’s viability, giving it additional political weight. The *Times* described the charge as a “poll‑tax‑style” levy, while LBC repeated the £150 figure and called it a central element of the reform. The *Telegraph* reported that councils have warned the BBC that such a levy “will not work,” underscoring the depth of local opposition.\n\n**Local authorities warn of fiscal fallout**\n\nCouncils across England have expressed alarm that attaching the levy to council tax could trigger a surge in non‑payment. The BBC itself noted that authorities fear a rise in council‑tax arrears, and the *Times* highlighted concerns about mass evasion if the BBC fee is added to existing tax bills. In Northamptonshire, both district councils are actively seeking additional support to balance their books, reflecting the broader fiscal pressure facing local governments.\n\n**Underlying pressures**\n\nThe debate sits at the intersection of two pressing challenges. The BBC is confronting a looming decision on the future of its licence fee and is seeking a sustainable financing model to fund reforms while preserving its public‑service remit. At the same time, local authorities are grappling with tighter budgets, heightened by inflation, rising demand for services and limited central‑government grants. Proponents argue that a £150 levy would spread the cost of BBC services across all households, but critics contend that it would add to the financial strain on families already coping with high living costs.\n\n**Broader implications**\n\nPublic criticism of the funding model is growing, with concerns that a compulsory addition to council tax could be perceived as a regressive “poll tax” reminiscent of past unpopular measures. Council warnings of mass evasion raise the prospect of reduced revenue for both local authorities and the BBC, potentially creating a feedback loop of financial shortfalls. The proposal also arrives at a politically sensitive moment, as parties position themselves on either side of the licence‑fee debate.\n\n**Next steps**\n\nA decision on the licence fee and any associated levy is expected in the coming months. The Department for Digital, Culture, Media & Sport (DCMS) is slated to issue further statements on implementation details. Local authorities have signalled they will continue to press the government for clarity on how the levy would be administered and what safeguards could be introduced to prevent widespread non‑payment.\n\n**Conclusion**\n\nThe £150 BBC levy has moved from a funding concept to a flashpoint of public‑policy debate. While the broadcaster seeks a reliable revenue stream to fund its reforms, councils warn that attaching the charge to council tax could provoke non‑payment, increase household financial pressure and spark broader criticism of the public‑service model. The outcome will depend on forthcoming decisions from the licence‑fee review and DCMS, and on whether a compromise can be reached that satisfies both the BBC’s funding needs and the fiscal realities of local government.",
+    "category": "🌍 World",
+    "image": "assets/images/news_123.jpg",
+    "date": "2026-12-09",
+    "time": "20:26",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      {
+        "fact": "BBC backs plan to add £150 to every home’s council tax",
+        "source": "The Times"
+      },
+      {
+        "fact": "Councils warn adding BBC levy to council tax could see non‑payment rise",
+        "source": "BBC"
+      },
+      {
+        "fact": "Household levy being considered for BBC funding, confirmed by Lisa Nandy",
+        "source": "BBC"
+      },
+      {
+        "fact": "Local authorities fear mass council tax evasion if BBC fee is added",
+        "source": "The Times"
+      },
+      {
+        "fact": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "source": "BBC"
+      },
+      {
+        "fact": "Both Northamptonshire councils are seeking support to help balance their books",
+        "source": "BBC"
+      },
+      {
+        "fact": "£150 ‘poll tax’ levy on top of council tax is being discussed for BBC funding reform",
+        "source": "LBC"
+      },
+      {
+        "fact": "Councils warn Burnham that a BBC ‘poll tax’ will not work",
+        "source": "The Telegraph"
+      }
+    ],
+    "timeline": [
+      {
+        "event": "BBC confirms a household levy is being considered",
+        "source": "BBC"
+      },
+      {
+        "event": "Lisa Nandy publicly confirms the levy consideration",
+        "source": "BBC"
+      },
+      {
+        "event": "The Times reports BBC backs a £150 addition to council tax",
+        "source": "The Times"
+      },
+      {
+        "event": "Local councils issue warnings about non‑payment and evasion risks",
+        "source": "BBC, The Times, The Telegraph"
+      },
+      {
+        "event": "LBC reports the £150 ‘poll tax’ is under discussion",
+        "source": "LBC"
+      },
+      {
+        "event": "Criticism grows as licence fee decision approaches",
+        "source": "BBC"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=123",
+    "featured": true
+  },
+  {
     "id": 122,
     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
     "summary": "A projectile attributed to Yemen’s Houthi forces struck the Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people and causing visible damage to the building, officials said. The attack was confirmed by a range of international news organisations, including the BBC, Reuters, Al Jazeera, CNN and The New York Times, which reported the same core details.",
@@ -26,7 +104,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=122",
-    "featured": true
+    "featured": false
   },
   {
     "id": 121,

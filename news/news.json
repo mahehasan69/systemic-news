@@ -1,5 +1,34 @@
 [
   {
+    "id": 122,
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "summary": "A projectile attributed to Yemen’s Houthi forces struck the Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people and causing visible damage to the building, officials said. The attack was confirmed by a range of international news organisations, including the BBC, Reuters, Al Jazeera, CNN and The New York Times, which reported the same core details.",
+    "content": "A projectile attributed to Yemen’s Houthi forces struck the Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people and causing visible damage to the building, officials said. The attack was confirmed by a range of international news organisations, including the BBC, Reuters, Al Jazeera, CNN and The New York Times, which reported the same core details.\n\nSaudi authorities said the strike resulted in thirteen injuries, though the nature of those injuries has not been disclosed. Emergency responders arrived at the scene shortly after the impact, and the tower sustained structural damage. While the exact time of the incident was not specified, some sources indicated that a warning was issued before the projectile arrived, suggesting the attack may have been anticipated to some degree.\n\nThe projectile has been identified as having been launched by the Houthi movement, a Yemen‑based militant group that has previously targeted Saudi interests. The specific type of weapon was not detailed in the reports, but the attribution to the Houthis was consistent across coverage. The Kingdom Tower, a high‑profile landmark in the Saudi capital, was the focal point of the attack, underscoring the group’s ability to reach urban centres.\n\nThe incident has been widely reported across the global media landscape, with news aggregators and major wire services echoing the same factual framework: a Houthi‑linked projectile hit the Kingdom Tower, at least thirteen individuals were injured, and the structure suffered damage. This uniform reporting points to a consensus among journalists that the core facts are reliable.\n\nNo further details about investigations, security responses or repair plans have been released. Authorities have not announced immediate steps for forensic analysis, heightened security around critical infrastructure, or medical follow‑up for the injured.\n\nThe confirmed strike on Riyadh’s Kingdom Tower highlights the ongoing risk of cross‑border attacks in the region and underscores the need for continued monitoring as Saudi officials and international observers await further clarification on the incident’s aftermath.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_122.jpg",
+    "date": "2026-12-09",
+    "time": "05:27",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A projectile attributed to Yemen's Houthi forces struck the Kingdom Tower in Riyadh, Saudi Arabia.",
+      "Saudi officials reported at least 13 people were injured in the attack.",
+      "The tower sustained damage according to multiple news outlets (BBC, Reuters, Al Jazeera, CNN, The New York Times, etc.).",
+      "The incident was reported by a wide range of international media sources."
+    ],
+    "timeline": [
+      "Warning (reported by some outlets) – unspecified time before the strike.",
+      "Projectile strike on Kingdom Tower – date not provided in source texts.",
+      "Immediate reporting of injuries (13) and damage – shortly after the strike."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=122",
+    "featured": true
+  },
+  {
     "id": 121,
     "title": "World on borrowed time with AI safety, Microsoft warns",
     "summary": "**Microsoft Warns AI Could Slip Beyond Human Control as Early as Next Year, Calls for Immediate Legislation**",
@@ -25,7 +54,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=121",
-    "featured": true
+    "featured": false
   },
   {
     "id": 120,

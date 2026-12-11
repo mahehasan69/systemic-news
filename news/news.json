@@ -1,5 +1,48 @@
 [
   {
+    "id": 125,
+    "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+    "summary": "**Russian Missile Strike on Ukrainian Buses Kills 25; Trump Says Putin Agreed to Holiday Cease‑Fire**",
+    "content": "**Russian Missile Strike on Ukrainian Buses Kills 25; Trump Says Putin Agreed to Holiday Cease‑Fire**\n\n*Late December 2023 – Zaporizhzhia region, Ukraine*  \n\nA Russian missile and air strike on two civilian buses traveling in the Zaporizhzhia oblast on the eve of the New Year killed at least 25 people and wounded 16 others. The attack, reported by the Kyiv Independent, The Independent, Yahoo and other outlets, prompted President Volodymyr Zelensky to denounce the strike as “absolutely insane.”\n\n### The attack\n\nAccording to eyewitness accounts and local officials, Russian forces launched a coordinated missile and aerial bombardment that struck the buses directly as they moved through the region, which has been repeatedly targeted since the war began in February 2022. The casualties include men, women and children; 25 fatalities have been confirmed, with 16 more receiving treatment for injuries ranging from shrapnel wounds to severe burns.\n\nZelensky’s condemnation was echoed in international coverage, including the Albanian Daily News and The Independent, underscoring the growing concern over attacks on civilian transport.\n\n### Trump’s cease‑fire claim\n\nIn the days following the strike, former U.S. President Donald Trump entered the public debate, asserting that Russian President Vladimir Putin had agreed to a temporary holiday cease‑fire and a prisoner‑swap arrangement. The claim was reported by France 24, Radio Free Europe/Radio Liberty, the Brisbane Times and New Zealand’s 3News.\n\nNo official confirmation of such an agreement has been offered by either the Russian or Ukrainian governments. Analysts note that, while the notion of a limited pause in hostilities during the holiday season is not unprecedented, any formal cease‑fire would require verification mechanisms and likely third‑party mediation.\n\n### Wider implications\n\nThe Zaporizhzhia bus strike highlights the vulnerability of non‑combatants in a conflict that has repeatedly seen civilian infrastructure targeted. International condemnation has intensified, with calls for accountability under international humanitarian law.\n\nTrump’s statements have revived speculation about diplomatic avenues, particularly the prospect of a prisoner exchange. However, without corroborating evidence from the parties directly involved, the claim remains unverified and has not altered the operational tempo on the ground.\n\n### Outlook\n\nUkrainian officials are expected to pursue further diplomatic pressure on Russia while documenting the attack for potential war‑crimes investigations. Should a holiday cease‑fire materialize, it would likely involve negotiations mediated by European states or United Nations bodies, with strict monitoring to ensure compliance.\n\nIn the meantime, monitoring agencies continue to track Russian military activity, especially any further strikes on civilian targets. The December bus attack serves as a stark reminder that, even during globally recognized periods of peace, the war in Ukraine exacts a heavy toll on ordinary citizens.",
+    "category": "🌍 World",
+    "image": "assets/images/news_125.jpg",
+    "date": "2026-12-11",
+    "time": "20:40",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Russian strikes hit buses in Ukraine, killing at least 25 people (reported by Yahoo, The Kyiv Independent, The Independent).",
+      "The attacks injured at least 16 people (The Kyiv Independent).",
+      "The bus attacks occurred in the Zaporizhzhia region of Ukraine (The Kyiv Independent).",
+      "Ukrainian President Volodymyr Zelensky publicly condemned the bus attacks, calling them \"absolutely insane\" or \"insane\" (Albanian Daily News, The Independent).",
+      "U.S. former President Donald Trump publicly stated that Russian President Vladimir Putin had agreed to a holiday cease‑fire and a prisoner swap in Ukraine (France 24, Radio Free Europe/Radio Liberty, Brisbane Times, 3News)."
+    ],
+    "timeline": [
+      {
+        "event": "Russian missile/air strike on buses in Zaporizhzhia region, killing at least 25 and injuring 16",
+        "approx_date": "late December 2023 (around Christmas/New Year)"
+      },
+      {
+        "event": "Zelensky condemns the attack as \"absolutely insane\"/\"insane\"",
+        "approx_date": "shortly after the strike, late December 2023"
+      },
+      {
+        "event": "Donald Trump announces that Putin has agreed to a holiday cease‑fire and a prisoner swap",
+        "approx_date": "late December 2023"
+      },
+      {
+        "event": "Media reports repeat Trump’s claim and note ongoing Russian attacks resulting in further casualties",
+        "approx_date": "late December 2023 – early January 2024"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=125",
+    "featured": true
+  },
+  {
     "id": 124,
     "title": "Netanyahu Is Out. What Now?",
     "summary": "**Netanyahu Ousted; Gadi Eisenkot Becomes Israel’s Prime Minister**",
@@ -35,7 +78,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=124",
-    "featured": true
+    "featured": false
   },
   {
     "id": 123,

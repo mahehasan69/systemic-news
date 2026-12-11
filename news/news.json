@@ -1,5 +1,43 @@
 [
   {
+    "id": 124,
+    "title": "Netanyahu Is Out. What Now?",
+    "summary": "**Netanyahu Ousted; Gadi Eisenkot Becomes Israel’s Prime Minister**",
+    "content": "**Netanyahu Ousted; Gadi Eisenkot Becomes Israel’s Prime Minister**\n\n*Jerusalem –* Israel’s long‑standing premier Benjamin Netanyahu was removed from office after a confidence vote in the Knesset, clearing the way for former chief of staff Gadi Eisenkot to assume the premiership. Eisenkot secured a majority in the vote and was sworn in as prime minister, announcing the formation of a new government that analysts describe as “fragile.”\n\nThe vote, reported by Reuters, the BBC and Vox, marked the culmination of a parliamentary maneuver that stripped Netanyahu of his authority. While the exact tally was not disclosed, the Knesset expressed no confidence in the incumbent, triggering the constitutional process that transfers executive power to the candidate who can command a majority. Eisenkot’s victory in that vote was the immediate catalyst for the leadership change.\n\nEisenkot’s ascent comes amid heightened political volatility. The coalition he assembled is characterized as delicate, reflecting the fragmented nature of Israel’s parliamentary landscape. The Middle East Institute and Reuters note that the government’s stability will depend on the continued support of a diverse array of parties, each with its own policy priorities. The term “fragile” signals that the coalition may face challenges in maintaining cohesion as it confronts pressing domestic and security issues.\n\nNetanyahu’s removal ends a tenure that spanned multiple terms and was defined, in part, by the October 7 Gaza conflict. The war, which erupted while he was in office, remains a central element of his political legacy and continues to shape public discourse in Israel and abroad. The conflict’s aftermath has left deep scars on Israeli society and has been a focal point of debate over security, humanitarian concerns and diplomatic relations. Although the verified sources do not detail Eisenkot’s specific policies on Gaza, the shadow of the Oct. 7 war looms over the new administration’s agenda, influencing both internal deliberations and external expectations.\n\nThe leadership transition also marks the end of an era in which Netanyahu projected a strong, often polarizing, presence on the world stage. International observers are watching closely, given Israel’s pivotal role in Middle Eastern geopolitics, its strategic partnerships and its ongoing security challenges. The fragile nature of the new coalition suggests that policy continuity may be tested, particularly in areas such as defense, settlement activity and relations with neighboring states.\n\nEisenkot’s government faces three immediate tasks. First, it must solidify parliamentary support to survive potential no‑confidence motions, a process that will likely involve negotiations with coalition partners and concessions on key legislative items. Second, it must address the lingering humanitarian and security concerns stemming from the Oct. 7 Gaza conflict, balancing domestic pressure for security with international calls for humanitarian relief. Third, the prime minister is expected to engage with foreign leaders to reassure allies and signal continuity in Israel’s strategic commitments, even as internal dynamics evolve.\n\nIn sum, the ouster of Benjamin Netanyahu and the installation of Gadi Eisenkot as Israel’s prime minister represent a watershed moment in Israeli politics. The confidence vote that triggered the change underscores the potency of parliamentary mechanisms in reshaping leadership, while the fragile coalition that now underpins Eisenkot’s government highlights the challenges ahead. As Israel navigates this transitional phase, the world will be watching how the new administration balances governance, security and diplomacy in a region where every shift reverberates far beyond its borders.",
+    "category": "🌍 World",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-11",
+    "time": "03:13",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Benjamin Netanyahu was removed from office as Prime Minister of Israel.",
+      "Gadi Eisenkot won a confidence vote and assumed the role of Prime Minister.",
+      "The new government formed under Eisenkot is described as fragile.",
+      "Netanyahu's tenure included the Oct. 7 Gaza conflict, which is noted as part of his legacy."
+    ],
+    "timeline": [
+      {
+        "event": "Netanyahu removed as Prime Minister of Israel",
+        "source": "Multiple (NYT video, Reuters, BBC, ABC, CNN, etc.)"
+      },
+      {
+        "event": "Gadi Eisenkot wins confidence vote in the Knesset",
+        "source": "Reuters, BBC, Vox"
+      },
+      {
+        "event": "Eisenkot forms a fragile new government",
+        "source": "Reuters, Middle East Institute"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=124",
+    "featured": true
+  },
+  {
     "id": 123,
     "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
     "summary": "**BBC’s £150 Council‑Tax Levy Stirs Controversy Among Local Authorities and Politicians**",
@@ -75,7 +113,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=123",
-    "featured": true
+    "featured": false
   },
   {
     "id": 122,

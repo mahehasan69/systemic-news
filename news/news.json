@@ -1,5 +1,62 @@
 [
   {
+    "id": 126,
+    "title": "What We Know About the Suspect in the Mosque Shooting",
+    "summary": "**Milwaukee Islamic Center Shooting Claims Lives in Targeted Hate Attack**",
+    "content": "**Milwaukee Islamic Center Shooting Claims Lives in Targeted Hate Attack**\n\n*Milwaukee, Wis.* – A gunman opened fire inside the Milwaukee Islamic Center – also known as the Milwaukee Mosque or Islamic Dawah Center – on a weekday afternoon, killing at least one worshipper, wounding another, and prompting police to fatally shoot the attacker. The assailant, who wore a swastika on his clothing, livestreamed the assault, allowing the incident to be captured and shared on social media before law‑enforcement intervened.\n\n**The Attack**\n\nShots rang out as congregants gathered at the center during daylight hours. A bystander’s livestream showed the shooter moving through the building, firing indiscriminately. Emergency responders arrived within minutes, engaged the gunman in a gunfight, and ultimately killed him. Police officials described the incident as a “targeted attack on the Muslim community,” emphasizing its hate‑motivated nature.\n\n**Casualties**\n\nEarly reports from The New York Times, CNN, Reuters, NBC, CBS and DW.com confirmed at least one fatality and one injury. Local station WISN later reported two deaths, a figure that has not been independently verified at the time of writing. Authorities have not released the victims’ names, but families are expected to be notified as the investigation proceeds.\n\n**Context and Motive**\n\nThe Milwaukee Islamic Center has long served as a hub for worship, interfaith dialogue and community outreach in the city. The presence of a swastika on the shooter’s attire – a symbol associated with extremist ideologies – reinforced police assessments that the assault was hate‑based. Al Jazeera noted that the incident may reflect broader influences of right‑wing rhetoric, though investigators have not yet confirmed any ideological affiliation.\n\n**Community Reaction**\n\nLocal religious leaders, city officials and civil‑rights groups expressed profound grief and alarm, warning that the attack could deepen trauma among Milwaukee’s Muslim population, which has already faced rising anti‑Islamic sentiment nationwide. The mayor’s office and the Wisconsin governor’s office condemned the shooting as an affront to religious freedom and pledged resources to support the victims’ families. Vigils and memorial services are being organized to demonstrate solidarity with the Muslim community.\n\n**Law‑Enforcement Response and Investigation**\n\nPolice used lethal force to neutralize the shooter, a decision that has sparked discussion about active‑shooter protocols when a protected religious group is targeted. A comprehensive investigation is under way. Authorities are reviewing the livestream footage, the shooter’s social‑media activity and any manifestos that might illuminate his motivations. While the attacker’s identity has not yet been disclosed, investigators are examining his background, possible affiliations and whether he acted alone or was linked to extremist networks. Victim names, forensic findings and details of the police response are expected to be released in the coming days.\n\n**Legal Implications**\n\nIf additional suspects are identified, they will face prosecution under Wisconsin’s state hate‑crime statutes and applicable federal laws. The shooting underscores the persistent threat of hate‑motivated violence in the United States and the need for stronger protections for places of worship.\n\n**Looking Ahead**\n\nThe Milwaukee Islamic Center shooting serves as a stark reminder of the dangers posed by extremist hate. While the swift police response prevented further loss of life, the incident raises urgent questions about the roots of such extremism and the measures required to safeguard vulnerable communities. As investigations continue and the city mourns, officials and community leaders are calling for comprehensive strategies to counter hate‑based threats and uphold religious liberty nationwide.",
+    "category": "🏥 Health",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-12",
+    "time": "10:58",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A shooting occurred at the Milwaukee Islamic Center (also referred to as Milwaukee Mosque or Islamic Dawah Center) in Milwaukee, Wisconsin, USA.",
+      "At least one person was killed in the attack.",
+      "At least one person was injured.",
+      "The shooter was shot dead by police after the attack.",
+      "The shooter was seen wearing a swastika on his clothing.",
+      "Police described the incident as a \"targeted attack on the Muslim community\".",
+      "Multiple news outlets (NYT, CNN, Al Jazeera, Reuters, NBC, CBS, Fox6, etc.) reported the event."
+    ],
+    "timeline": [
+      {
+        "event": "Shooting begins at Milwaukee Islamic Center",
+        "source": "Multiple outlets (NYT, CNN, Reuters)"
+      },
+      {
+        "event": "Shooter livestreamed the attack",
+        "source": "Fox6 News Milwaukee"
+      },
+      {
+        "event": "One (or two) victims killed and at least one injured",
+        "source": "NYT, CNN, Reuters, NBC, CBS, DW.com; also WISN (reports two dead)"
+      },
+      {
+        "event": "Police respond to the scene and engage shooter",
+        "source": "NYT, CNN, Reuters, NBC, CBS"
+      },
+      {
+        "event": "Shooter, who was wearing a swastika, is shot dead by police",
+        "source": "Reuters, NBC, CBS, DW.com"
+      },
+      {
+        "event": "Police publicly label the incident a targeted attack on the Muslim community",
+        "source": "CBS News"
+      },
+      {
+        "event": "Media outlets publish follow‑up details and investigations",
+        "source": "NYT, Al Jazeera, Kansas City Star, USA Today, Milwaukee Journal Sentinel"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=126",
+    "featured": true
+  },
+  {
     "id": 125,
     "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
     "summary": "**Russian Missile Strike on Ukrainian Buses Kills 25; Trump Says Putin Agreed to Holiday Cease‑Fire**",
@@ -40,7 +97,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=125",
-    "featured": true
+    "featured": false
   },
   {
     "id": 124,

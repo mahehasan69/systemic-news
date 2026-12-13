@@ -1,5 +1,36 @@
 [
   {
+    "id": 128,
+    "title": "Widespread damage seen in town of Baric after factory explosion",
+    "summary": "**Massive Explosion at Serbia’s Prva Iskra Baric Explosives Plant Claims Dozens of Lives**",
+    "content": "**Massive Explosion at Serbia’s Prva Iskra Baric Explosives Plant Claims Dozens of Lives**\n\n*Belgrade, 13 December 2026* – A series of powerful detonations ripped through the Prva Iskra Baric explosives factory near Belgrade on Tuesday, killing at least 11‑13 people and wounding more than 1,600. The blast, described by officials as a cascade of secondary explosions, devastated the plant’s infrastructure, damaged surrounding buildings and forced the evacuation of the nearby town of Baric.\n\n**Immediate aftermath**\n\nEmergency crews arrived within minutes, treating victims with burns, shrapnel injuries and trauma. Hospitals across the region reported a surge of patients, and rescue teams worked through the night to extract survivors from the rubble. By the following day, the confirmed death toll stood at 11‑13, while the number of injured exceeded 1,600, making the incident one of the deadliest industrial accidents in recent Serbian history.\n\nSurvivors described a chaotic scene of thick smoke, deafening noise and a lingering fear of further detonations. The blast zone was cordoned off, and authorities ordered the complete evacuation of Baric, relocating residents to temporary shelters while the area was secured.\n\n**National response**\n\nThe Serbian government declared three days of national mourning, lowering flags to half‑staff and suspending public events. Serbian prosecutors opened a criminal investigation into the cause of the explosion. While the precise trigger remains unknown, investigators have not ruled out sabotage and are pursuing all possible lines of inquiry.\n\n**Implications for industry and security**\n\nPrva Iskra Baric is a major supplier of explosives for both defence and civilian purposes, and its proximity to the capital underscores its strategic importance. The scale of the disaster has sparked a nationwide debate on safety standards at high‑risk facilities, the security of defence‑related installations, and the protection of nearby communities.\n\nThe destruction of the plant represents a significant loss of industrial capacity, and extensive damage to surrounding property will require a long‑term reconstruction effort. Health services are already preparing to address the severe psychological trauma reported by survivors and families of the victims.\n\n**Investigation and future measures**\n\nForensic teams are conducting a detailed analysis of the blast site, collecting evidence to determine whether the explosion resulted from an internal malfunction, external interference, or a combination of factors. Should sabotage be confirmed, criminal charges are expected.\n\nIn parallel, the government has pledged to review and tighten safety regulations at all defence‑related facilities to prevent a recurrence. Reconstruction in Baric will begin once the area is declared safe, with plans for temporary housing, infrastructure repair and long‑term community support.\n\n**Conclusion**\n\nThe Baric explosion highlights the vulnerabilities inherent in high‑risk industrial operations and the urgent need for rigorous safety oversight, transparent investigations and comprehensive support for affected communities. As Serbia mourns the loss of life, the ongoing inquiry will shape future policy and determine how the nation moves forward from this devastating event.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_128.jpg",
+    "date": "2026-12-13",
+    "time": "17:19",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A large explosion occurred at an explosives factory in Baric, Serbia, near Belgrade.",
+      "The blast caused fatalities and injured hundreds of people.",
+      "The town of Baric was evacuated following the explosion.",
+      "Serbian authorities declared a period of mourning (three days reported).",
+      "Serbian prosecutors and other officials opened investigations into the cause of the blast."
+    ],
+    "timeline": [
+      "Day 0: Explosion at the Prva Iskra Baric explosives factory.",
+      "Day 0‑1: Immediate evacuations ordered; emergency response deployed.",
+      "Day 1‑3: Serbian government announced three days of national mourning.",
+      "Day 1‑ongoing: Investigations launched by Serbian prosecutors; sabotage considered but not ruled out."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=128",
+    "featured": true
+  },
+  {
     "id": 127,
     "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
     "summary": "**Serbian Explosives Plant Blast Kills 11, Injures Over 1,600**",
@@ -30,7 +61,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=127",
-    "featured": true
+    "featured": false
   },
   {
     "id": 126,

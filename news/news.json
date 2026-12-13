@@ -1,5 +1,38 @@
 [
   {
+    "id": 127,
+    "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+    "summary": "**Serbian Explosives Plant Blast Kills 11, Injures Over 1,600**",
+    "content": "**Serbian Explosives Plant Blast Kills 11, Injures Over 1,600**\n\nBelgrade – A massive explosion ripped through an explosives‑manufacturing plant in Serbia on [date], killing at least 11 people and wounding more than 1,600 others. The blast, described by officials as one of the deadliest industrial accidents in recent Serbian history, completely destroyed the facility and sent shockwaves through the surrounding community.\n\nEmergency crews arrived within minutes, providing on‑site treatment before transporting the majority of the injured to hospitals across the region. Medical personnel said the sheer volume of casualties strained resources, with injuries ranging from minor cuts to severe trauma.\n\nIn response, the government declared a three‑day period of national mourning, lowering flags to half‑mast and urging citizens to observe moments of silence. Spokespersons pledged full support for the victims’ families, outlining forthcoming compensation packages and psychological assistance, though specific details have not yet been released.\n\nInvestigators have been dispatched to determine the cause of the explosion. At present, the origin of the blast remains unconfirmed. While some media outlets, including Fox News, have speculated about sabotage, Serbian officials and independent investigators have found no corroborating evidence. Authorities emphasized that the inquiry will be thorough and transparent, involving forensic analysis of the plant’s remnants, witness testimony, and a review of safety protocols governing explosive materials.\n\nThe disaster raises urgent questions about industrial safety standards in Serbia’s high‑risk manufacturing sector. The government has not disclosed whether prior inspections identified violations at the site, but the scale of the tragedy is expected to prompt a reassessment of regulatory oversight. International observers note that the high number of injuries suggests the explosion’s impact extended well beyond the factory’s perimeter, affecting nearby residential areas and infrastructure. The loss of the plant also carries economic implications, as it supplied specialized explosive products to domestic and regional markets.\n\nAuthorities outlined a two‑fold plan: maintain the mourning period while launching a comprehensive investigation. Prosecutors and safety regulators will collaborate on a final report that will include recommendations to prevent similar incidents. Meanwhile, relief efforts focus on medical care, financial aid, and counseling for the thousands affected. Community leaders have organized volunteer networks to assist families, and official ceremonies will conclude the national mourning.\n\nThe blast serves as a stark reminder of the vulnerabilities inherent in high‑hazard industrial operations. As investigations proceed, their findings are likely to shape future safety policies, influence public confidence in industrial regulation, and determine the extent of support for those whose lives have been irrevocably altered by the explosion.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_127.jpg",
+    "date": "2026-12-13",
+    "time": "02:41",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A large explosion occurred at an explosives factory in Serbia",
+      "At least 11 people were killed",
+      "The incident caused widespread injuries, reported as over 1,600"
+    ],
+    "timeline": [
+      {
+        "event": "Explosion at explosives factory",
+        "date": "Not specified in provided articles"
+      },
+      {
+        "event": "Serbian government declared three days of mourning",
+        "date": "Not specified"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=127",
+    "featured": true
+  },
+  {
     "id": 126,
     "title": "What We Know About the Suspect in the Mosque Shooting",
     "summary": "**Milwaukee Islamic Center Shooting Claims Lives in Targeted Hate Attack**",
@@ -54,7 +87,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=126",
-    "featured": true
+    "featured": false
   },
   {
     "id": 125,

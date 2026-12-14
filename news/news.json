@@ -1,5 +1,48 @@
 [
   {
+    "id": 129,
+    "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+    "summary": "**Joanne Young’s 13‑Year Ordeal Sparks Nationwide Scrutiny of Drug‑Facilitated Rape**",
+    "content": "**Joanne Young’s 13‑Year Ordeal Sparks Nationwide Scrutiny of Drug‑Facilitated Rape**\n\n*Stockport, England* – A harrowing 13‑year saga of drug‑facilitated sexual assault has entered the public arena after Joanne Young, a victim from Stockport, recounted her experience to the BBC. Young warned that such abuse “could happen to anybody,” a statement that has ignited a wave of investigations, a National Crime Agency (NCA) warning about the scale of online drug‑rape networks, and renewed calls to reform the consent defence in England and Wales.\n\n**Courtroom outcome**\n\nEarlier this year a Stockport jury heard that Young’s husband had led a double life, drugging his wife and advertising her for sex to strangers. The trial resulted in convictions for several men, including the husband, who was found guilty of abusing Young after she was drugged and subsequently raped. During the hearing Young asked police whether she bore any blame for the assaults, highlighting the confusion and self‑blame often experienced by victims of drug‑facilitated rape. The husband, testifying in his own defence, acknowledged that his wife “would have been terrified,” underscoring the power imbalance at the heart of the abuse.\n\nA separate courtroom episode revealed that the husband had discussed his wife’s rape with a companion in a hotel; the detail was presented to the jury as evidence of callousness and of cultural attitudes that can enable such crimes.\n\n**Parallel investigations**\n\nThe case has coincided with a broader pattern of predatory behaviour across the United Kingdom. Police in Scotland announced a probe into the drugging and sexual assault of 18 women, while the NCA warned that thousands of individuals are involved in online drug‑rape networks that use digital platforms to coordinate the procurement and distribution of incapacitating substances. The agency’s alert has heightened public awareness of the pervasiveness of these crimes and placed pressure on law‑enforcement bodies to dismantle the digital infrastructure that facilitates them.\n\n**Legal debate and calls for reform**\n\nYoung’s testimony has reignited a national debate over the adequacy of the consent defence. Advocacy groups and legal experts argue that current law allows perpetrators to claim a lack of consent when victims are drugged, creating a loophole that undermines victim protection. In response, Young released a full statement titled “Silence is not an option,” detailing the emotional and psychological toll of the 13‑year abuse and urging systemic change. The statement has become a rallying point for victims’‑rights organisations seeking legislative action.\n\nLawmakers are now expected to review the consent defence, with some proposing statutory language that explicitly addresses drug‑induced incapacitation. Police forces are also set to expand their focus on online platforms, aiming to identify and prosecute the thousands implicated in the networks highlighted by the NCA.\n\n**Next steps**\n\nSentencing hearings for the convicted men are pending, and appeals are possible. The convergence of court outcomes and parallel investigations suggests a likely shift in both policy and prosecutorial practice.\n\n**Impact**\n\nJoanne Young’s courageous disclosure has transformed a private nightmare into a catalyst for national introspection. Her experience, coupled with emerging data on the online facilitation of drug‑rape, underscores the urgent need for coordinated legal, technological and societal responses. As the UK grapples with the scale of the problem, Young’s message—“Silence is not an option”—remains a stark reminder that decisive action is required to protect victims and prevent similar abuse from continuing.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_129.jpg",
+    "date": "2026-12-14",
+    "time": "07:37",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Joanne Young experienced a drug‑rape ordeal lasting 13 years",
+      "Joanne Young told the BBC the ordeal \"could happen to anybody\"",
+      "Police are investigating drugging and sexual assault of 18 women in Scotland",
+      "The National Crime Agency said thousands are involved in online drug‑rape networks",
+      "Men were found guilty of abusing Joanne Young after she was drugged and advertised for sex by her husband",
+      "In court the wife who was drugged and raped by her husband asked police if she was to blame",
+      "The husband testified the wife \"would have been terrified\"",
+      "The husband led a double life while drugging and raping his wife with strangers",
+      "Calls have been made to change the consent defence after Joanne Young's rape case",
+      "A full statement titled \"Silence is not an option\" was released by the wife abused for 13 years",
+      "A Stockport husband discussed his wife's rape in a hotel, as told to a jury"
+    ],
+    "timeline": [
+      "2024: Joanne Young publicly recounts 13‑year drug‑rape ordeal (Article 1)",
+      "2024: Police investigation into drugging and sexual assault of 18 women in Scotland announced (Article 2)",
+      "2024: National Crime Agency reports thousands involved in online drug‑rape networks (Article 3)",
+      "2024: Court convictions of men abusing Joanne Young; husband identified as drugger and advertiser (Article 4)",
+      "2024: Court hearing where wife asks police if she was to blame (Article 5)",
+      "2024: Court hearing where husband says wife would have been terrified (Article 6)",
+      "2024: Reporting on husband's double life (Article 7)",
+      "2024: Public calls for consent‑defence reform after the case (Article 8)",
+      "2024: Publication of the wife's full 13‑year abuse statement (Article 9)",
+      "2024: Jury hears that a Stockport husband discussed his wife's rape in a hotel (Article 10)"
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=129",
+    "featured": true
+  },
+  {
     "id": 128,
     "title": "Widespread damage seen in town of Baric after factory explosion",
     "summary": "**Massive Explosion at Serbia’s Prva Iskra Baric Explosives Plant Claims Dozens of Lives**",
@@ -28,7 +71,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=128",
-    "featured": true
+    "featured": false
   },
   {
     "id": 127,

@@ -1,5 +1,47 @@
 [
   {
+    "id": 130,
+    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "summary": "**G20 Summit at Mar‑a‑Lago Dominated by Ukraine War Tensions and Trump’s “Two‑to‑Tango” Remarks**",
+    "content": "**G20 Summit at Mar‑a‑Lago Dominated by Ukraine War Tensions and Trump’s “Two‑to‑Tango” Remarks**\n\n*Palm Beach, Fla.* – The Group of Twenty (G20) convened this week at President Donald Trump’s Mar‑a‑Lago resort in Palm Beach, Florida. While the agenda covered a wide range of global economic and security issues, the opening sessions were quickly eclipsed by sharp exchanges over the war in Ukraine.\n\n**Trump’s “Two‑to‑Tango” Message**\n\nIn his opening address, President Trump told the assembled heads of state and government, “It takes two to tango,” a comment reported by France 24 and C‑SPAN. The remark was interpreted as a call for shared responsibility between Moscow and Kyiv in ending the conflict. Trump followed the statement with a direct appeal to Ukrainian President Volodymyr Zelenskyy, urging the Ukrainian leader, according to Rediff, to also work toward a resolution.\n\n**Clashing Views on Russia’s Invasion**\n\nThe summit’s diplomatic tone grew more contentious when German politician Friedrich Merz publicly condemned Russia’s actions in Ukraine, a report by DW noted. Russian President Vladimir Putin responded by defending the invasion during his appearance, as covered by Ynetnews. A participant identified only as “Burnham” also denounced Putin, according to The Times. These exchanges underscored the stark divide among G20 members on the legitimacy of Russia’s 2022 invasion and the path to peace.\n\n**“Surf‑and‑Turf” Dinner and Bilateral Deals**\n\nPresident Trump hosted a informal “surf‑and‑turf” dinner for the leaders, an event described by the Associated Press and NBC. The relaxed setting facilitated bilateral talks that culminated in the United States signing economic agreements with India and Vietnam, reported by Al Jazeera. Although the agreements were not detailed in the source material, they signal a continued U.S. focus on expanding trade ties in the Indo‑Pacific region even as security concerns dominated the summit.\n\n**Linking Ukraine and Iran**\n\nTrump also broadened the discussion of conflict resolution, stating that the United States seeks an end to both the Iran and Ukraine wars, a position noted by Ynetnews. No specific proposals for Iran were disclosed, but the comment linked the two crises as part of a broader foreign‑policy objective to reduce regional instability.\n\n**Implications and Outlook**\n\nThe public disagreements—particularly Merz’s challenge to Russia and Putin’s defense of the invasion—highlight the difficulty of achieving consensus within the G20 on security matters. At the same time, the ability to secure bilateral economic deals demonstrates that trade cooperation can proceed despite geopolitical friction, suggesting a compartmentalized approach to multilateral engagement.\n\nLooking ahead, G20 finance and foreign‑policy ministers are expected to continue negotiations on the Ukraine conflict in the days following the summit. The United States is likely to pursue follow‑up discussions with India and Vietnam to implement the newly signed agreements, potentially deepening trade and investment links in the region.\n\n**Conclusion**\n\nThe Mar‑a‑Lago G20 summit illustrated the persistent challenge of reconciling divergent views on the Ukraine war within a forum traditionally centered on economic coordination. The juxtaposition of contentious security debates with concrete economic deals underscores the complex interplay between geopolitics and trade in today’s multilateral landscape. How member states bridge these divides will shape both the immediate diplomatic climate and the longer‑term trajectory of international cooperation.",
+    "category": "🌍 World",
+    "image": "assets/images/news_130.jpg",
+    "date": "2026-12-15",
+    "time": "04:50",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The G20 summit was held at President Donald Trump's Mar-a-Lago resort in Florida, USA.",
+      "World leaders gathered at the summit.",
+      "Ukraine war tensions dominated the opening of the summit.",
+      "President Donald Trump said, \"It takes two to tango,\" implying shared responsibility for ending the Russia‑Ukraine war.",
+      "Trump hosted a surf‑and‑turf dinner for G20 leaders at Mar-a-Lago.",
+      "The United States signed bilateral deals with India and Vietnam during the summit.",
+      "German politician Friedrich Merz publicly called out Russia over the Ukraine war at the summit.",
+      "Russian President Vladimir Putin defended Russia's invasion of Ukraine during his G20 appearance.",
+      "A person named Burnham condemned Putin at the G20 gathering.",
+      "Trump stated he seeks an end to both the Iran and Ukraine wars.",
+      "Trump said Ukrainian President Volodymyr Zelenskyy must also work to end the Russia‑Ukraine war."
+    ],
+    "timeline": [
+      "Opening day: Ukraine war tensions dominate G20 opening (Guardian).",
+      "Trump makes \"two to tango\" comment defending Putin (France 24, C‑SPAN).",
+      "Trump hosts surf‑and‑turf dinner for leaders at Mar‑a‑Lago (AP, NBC).",
+      "US signs deals with India and Vietnam (Al Jazeera).",
+      "Friedrich Merz criticises Russia over Ukraine war (DW).",
+      "Putin defends Russia's invasion at the summit (Ynetnews).",
+      "Burnham condemns Putin (The Times).",
+      "Trump calls for end to Iran and Ukraine wars (Ynetnews).",
+      "Trump says Zelenskyy must also work to end the war (Rediff)."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=130",
+    "featured": true
+  },
+  {
     "id": 129,
     "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
     "summary": "**Joanne Young’s 13‑Year Ordeal Sparks Nationwide Scrutiny of Drug‑Facilitated Rape**",
@@ -40,7 +82,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=129",
-    "featured": true
+    "featured": false
   },
   {
     "id": 128,

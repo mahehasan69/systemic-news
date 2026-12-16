@@ -1,5 +1,36 @@
 [
   {
+    "id": 132,
+    "title": "New BBC licence fee plan for every household set out by culture secretary",
+    "summary": "**BBC Proposes £150 “National Media Licence” to Replace TV Licence Fee**",
+    "content": "**BBC Proposes £150 “National Media Licence” to Replace TV Licence Fee**\n\nLondon – The UK government and the BBC have unveiled a sweeping reform that would replace the long‑standing television licence fee with a flat £150 annual levy on every domestic address. The proposal, outlined by BBC senior adviser Nandy and confirmed by Greater Manchester mayor Andy Burnham, would create a “National Media Licence” that applies regardless of whether a household owns a television, streams online or does not consume broadcast media at all.\n\n**Rationale and Funding Model**\n\nThe government argues that a universal charge will provide a stable, predictable source of revenue for the BBC at a time when traditional licence collections are falling and viewing habits are shifting toward streaming services. A minister described the £150 figure as “necessary for BBC survival,” emphasizing the urgency of securing the broadcaster’s future financing.\n\nUnder the plan, the flat fee would replace the existing licence fee entirely. The Guardian has reported that the BBC would be funded solely by this charge, while Bleeding Cool News noted that the new scheme will be officially branded the National Media Licence. The Independent echoed Burnham’s statement that every household will pay the levy annually.\n\n**Political and Economic Concerns**\n\nThe reform has sparked debate over its feasibility and fairness. BBC journalist Katie Razzall called the £150 fee “a tough sell,” reflecting worries that the public may resist a blanket charge that does not differentiate between heavy media users and those who never watch television. Critics also warn that a flat fee could disproportionately burden low‑income families.\n\nIn addition to the funding change, the package includes tighter controls on BBC star salaries, a move reported by Around Prague as part of the broader effort to align the corporation’s expenditure with the new revenue model.\n\n**Context of Recent Licence Adjustments**\n\nThe proposal follows a previous “historic cut” to the licence fee announced by the UK government, which lowered the price for millions of households (GOV.UK). While the reduction was welcomed, it highlighted the fragility of the existing system and set the stage for a more radical overhaul.\n\n**Implementation Pathway**\n\nThe transition will require several legislative and regulatory steps:\n\n* Drafting and passage of new statutes to establish the National Media Licence framework.  \n* Parliamentary debate and scrutiny of the proposal.  \n* A public consultation phase involving consumer groups, media organisations and political parties.  \n* Updates to billing systems, public information campaigns and the creation of enforcement mechanisms for non‑payment.\n\nIf approved, the rollout would involve notifying households of their obligations and integrating the levy into existing tax‑collection processes.\n\n**Potential Impact on the BBC**\n\nA universal levy could reshape the relationship between the public and the BBC. By decoupling funding from television ownership, the model may influence how the corporation allocates resources across television, radio and digital platforms, with possible effects on content diversity, regional programming and editorial independence. Supporters argue that a universal contribution reflects the BBC’s role as a cultural institution that benefits all citizens, while opponents stress the risk of regressive pricing.\n\n**Outlook**\n\nThe £150 National Media Licence represents a landmark attempt to secure stable financing for the BBC amid rapidly changing media consumption patterns. Championing the plan, Nandy and Andy Burnham present it as a straightforward, household‑wide contribution, but its affordability and political palatability remain under scrutiny. As parliamentary deliberations begin and public debate intensifies, the outcome will determine whether the BBC can sustain its public‑service mandate under a new, universal funding model.",
+    "category": "🌍 World",
+    "image": "assets/images/news_132.jpg",
+    "date": "2026-12-16",
+    "time": "21:38",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "BBC licence fee plan for every household set out by Nandy (BBC)",
+      "BBC is evaluating a new £150 universal licence fee (The Guardian)",
+      "The fee is now called the National Media Licence and Nandy provided more details (Bleeding Cool News)",
+      "Andy Burnham confirmed the licence fee will be replaced with a £150 universal charge regardless of viewing (NewsCord)",
+      "Burnham’s £150 tax was described as necessary for BBC survival by a minister (Yahoo News Singapore)",
+      "The UK government announced a historic cut to the licence fee that lowered the price for millions of households (GOV.UK)",
+      "Andy Burnham announced a £150 annual levy paid by every household to replace the BBC licence fee (The Independent)",
+      "Katie Razzall stated the new £150 fee will be a tough sell (BBC)",
+      "BBC star salaries will face tougher action under the new licence fee deal, according to Burnham (Around Prague)",
+      "The Guardian reported the BBC will be funded by a £150 fee for all households"
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=132",
+    "featured": true
+  },
+  {
     "id": 131,
     "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
     "summary": "**West Ham United Co‑Owner David Sullivan Banned from Women’s and Youth Football Amid Sexual‑Misconduct Allegations**",
@@ -23,7 +54,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=131",
-    "featured": true
+    "featured": false
   },
   {
     "id": 130,

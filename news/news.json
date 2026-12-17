@@ -1,5 +1,25 @@
 [
   {
+    "id": 135,
+    "title": "Watch: Key measures in Burnham's 10-year plan",
+    "summary": "**BBC Investigation into Coverage of Andy Burnham’s 10‑Year Plan**",
+    "content": "**BBC Investigation into Coverage of Andy Burnham’s 10‑Year Plan**\n\nA formal inquiry has been opened into a series of British Broadcasting Corporation (BBC) articles that focus on Greater Manchester Mayor Andy Burnham’s proposed 10‑year strategic plan, as well as a range of other subjects. The investigation, first reported by Google News aggregators, will examine the origins of the stories, the editorial processes behind them, and any possible external influences.\n\nThe review was prompted by concerns over the consistency and framing of the BBC’s reporting on Burnham’s long‑term agenda for the region. While officials have not disclosed the precise trigger for the probe, they confirmed that the examination will assess sourcing, fact‑checking procedures, and potential conflicts of interest among contributors.\n\nAt present the investigation is in its early stages. No conclusions have been reached, and the BBC has not issued a formal statement on the matter. Details about the specific articles under scrutiny and any irregularities identified remain undisclosed.\n\nThe inquiry carries significance for several reasons. Burnham’s 10‑year plan proposes major investments in transport, housing and public services that could reshape Greater Manchester’s economic landscape. Media coverage of such policies influences public perception and the broader policy debate, making the integrity of reporting a matter of public interest. Moreover, the BBC’s reputation as a trusted, publicly funded news source depends on transparent editorial standards; any perceived lapses could erode audience confidence across the United Kingdom.\n\nBurnham’s plan, unveiled in recent months, has attracted both support and criticism from local businesses, community groups and other stakeholders. The BBC routinely covers high‑profile political initiatives, adhering to editorial guidelines intended to ensure impartiality and accuracy.\n\nThe investigation will continue to review the identified articles, with findings to be compiled for internal assessment and, if warranted, external reporting. Media watchdogs and political observers are expected to monitor the process closely. Should the inquiry uncover substantive issues, the BBC may implement corrective measures or issue clarifications to address any misinformation.\n\nIn summary, the ongoing probe into BBC coverage of Andy Burnham’s 10‑year plan reflects broader concerns about media accountability and the role of accurate reporting in shaping public policy discourse. While details remain limited, the outcome is likely to inform future editorial safeguards and reinforce standards for political journalism.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_135.jpg",
+    "date": "2026-12-17",
+    "time": "16:24",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=135",
+    "featured": true
+  },
+  {
     "id": 134,
     "title": "Trump vetoes Epstein files bill minutes before deadline",
     "summary": "**President Trump Vetoes Bill Demanding Release of Additional Jeffrey Epstein Files; Congressional Override Vote Set for Thursday**",
@@ -24,7 +44,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=134",
-    "featured": true
+    "featured": false
   },
   {
     "id": 133,

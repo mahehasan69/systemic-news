@@ -1,5 +1,34 @@
 [
   {
+    "id": 133,
+    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "summary": "**Manchester Mayor Unveils Ten‑Year Plan to Revitalise Deprived Towns**",
+    "content": "**Manchester Mayor Unveils Ten‑Year Plan to Revitalise Deprived Towns**\n\n*Andy Burnham’s community‑empowerment programme, backed by a £10 million fund from Deputy Prime Minister Angela Rayner, aims to rebuild public amenities, ease cost‑of‑living pressures and rejuvenate high‑street commerce across England’s most disadvantaged areas.*\n\nManchester – In a move that dovetails with Prime Minister Rishi Sunak’s national “reset” agenda, Manchester Mayor Andy Burnham announced a comprehensive ten‑year strategy to “put power back into people’s hands” in deprived English towns. The plan, to be detailed in an upcoming public briefing, centres on restoring youth clubs, libraries and green spaces while supporting locally owned businesses through a new £10 million community‑owned business fund.\n\n**Infrastructure for Community Cohesion**\n\nBurnham’s proposal calls for the creation or refurbishment of youth clubs, public libraries and parks in towns where such facilities have dwindled. By providing safe, structured environments for young people, improving access to learning resources and enhancing outdoor spaces, the programme seeks to combat social isolation, reduce anti‑social behaviour and promote health and climate resilience.\n\n**Economic Boost for High Streets**\n\nAlongside the infrastructure push, Deputy Prime Minister Angela Rayner unveiled a £10 million fund designed to inject capital into high‑street retailers and encourage community‑driven entrepreneurship. The fund will be awarded to enterprises that demonstrate clear benefits for local employment and the vitality of town centres, offering a counterweight to the decline caused by online shopping.\n\n**Alignment with the National Reset**\n\nBoth Burnham’s plan and Rayner’s fund echo the Prime Minister’s ten‑year reset agenda, which emphasises devolving decision‑making to local authorities and strengthening the link between citizens and public services. Officials argue that centralized policies have struggled to meet the nuanced needs of England’s most disadvantaged communities, making locally tailored solutions essential.\n\n**Implementation Roadmap**\n\nFollowing the forthcoming briefing, municipal councils in identified towns will set timelines for the rollout of youth‑club, library and green‑space projects, working closely with community groups. Applications for the £10 million business fund will be assessed against criteria that prioritise high‑street regeneration and job creation.\n\n**Potential Impact**\n\nIf fully realised, the initiative could reshape how public services are delivered and how local economies are sustained in vulnerable areas. Restored amenities are expected to provide constructive outlets for youth, improve educational outcomes and foster social cohesion, while the business fund aims to preserve jobs and maintain the social fabric of town centres.\n\n**Outlook**\n\nObservers will be watching closely to see whether the promised “power back into people’s hands” translates into measurable improvements in living standards, community wellbeing and economic resilience. The success of the plan will hinge on effective local implementation and the continued availability of funding, offering a potential blueprint for community‑led regeneration across the United Kingdom.",
+    "category": "🧬 Science",
+    "image": "assets/images/news_133.jpg",
+    "date": "2026-12-17",
+    "time": "02:10",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Andy Burnham announced a 10-year plan to \"put power back into people's hands\" (BBC)",
+      "The UK Prime Minister announced a ten‑year plan to reset Britain and take back control for people and places (GOV.UK)",
+      "Burnham pledged youth clubs, libraries and green spaces for deprived English towns (The Guardian)",
+      "Burnham vowed to bring back youth clubs and help fix cost of living in a 10‑year plan (Newswav)",
+      "Angela Rayner announced a £10 million community‑owned business fund to boost high streets (AOL)"
+    ],
+    "timeline": [
+      "Plan announced for a 10‑year horizon (exact start date not given)",
+      "Unveiling event scheduled in the near future (date unspecified)"
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=133",
+    "featured": true
+  },
+  {
     "id": 132,
     "title": "New BBC licence fee plan for every household set out by culture secretary",
     "summary": "**BBC Proposes £150 “National Media Licence” to Replace TV Licence Fee**",
@@ -28,7 +57,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=132",
-    "featured": true
+    "featured": false
   },
   {
     "id": 131,

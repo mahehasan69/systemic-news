@@ -1,5 +1,54 @@
 [
   {
+    "id": 136,
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "summary": "**UK Government Proposes Abolition of House of Lords Within a Decade**",
+    "content": "**UK Government Proposes Abolition of House of Lords Within a Decade**\n\nLondon – Andy Burnham, the Secretary of State for Levelling Up, Housing and Communities, has unveiled a ten‑year constitutional reform programme that would dissolve the unelected House of Lords and replace it with a directly elected Senate. The proposal, set out in 2024‑2025, aims to complete the transition before the end of the decade, effectively ending a parliamentary chamber that traces its origins back roughly 700 years.\n\n**A phased transition**\n\nThe plan calls for a gradual phasing‑out of existing peers while the structures for a new Senate are built. Burnham stressed that the timetable is “firm” and that the government will meet the 2030 deadline. Legislation outlining the steps for dissolution and the creation of the Senate is expected to be introduced in the coming months, with a parliamentary debate on the abolition bill slated to begin shortly.\n\n**Royal and political reactions**\n\nKing Charles publicly expressed concern about the proposal, highlighting the constitutional sensitivity of altering the upper house. Burnham responded that the government will take the Palace’s comments seriously as the reform process proceeds. Former Welsh First Minister Eluned Morgan, who is set to return to the House of Lords despite the impending overhaul, underscored the continuity of experienced legislators even as the institution faces fundamental change.\n\n**Why the Lords are targeted**\n\nThe House of Lords, unlike the elected House of Commons, is composed of hereditary peers and life‑appointed members. Critics argue that its lack of democratic legitimacy hampers modern governance, a view that underpins Burnham’s reform drive. An elected Senate would align the upper chamber with contemporary democratic standards, providing a second chamber that reflects the electorate’s choices while retaining a role in legislative scrutiny.\n\n**Potential impact on Parliament**\n\nAbolishing the Lords would reshape the balance of power within Parliament. It could alter the way bills are examined, affect the contribution of expertise traditionally supplied by appointed peers, and set a precedent for further constitutional reforms. The move would also prompt a re‑examination of the United Kingdom’s unwritten constitution and the relationship between elected officials and the Crown.\n\n**Next steps**\n\nIn the immediate term, the government will table legislation detailing the dissolution process and the framework for Senate elections. Parliamentary debate will give MPs, peers and external stakeholders the opportunity to scrutinise the ten‑year roadmap. Parallel royal‑government discussions are expected to intensify, aiming to reconcile the monarch’s constitutional role with the elected government’s agenda.\n\n**Looking ahead**\n\nThe implementation phase will involve establishing the legal basis for Senate elections, defining the new chamber’s powers, and determining its interaction with the House of Commons. While the ten‑year window provides a clear deadline, the complexity of constitutional change will likely require sustained legislative effort, extensive public consultation and possible adjustments to the original schedule.\n\n**Conclusion**\n\nBurnham’s announcement signals a decisive step toward modernising the United Kingdom’s legislative architecture. If the plan proceeds as outlined, the historic, unelected upper chamber will be replaced by a democratically elected Senate within the next decade—a transformation that would rank among the most significant alterations to the British parliamentary system in modern history.",
+    "category": "🌍 World",
+    "image": "assets/images/news_136.jpg",
+    "date": "2026-12-17",
+    "time": "21:04",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Andy Burnham announced a plan to abolish the UK House of Lords.",
+      "The plan is described as a 10‑year programme.",
+      "Burnham stated the abolition would occur before 2030.",
+      "The House of Lords is characterised as unelected and roughly 700 years old.",
+      "The proposal includes replacing the Lords with an elected Senate.",
+      "King Charles publicly expressed concern about the plan.",
+      "Former Welsh First Minister Eluned Morgan is set to return to the House of Lords."
+    ],
+    "timeline": [
+      {
+        "event": "Burnham announces 10‑year plan to scrap the House of Lords",
+        "date": "2024‑2025 (exact date not specified in titles)"
+      },
+      {
+        "event": "Public statements by King Charles expressing concern",
+        "date": "2024‑2025 (exact date not specified)"
+      },
+      {
+        "event": "Burnham pledges to take Palace comments seriously",
+        "date": "2024‑2025 (exact date not specified)"
+      },
+      {
+        "event": "Target deadline for abolition of the House of Lords",
+        "date": "Before 2030"
+      },
+      {
+        "event": "Eluned Morgan returns to the House of Lords",
+        "date": "2024‑2025 (exact date not specified)"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=136",
+    "featured": true
+  },
+  {
     "id": 135,
     "title": "Watch: Key measures in Burnham's 10-year plan",
     "summary": "**BBC Investigation into Coverage of Andy Burnham’s 10‑Year Plan**",
@@ -17,7 +66,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=135",
-    "featured": true
+    "featured": false
   },
   {
     "id": 134,

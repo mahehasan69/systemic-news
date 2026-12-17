@@ -1,5 +1,32 @@
 [
   {
+    "id": 134,
+    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "summary": "**President Trump Vetoes Bill Demanding Release of Additional Jeffrey Epstein Files; Congressional Override Vote Set for Thursday**",
+    "content": "**President Trump Vetoes Bill Demanding Release of Additional Jeffrey Epstein Files; Congressional Override Vote Set for Thursday**\n\nWashington — President Donald Trump exercised his veto power minutes before the legislative midnight deadline on a bill that would have required the release of additional documents related to the late financier Jeffrey Epstein. The last‑minute action has triggered a scheduled congressional vote on Thursday to determine whether lawmakers can override the veto.\n\nThe legislation, passed by both chambers earlier this year, was intended to compel federal agencies to disclose more Epstein‑related records, a move supporters said was essential for public transparency in a case that continues to attract intense media scrutiny. By vetoing the measure just before the deadline, the administration prevented the bill from becoming law automatically.\n\nUnder the Constitution, a presidential veto can be nullified only if two‑thirds of both the House of Representatives and the Senate vote in favor of an override. Thursday’s session will be the first opportunity for Congress to attempt that supermajority, setting the stage for what observers are calling a “showdown” between the executive and legislative branches.\n\nIf the override succeeds, the bill will become law and the agencies currently holding the documents will be obligated to release them. If it fails, the veto stands and the status quo—where the additional files remain under agency control—will persist.\n\nThe episode highlights the tension between executive authority and legislative intent, especially on a high‑profile issue that the public has long demanded greater transparency for. Lawmakers and analysts will be watching Thursday’s vote closely, not only for its immediate impact on the Epstein files but also as an indicator of Congress’s willingness to challenge a presidential decision on matters of national interest.\n\nIn sum, President Trump’s last‑minute veto has halted the bill’s progress and placed its fate in the hands of Congress. The upcoming vote will determine whether the push for greater disclosure can overcome the presidential block, or whether the current hold on the documents will remain in effect.",
+    "category": "💰 Finance",
+    "image": "assets/images/news_134.jpg",
+    "date": "2026-12-17",
+    "time": "09:33",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "President Donald Trump issued a veto of a bill concerning the release of additional Jeffrey Epstein files.",
+      "The veto was announced minutes before the legislative deadline, described as a midnight deadline in several reports.",
+      "The bill required the release of more Epstein-related documents."
+    ],
+    "timeline": [
+      "Veto of the Epstein files bill issued minutes before the deadline (midnight).",
+      "Potential congressional override vote planned for Thursday (reported by CNN)."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=134",
+    "featured": true
+  },
+  {
     "id": 133,
     "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
     "summary": "**Manchester Mayor Unveils Ten‑Year Plan to Revitalise Deprived Towns**",
@@ -26,7 +53,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=133",
-    "featured": true
+    "featured": false
   },
   {
     "id": 132,

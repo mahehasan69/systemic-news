@@ -1,5 +1,37 @@
 [
   {
+    "id": 137,
+    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "summary": "**Congress Overrode Trump’s Veto on Epstein Files Bill, Enacting Law After Decisive Vote**",
+    "content": "**Congress Overrode Trump’s Veto on Epstein Files Bill, Enacting Law After Decisive Vote**\n\n*Washington —* In an uncommon display of bipartisan resolve, the United States Congress—both the House of Representatives and the Senate—overrode President Donald Trump’s veto of the second “Epstein files” bill, sending the measure into law.\n\nPresident Trump vetoed the legislation after it had cleared both chambers earlier in the session. PBS reported the veto, prompting congressional leaders to schedule immediate votes in the House and the Senate. In each chamber, the Constitution‑mandated two‑thirds supermajority was reached, allowing the override to stand. Reuters noted that the Republican‑led Congress moved quickly to overturn the veto, underscoring the urgency lawmakers attached to the issue.\n\nAccording to *Time* magazine, six Republican members voted against the override. The remaining members of both parties joined forces to meet the required threshold, a result described by the BBC, NPR, AP News, CNN and *The New York Times* as a clear rebuke of the president. Congressman Hank Johnson publicly emphasized the significance of the vote in upholding the bill’s objectives.\n\nThe Epstein files bill, while not detailed in the source material, is understood to address the handling and disclosure of documents related to the late financier Jeffrey Epstein. By overriding the veto, Congress ensured that the legislative framework governing those files is now enforceable, illustrating the constitutional balance of power that allows a supermajority in both chambers to nullify a presidential veto.\n\nAnalysts cited in the coverage view the vote as a signal that Congress will not tolerate obstruction of legislation deemed critical to the public interest, especially when it involves high‑profile investigations. The episode also demonstrates that a Republican‑led Congress can act independently of the president when an issue transcends partisan lines.\n\nWith the law now enacted, federal agencies responsible for managing the Epstein files will begin developing procedures consistent with the bill’s provisions. Lawmakers have indicated that oversight hearings may be scheduled to monitor compliance and address logistical challenges as the law takes effect. The swift congressional action suggests limited scope for the executive branch to impede implementation, given the clear legislative mandate.\n\nThe successful override marks a landmark assertion of congressional authority. It not only transforms the bill into binding law but also sends a potent message about the limits of presidential power when faced with a united legislative front. The episode is likely to be referenced in future debates over the balance of powers and Congress’s role in safeguarding transparency on matters of national concern.",
+    "category": "💰 Finance",
+    "image": "assets/images/news_137.jpg",
+    "date": "2026-12-18",
+    "time": "01:21",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "US Congress (both the House of Representatives and the Senate) overrode President Donald Trump's veto on the Epstein files bill.",
+      "The bill became law after the congressional override.",
+      "The override was described by multiple outlets as overwhelming, decisive, and a rebuke of Trump.",
+      "Six Republican members voted against overriding the veto (as reported by Time Magazine).",
+      "Congressman Hank Johnson publicly commented on the override of the Epstein files enforcement bill.",
+      "Reuters reported that a Republican‑led Congress quickly overrode the veto.",
+      "Numerous news organizations (BBC, NPR, The New York Times, AP News, CNN, Yahoo, NBC News, The Guardian, ABC News, The Washington Post, etc.) covered the event."
+    ],
+    "timeline": [
+      "President Donald Trump vetoed the second Epstein files bill (reported by PBS).",
+      "Congress, in back‑to‑back votes by both chambers, overrode the veto (reported by BBC, NPR, AP, CNN, etc.).",
+      "The bill was enacted into law following the override (reported by multiple outlets)."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=137",
+    "featured": true
+  },
+  {
     "id": 136,
     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
     "summary": "**UK Government Proposes Abolition of House of Lords Within a Decade**",
@@ -46,7 +78,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=136",
-    "featured": true
+    "featured": false
   },
   {
     "id": 135,

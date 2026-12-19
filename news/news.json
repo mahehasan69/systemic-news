@@ -1,5 +1,42 @@
 [
   {
+    "id": 144,
+    "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+    "summary": "**Sir Ranulph Fiennes Draws Renewed Public Interest After Court Rulings**",
+    "content": "**Sir Ranulph Fiennes Draws Renewed Public Interest After Court Rulings**\n\nSir Ranulph Fiennes has been thrust back into the public eye following two recent court decisions, prompting comments from family members that highlight both widespread curiosity and a sense of legal relief. The developments were reported by the BBC, WINNFM 98.9 and Yahoo News Australia via Google News.\n\n**Public demand for a meeting**\n\nFiennes’s stepson told reporters that “countless are desperate to see him” in the wake of the first ruling. While the specifics of the judgment have not been disclosed, his remark suggests a surge of interest among members of the public who wish to meet the famed explorer. The comment, captured by the BBC, reflects a broader sentiment that the legal outcome has sparked renewed fascination with Fiennes’s personal circumstances.\n\n**Relief over power‑of‑attorney ruling**\n\nIn a separate statement, Fiennes’s sister‑in‑law described a second judicial determination concerning his power of attorney as “a massive relief.” She indicated that the ruling clarifies who holds authority to act on his behalf, removing uncertainty that had previously surrounded the management of his personal and financial affairs.\n\n**Media coverage and implications**\n\nBoth remarks were disseminated through multiple outlets, underscoring how court decisions involving high‑profile individuals quickly become matters of public interest. Although the precise legal implications remain undisclosed, the two rulings have generated distinct reactions:\n\n* **Public curiosity:** The stepson’s observation points to a heightened desire among the public to engage with Fiennes, potentially prompting increased media inquiries and requests for appearances.\n* **Family reassurance:** The sister‑in‑law’s relief signals that the power‑of‑attorney decision will enable a clear line of authority for handling Fiennes’s affairs, ensuring continuity and stability.\n\n**Looking ahead**\n\nThe next phase is likely to involve the implementation of the power‑of‑attorney arrangement, with the appointed attorney assuming responsibilities that were previously uncertain. Simultaneously, the amplified public interest may lead to further media engagement or public appearances, depending on how Fiennes and his representatives choose to respond.\n\nIn summary, the twin court rulings concerning Sir Ranulph Fiennes have sparked a notable mix of public fascination and familial reassurance. The stepson’s comment highlights enduring public intrigue, while the sister‑in‑law’s relief underscores the practical importance of clear legal authority. As the outcomes of these decisions unfold, they will shape both the management of Fiennes’s personal affairs and his interaction with a public eager for connection.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_144.jpg",
+    "date": "2026-12-19",
+    "time": "19:41",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Sir Ranulph Fiennes has a stepson who said \"countless are desperate to see him\" after a court ruling (BBC article).",
+      "Sir Ranulph Fiennes has a sister‑in‑law who described a power of attorney ruling as \"a massive relief\" (Yahoo News Australia article).",
+      "The statements were reported by BBC, WINNFM 98.9 and Yahoo News Australia via Google News."
+    ],
+    "timeline": [
+      {
+        "date": null,
+        "event": "Court ruling concerning Sir Ranulph Fiennes (nature unspecified)."
+      },
+      {
+        "date": null,
+        "event": "Stepson publicly states public desire to see Sir Ranulph Fiennes after ruling."
+      },
+      {
+        "date": null,
+        "event": "Sister‑in‑law describes power of attorney ruling as \"massive relief\"."
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=144",
+    "featured": true
+  },
+  {
     "id": 143,
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "summary": "**Drone Strikes on Three Cargo Vessels Near Romania Blamed on Russia**",
@@ -112,7 +149,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=143",
-    "featured": true
+    "featured": false
   },
   {
     "id": 142,

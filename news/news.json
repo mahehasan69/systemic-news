@@ -1,5 +1,38 @@
 [
   {
+    "id": 142,
+    "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+    "summary": "**Cambridge Chancellor Denies Misconduct Allegations, Steps Back from Duties Pending Investigation**",
+    "content": "**Cambridge Chancellor Denies Misconduct Allegations, Steps Back from Duties Pending Investigation**\n\nThe University of Cambridge’s chancellor has publicly rejected allegations of misconduct and has temporarily withdrawn from a number of his official responsibilities while an internal inquiry proceeds. The development was reported by the BBC, Sky News, Arise News, Radio News Hub and cwibc.co.id.\n\nAccording to Sky News and Radio News Hub, the chancellor’s decision to step back is intended to allow the university’s investigation to continue without his direct involvement. The probe, being conducted by the University of Cambridge itself, follows the emergence of undisclosed allegations against the chancellor.\n\nIn statements echoed across multiple outlets, the chancellor reaffirmed his denial of the accusations. Although the specific nature of the alleged misconduct has not been made public, the university’s response—launching a formal inquiry and asking the chancellor to reduce his duties—aligns with standard procedures for handling serious concerns involving senior officials.\n\nThe episode has attracted considerable attention within academic and public circles, underscoring the importance of transparent governance at one of the world’s leading institutions. Observers will be watching closely for the investigation’s findings and the university’s handling of the matter, which will be pivotal for maintaining stakeholder confidence.\n\nThe University of Cambridge is expected to publish the investigation report in due course. Depending on its conclusions, the chancellor could face disciplinary or administrative action, or the case may be resolved without further consequence. The outcome will shape both the chancellor’s future role and the university’s broader approach to internal oversight.",
+    "category": "📰 General",
+    "image": "assets/images/news_142.jpg",
+    "date": "2026-12-19",
+    "time": "10:35",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The Cambridge chancellor has publicly denied allegations of misconduct (BBC, Sky News, Arise News, Radio News Hub, cwibc.co.id).",
+      "The Cambridge chancellor has stepped back from some duties while a misconduct investigation is ongoing (Sky News, Radio News Hub).",
+      "The investigation is being conducted by the University of Cambridge."
+    ],
+    "timeline": [
+      {
+        "event": "Cambridge chancellor publicly denies misconduct allegations",
+        "source": "BBC, Sky News, Arise News, Radio News Hub, cwibc.co.id"
+      },
+      {
+        "event": "Cambridge chancellor steps back from some duties amid the probe",
+        "source": "Sky News, Radio News Hub"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=142",
+    "featured": true
+  },
+  {
     "id": 141,
     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
     "summary": "**Luigi Mangione Sentenced to Over 35 Years for the Murder of UnitedHealthcare CEO Brian Thompson**",
@@ -30,7 +63,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=141",
-    "featured": true
+    "featured": false
   },
   {
     "id": 140,

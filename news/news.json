@@ -1,5 +1,120 @@
 [
   {
+    "id": 143,
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "**Drone Strikes on Three Cargo Vessels Near Romania Blamed on Russia**",
+    "content": "**Drone Strikes on Three Cargo Vessels Near Romania Blamed on Russia**\n\nThree commercial cargo ships were hit by unmanned aerial systems off the Romanian Black Sea coast near the port of Sulina, prompting an emergency security meeting in Bucharest and the rapid deployment of NATO fighter jets to the area. Romanian President Klaus Iohannis publicly held the Russian Federation responsible, asserting that the drones were launched from the Russian‑occupied Crimean peninsula.\n\nThe attacks occurred within Romanian territorial waters and targeted vessels navigating the Black Sea corridor that links Europe with the Ukrainian port of Odesa. One of the ships was reportedly en route to Ukraine at the time of the strike. All three vessels sustained serious damage; one capsized and sank shortly after impact. Rescue teams recovered a single body, while three crew members remain missing and the captain of a fourth ship has also not been located.\n\nWithin hours of the incidents, Romanian authorities convened an emergency security meeting. President Iohannis condemned the aggression, reiterated his claim that the drones originated from Crimea, and called for a coordinated NATO response. In response, NATO air assets were scrambled and fighter jets began patrolling the contested waters to deter further incursions.\n\nThe strikes represent a rare escalation of hostilities in the maritime domain of a NATO member state. Until now, Romania’s waters have been largely insulated from the direct combat operations linked to the broader Russia‑Ukraine conflict. By targeting commercial shipping, the alleged Russian drone attacks disrupted a vital trade route that carries grain, fuel and other essential commodities between the Black Sea and European markets. The loss of a cargo vessel and the uncertainty surrounding the missing crew underscore the human and economic toll of the incident.\n\nInternational reaction has been swift. NATO’s rapid aerial response reflects the alliance’s commitment to collective defense, even though the attacks occurred in a non‑combat zone. Romanian officials have announced diplomatic démarches with Moscow, demanding accountability and an end to what they describe as unlawful aggression. Parallel calls for an independent investigation aim to verify the drones’ origin and assess compliance with international law.\n\nLooking ahead, NATO’s Black Sea command is expected to remain on heightened alert, with additional patrols and surveillance missions planned to safeguard commercial navigation. Romania is preparing detailed reports for the United Nations and the Organization for Security and Co‑operation in Europe, which could trigger broader multilateral scrutiny of the incident.\n\nThe episode highlights the spillover risk of the Russia‑Ukraine war into neighboring NATO territories, threatening civilian lives and regional stability. By attributing the drone strikes to Russia and mobilising a coordinated political and military response, Romania and its allies are signalling that violations of sovereign waters will be met with decisive action. The ongoing inquiry and continued NATO presence will shape the security dynamics of the Black Sea in the months to come.",
+    "category": "🌍 World",
+    "image": "assets/images/news_143.jpg",
+    "date": "2026-12-19",
+    "time": "15:48",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      {
+        "fact": "Three ships were struck by drones off Romania's Black Sea coast near Sulina",
+        "sources": [
+          "Reuters",
+          "BBC",
+          "Al Jazeera",
+          "The Kyiv Independent"
+        ]
+      },
+      {
+        "fact": "Romanian President Klaus Iohannis publicly blamed Russia for the attacks",
+        "sources": [
+          "Reuters",
+          "Euronews",
+          "Ukrainian National News"
+        ]
+      },
+      {
+        "fact": "Romania lodged an emergency security meeting after the strikes",
+        "sources": [
+          "Kyiv Post"
+        ]
+      },
+      {
+        "fact": "NATO fighter jets were scrambled in response to the drone attacks",
+        "sources": [
+          "AOL.co.uk",
+          "The Sun"
+        ]
+      },
+      {
+        "fact": "One of the attacked vessels sank, resulting in one confirmed death and three persons missing",
+        "sources": [
+          "Reuters (article 10)"
+        ]
+      },
+      {
+        "fact": "One captain was reported missing after the incident",
+        "sources": [
+          "Al Jazeera"
+        ]
+      },
+      {
+        "fact": "One of the three vessels was reportedly heading to Ukraine",
+        "sources": [
+          "Мілітарний"
+        ]
+      },
+      {
+        "fact": "Romania accused Russia of launching the drones from Crimea",
+        "sources": [
+          "Ukrainian National News"
+        ]
+      },
+      {
+        "fact": "The attacks involved commercial cargo ships",
+        "sources": [
+          "BBC",
+          "London Business News",
+          "Free Malaysia Today"
+        ]
+      },
+      {
+        "fact": "The incidents occurred within NATO‑member waters (Romanian territorial waters in the Black Sea)",
+        "sources": [
+          "BBC",
+          "Reuters"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "event": "Drones struck three commercial cargo ships off the Romanian Black Sea coast near Sulina",
+        "date": "unknown"
+      },
+      {
+        "event": "Romanian authorities held an emergency security meeting",
+        "date": "unknown, shortly after strikes"
+      },
+      {
+        "event": "Romanian President Klaus Iohannis publicly accused Russia and said drones were launched from Crimea",
+        "date": "unknown"
+      },
+      {
+        "event": "NATO fighter jets were scrambled to patrol the area",
+        "date": "unknown, following the attacks"
+      },
+      {
+        "event": "One of the struck vessels sank, leading to one confirmed fatality and three persons missing",
+        "date": "unknown, after the initial strikes"
+      },
+      {
+        "event": "Reports emerged of a missing ship captain and of one vessel heading to Ukraine",
+        "date": "unknown"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=143",
+    "featured": true
+  },
+  {
     "id": 142,
     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
     "summary": "**Cambridge Chancellor Denies Misconduct Allegations, Steps Back from Duties Pending Investigation**",
@@ -30,7 +145,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=142",
-    "featured": true
+    "featured": false
   },
   {
     "id": 141,

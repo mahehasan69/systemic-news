@@ -1,5 +1,38 @@
 [
   {
+    "id": 141,
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "**Luigi Mangione Sentenced to Over 35 Years for the Murder of UnitedHealthcare CEO Brian Thompson**",
+    "content": "**Luigi Mangione Sentenced to Over 35 Years for the Murder of UnitedHealthcare CEO Brian Thompson**\n\nFederal authorities sentenced Luigi Mangione to more than 35 years in prison for the premeditated killing of UnitedHealthcare chief executive officer Brian Thompson. The verdict, reported by a wide range of outlets—including PBS, The New York Times, USA Today, People.com, Bloomberg, Deutsche Welle, The Hollywood Reporter, the New York Post, TMZ, the BBC, Reuters, NBC, ABC, The Wall Street Journal, The Grio, and Al Jazeera—was framed by prosecutors as “akin to an act of terrorism,” underscoring the gravity with which the government treated the crime.\n\n**Case background**\n\nThompson’s fatal shooting, described in court filings as a premeditated act, has not been dated in publicly available reports. Nonetheless, the court’s decision to impose a term exceeding three and a half decades reflects both the seriousness of the homicide and the prosecutors’ decision to pursue a terrorism‑related charge. The sentencing aligns with the consistent factual record presented across the media spectrum.\n\n**Legal and policy implications**\n\nBy labeling the murder as comparable to terrorism, prosecutors placed the case within a legal framework typically reserved for politically or ideologically motivated violence. This classification can influence sentencing guidelines, prison placement, and post‑conviction monitoring, although specific procedural details have not been released. Mangione’s sentence ensures he will spend the majority of his adult life incarcerated.\n\n**Impact on corporate security**\n\nUnitedHealthcare, a leading health‑insurance provider, occupies a prominent position in the U.S. economy. The murder of its CEO raises concerns about the adequacy of protective measures for high‑profile executives. While motive details remain undisclosed, the prosecutorial narrative suggests an intent to intimidate or destabilize a major corporate entity—an objective that aligns with the United States’ legal definition of terrorism. The sentence therefore serves as a deterrent to anyone considering similar attacks on corporate leaders.\n\n**Future considerations**\n\nMangione will serve his term under the federal correctional system, subject to standard protocols for long‑term inmates. The case may prompt lawmakers and industry groups to reexamine security protocols for executive personnel, potentially leading to legislative or regulatory initiatives aimed at strengthening protective standards. No further court dates or appellate actions have been reported.\n\n**Conclusion**\n\nThe conviction and sentencing of Luigi Mangione for the murder of UnitedHealthcare CEO Brian Thompson represent a rare convergence of corporate homicide and terrorism‑related prosecution. Extensive national and international coverage highlights the case’s significance, while the length of the prison term reflects the justice system’s response to a crime that extends beyond conventional motives. As Mangione begins his more than three‑decade incarceration, the episode underscores the vulnerabilities faced by corporate leaders and the legal system’s capacity to address violent threats of this magnitude.",
+    "category": "💰 Finance",
+    "image": "assets/images/news_141.jpg",
+    "date": "2026-12-19",
+    "time": "04:45",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Luigi Mangione was sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson",
+      "Multiple news outlets (PBS, NYT, USA Today, People.com, Bloomberg, DW.com, Hollywood Reporter, New York Post, TMZ, BBC, Reuters, NBC, PBS Wrap, ABC, WSJ, TheGrio, Al Jazeera) reported the sentencing",
+      "Prosecutors described the killing as akin to an act of terrorism (AP News)"
+    ],
+    "timeline": [
+      {
+        "event": "Killing of Brian Thompson",
+        "date": "unknown"
+      },
+      {
+        "event": "Sentencing of Luigi Mangione",
+        "date": "unknown"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=141",
+    "featured": true
+  },
+  {
     "id": 140,
     "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
     "summary": "**Andy Burnham Calls for Abolition of the House of Lords and Announces Prospective Scottish Labour Minister**",
@@ -22,7 +55,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=140",
-    "featured": true
+    "featured": false
   },
   {
     "id": 139,

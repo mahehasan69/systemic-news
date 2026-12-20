@@ -1,5 +1,37 @@
 [
   {
+    "id": 146,
+    "title": "Police officers injured as Israel anti-government protests turn violent",
+    "summary": "**Violent Protests Erupt in Tel Aviv Over New Israeli Coalition**",
+    "content": "**Violent Protests Erupt in Tel Aviv Over New Israeli Coalition**\n\n*Tel Aviv, Saturday* – Thousands of demonstrators gathered in Tel Avivo to denounce Israel’s newly formed coalition government, and the rally quickly turned violent. Protesters hurled fireworks and other projectiles at police, prompting a heavy law‑enforcement response that left dozens of officers injured and resulted in a wave of arrests.\n\nPolice said several officers were struck and required transport to nearby hospitals for treatment. While exact casualty numbers remain unclear, officials confirmed that a significant number of officers received medical care for injuries sustained during the clashes. Dozens of participants were detained across multiple precincts on charges of public disorder and assault on officers; a number of protesters were also hospitalized, though precise figures have not been released.\n\nPrime Minister Benjamin Netanyahu addressed the nation shortly after the unrest, delivering a stark warning to his political opponents. “We’ve only just begun,” he declared, urging supporters to rally against the coalition and pledging to work toward its dismantling. His remarks underscored an ongoing rivalry with Defense Minister Yoav Gallant, a key figure in the new government, and signaled a hard‑line stance that could further polarize the electorate.\n\nThe protests stem from widespread opposition to the coalition’s composition. The alliance brings together parties with divergent agendas, prompting critics to argue that it dilutes the traditional right‑wing platform that has dominated Israeli politics for decades. Supporters, however, contend that the coalition reflects a pragmatic response to a fragmented parliamentary landscape. The personal rivalry between Netanyahu and Gallant—who previously served as defense minister under Netanyahu—adds a further dimension to the political discord.\n\nAnalysts say the Tel Aviv unrest highlights a fragile moment in Israeli democracy, where public dissent is translating into street confrontations and high‑level political rhetoric. The incident raises questions about the government’s ability to maintain order while respecting civil liberties, and Netanyahu’s explicit call for the coalition’s downfall could embolden additional demonstrations.\n\nIn the coming days, authorities are expected to maintain a heightened police presence in Tel Aviv and other major cities to deter further protests. Legal and parliamentary measures may be pursued against organizers of what officials describe as unlawful assemblies. Meanwhile, Netanyahu’s pledge to continue the campaign against the coalition suggests that political mobilization—through rallies and counter‑rallies—will intensify in the weeks ahead.\n\nThe clashes serve as a stark reminder of the volatility surrounding Israel’s new governing arrangement. While the immediate fallout includes injured officers, detained demonstrators and a surge in partisan rhetoric, the longer‑term implications could reshape the nation’s governance structures and public discourse. Observers at home and abroad will be watching closely to see whether dialogue can replace confrontation, or whether the streets will continue to echo with dissent.",
+    "category": "🌍 World",
+    "image": "assets/images/news_146.jpg",
+    "date": "2026-12-20",
+    "time": "01:47",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Protests took place in Tel Aviv against the newly formed Israeli government",
+      "Police officers were injured during the protests",
+      "Thousands of protesters gathered",
+      "Arrests were made during the clashes",
+      "Benjamin Netanyahu publicly said \"we've only just begun\" and urged the toppling of the new government"
+    ],
+    "timeline": [
+      "Protest rally assembled in Tel Aviv against the new coalition government",
+      "Clashes erupted, leading to police injuries and use of fireworks",
+      "Police officers were taken to hospitals (numbers vary by source)",
+      "Security forces arrested dozens of protesters",
+      "Netanyahu addressed the nation, stating \"we've only just begun\" and calling for the toppling of the government"
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=146",
+    "featured": true
+  },
+  {
     "id": 145,
     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
     "summary": "**Melania Trump Rejects Rep. Thomas Massie’s Epstein‑Related Claims, Demands Apology**",
@@ -25,7 +57,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=145",
-    "featured": true
+    "featured": false
   },
   {
     "id": 144,

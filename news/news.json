@@ -1,5 +1,51 @@
 [
   {
+    "id": 148,
+    "title": "Briefings against King over Lords plan must stop, says No 10",
+    "summary": "**UK Prime Minister Andy Burnham Calls for Immediate End to Unauthorised Briefings Targeting King Charles Over Lords Reform**",
+    "content": "**UK Prime Minister Andy Burnham Calls for Immediate End to Unauthorised Briefings Targeting King Charles Over Lords Reform**\n\nLondon – The Prime Minister’s Office at 10 Downing Street issued a public directive on Tuesday demanding that all unauthorised briefings critical of King Charles in relation to the government’s proposed House of Lords reform be halted at once. The announcement, reported by the BBC and AOL.com, marks the latest escalation in a dispute that has attracted extensive domestic and international coverage.\n\nPrime Minister Andy Burnham reiterated the demand in interviews with Sky News, The Independent, NewsCord and The Hindu, describing the briefings as “unacceptable interference” in the constitutional dialogue surrounding the Lords’ shake‑up. In a follow‑up piece on Newswav, Burnham defended the monarch’s right to be consulted on the reform plans without facing coordinated attacks from unnamed sources. The Prime Minister’s office has also launched an internal investigation to identify the origin of the briefing that criticised the King during a recent House of Lords debate, a development reported by The Guardian.\n\nThe controversy centres on an alleged unauthorised document circulated among members of the House of Lords that portrayed King Charles as opposing the government’s reform agenda. The briefing’s contents have not been released publicly, and officials at No 10 confirmed that the document was not sanctioned by the Crown or any government department. The Prime Minister’s office framed the incident as a breach of protocol and urged all parties to respect the established channels of communication between the monarchy and the executive.\n\nThe reform package, a cornerstone of the current administration’s constitutional agenda, seeks to modernise the upper chamber by reducing hereditary peerages, introducing a partially elected component and strengthening scrutiny powers. While the monarch’s role in legislative matters is largely ceremonial, the King’s personal views have occasionally been sought on major reforms. The unauthorised briefing therefore raised concerns about the politicisation of the Crown and the potential erosion of the monarchy’s traditionally neutral stance.\n\nInternational outlets such as The Straits Times and News International highlighted the episode as a test of the delicate balance between the United Kingdom’s democratic institutions and its constitutional monarchy. Analysts cited by those publications warned that any perception of a rift between the government and the Crown could reverberate beyond Westminster, affecting the United Kingdom’s diplomatic standing and its reputation as a stable parliamentary democracy.\n\nIn the short term, No 10 has pledged to investigate the source of the briefing, a step that could lead to disciplinary action against civil servants or external actors found responsible. The King’s office has not yet issued a formal response, but insiders suggest a clarification may be forthcoming to reaffirm the monarch’s constitutional position. Meanwhile, the House of Lords debate on the reform package will continue, with MPs and peers expected to address both the substantive policy proposals and the procedural controversy sparked by the unauthorised briefings.\n\nThe episode underscores the sensitivities inherent in the UK’s uncodified constitution, where the interplay between elected officials and the Crown remains a cornerstone of political legitimacy. By demanding an immediate halt to the briefings, Prime Minister Burnham has signalled a firm stance on preserving that balance, while the forthcoming investigation will test the government’s ability to enforce protocol without further inflaming public debate. The outcome is likely to shape how future reforms are communicated and could set a precedent for handling disputes between the executive and the monarchy.",
+    "category": "🌍 World",
+    "image": "assets/images/news_148.jpg",
+    "date": "2026-12-20",
+    "time": "14:15",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The UK Prime Minister's office (No 10) publicly stated that briefings against the King over the Lords reform plan must stop.",
+      "Andy Burnham said unauthorised briefings against King Charles must stop immediately.",
+      "No 10 is attempting to identify the source of the briefing that criticised the King in the House of Lords debate.",
+      "Multiple UK and international news outlets (BBC, The Guardian, Sky News, The Independent, NewsCord, The Hindu, AOL.com, Newswav, The News International, The Straits Times) reported the same demand."
+    ],
+    "timeline": [
+      {
+        "event": "No 10 issues statement that briefings against King must stop",
+        "source": "BBC, AOL.com"
+      },
+      {
+        "event": "Andy Burnham calls for immediate halt to unauthorised briefings",
+        "source": "Sky News, The Independent, NewsCord, The Hindu"
+      },
+      {
+        "event": "No 10 seeks source of briefing in House of Lords row",
+        "source": "The Guardian"
+      },
+      {
+        "event": "Burnham defends King’s right to question Lords shake‑up plans",
+        "source": "Newswav"
+      },
+      {
+        "event": "International coverage of Burnham’s demand",
+        "source": "The Straits Times, The News International"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=148",
+    "featured": true
+  },
+  {
     "id": 147,
     "title": "Vance calls out hecklers as he's booed at conservative conference",
     "summary": "**JD Vance Booed at Turning Point USA’s AmericaFest, Highlighting Rift Within Conservative Base**",
@@ -29,7 +75,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=147",
-    "featured": true
+    "featured": false
   },
   {
     "id": 146,

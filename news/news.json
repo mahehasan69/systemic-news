@@ -1,5 +1,37 @@
 [
   {
+    "id": 147,
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "summary": "**JD Vance Booed at Turning Point USA’s AmericaFest, Highlighting Rift Within Conservative Base**",
+    "content": "**JD Vance Booed at Turning Point USA’s AmericaFest, Highlighting Rift Within Conservative Base**\n\n*Phoenix, Arizona – 2026* – U.S. Senator JD Vance was met with a chorus of boos and heckles while delivering a speech at Turning Point USA’s AmericaFest conference on Saturday. The interruptions, which continued throughout his allotted time, quickly became a focal point for national media, with coverage from the BBC, Reuters, CNN, ABC News, NBC News, The Wall Street Journal, Politico, The Hill, Dawn and PBS.\n\nAmericaFest, organized by the conservative advocacy group Turning Point USA, attracted a sizable crowd of activists, students and political figures. The event’s agenda centered on promoting right‑leaning policies and energizing the movement’s base. As Vance spoke, audience members began shouting, booing and demanding to be heard. Vance addressed the hecklers directly in an effort to steer the conversation back to his message, but the disruptions persisted.\n\nNews outlets traced the unrest to growing fissures within the right‑wing electorate. A Facebook post highlighted by *The New York Times* pointed to “disputes within the right‑wing base,” while *The Wall Street Journal* noted “frustration among MAGA supporters,” suggesting that a segment of the audience feels alienated from the movement’s leadership. Observers see the audible dissent in Phoenix as a symptom of broader discontent among conservative activists.\n\nThe immediate impact was stark: Vance’s remarks were repeatedly cut off, and the audible booing underscored a palpable division among attendees. The incident’s extensive coverage has amplified perceptions that the conservative coalition is experiencing internal strain. Commentators have emphasized the symbolism of a high‑profile figure being challenged in real time, reinforcing narratives of a fragmented right‑wing base.\n\nThe episode matters beyond the momentary disruption. When a prominent speaker is publicly rebuked by his own supporters, it signals potential challenges for party unity, candidate positioning and policy advocacy ahead of upcoming electoral cycles. The breadth of domestic and international reporting underscores the event’s relevance as a barometer of intra‑party dynamics.\n\nAs of now, neither Turning Point USA, Senator Vance nor other conservative leaders have issued official statements outlining a response. The next steps remain unclear, and observers will be watching for follow‑up remarks, policy adjustments or changes in event security protocols that may arise from the Phoenix incident.\n\nThe AmericaFest episode illustrates how internal disagreements within the right‑wing movement have moved from private forums to public stages, where they can be witnessed and reported in real time. The boos directed at JD Vance serve as a vivid reminder of the challenges facing conservative groups as they navigate divergent expectations and growing frustration among core supporters.",
+    "category": "📰 General",
+    "image": "assets/images/news_147.jpg",
+    "date": "2026-12-20",
+    "time": "07:52",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "JD Vance was booed and heckled during his speech at Turning Point USA’s AmericaFest conference.",
+      "The conference took place in Phoenix, Arizona, United States.",
+      "The event occurred in 2026.",
+      "Vance responded to hecklers during his remarks.",
+      "Multiple media outlets (BBC, Reuters, CNN, ABC News, NBC News, WSJ, Politico, The Hill, Dawn, PBS) reported the hostile reception."
+    ],
+    "timeline": [
+      {
+        "event": "Turning Point USA AmericaFest conference",
+        "year": 2026,
+        "location": "Phoenix, Arizona, USA"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=147",
+    "featured": true
+  },
+  {
     "id": 146,
     "title": "Police officers injured as Israel anti-government protests turn violent",
     "summary": "**Violent Protests Erupt in Tel Aviv Over New Israeli Coalition**",
@@ -29,7 +61,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=146",
-    "featured": true
+    "featured": false
   },
   {
     "id": 145,

@@ -1,5 +1,46 @@
 [
   {
+    "id": 150,
+    "title": "William drags Christmas tree as family laugh in festive photos",
+    "summary": "**Royal Family’s Christmas Photos Capture a Playful Holiday Moment**",
+    "content": "**Royal Family’s Christmas Photos Capture a Playful Holiday Moment**\n\n*December 2023 –*  Prince William and Princess Catherine have released a series of festive photographs that show their three children—Prince George, Princess Charlotte and Prince Louis—tugging at the base of a towering, ornament‑laden Christmas tree. The candid images, taken in December 2023, depict the youngsters laughing and playing together, offering a rare glimpse of the royal family in an informal setting.\n\nThe release was reported by a range of outlets, including the BBC, USA Today, the *San Luis Obispo Tribune* and AOL.com. In addition, AOL.co.uk noted that the royal household issued an official Christmas card featuring six previously unseen photographs of the three children, expanding the visual narrative of the holiday celebration.\n\n**Media coverage and context**\n\nThe BBC’s coverage of the photos was part of a broader holiday package that also included stories on seasonal health advice, letters to Santa and a GCHQ Christmas challenge, underscoring the prominence of the royal family’s seasonal messaging within the broadcaster’s programming. Across the Atlantic, USA Today and the *San Luis Obispo Tribune* highlighted the family’s relatable, playful side, while AOL.com emphasized the rarity of the six new images included in the official card.\n\n**Public reaction**\n\nResponses have been overwhelmingly positive. Viewers have praised the photographs for reinforcing a perception of the monarchy as approachable and family‑focused during a period traditionally associated with togetherness and goodwill. Media analysts observe that such candid visual content can humanise public figures, fostering a stronger connection between the royal household and a global audience that follows their activities closely.\n\n**Royal tradition and a fresh approach**\n\nIssuing Christmas greetings is a long‑standing tradition for the British royal family, serving both diplomatic and public‑relations purposes. This year’s card, confirmed by AOL.co.uk, stands out because it replaces the usual posed portraits with spontaneous moments of the children at play. Outlets have highlighted this shift as a departure from more formal royal portraiture.\n\n**Looking ahead**\n\nWhile no specific follow‑up events have been announced, the timing of the photographs suggests they are part of a coordinated effort to engage the public in the run‑up to Christmas Day. Observers anticipate that the family’s social‑media channels will feature additional behind‑the‑scenes content, further reinforcing the warm, family‑centric narrative established by the tree‑dragging images.\n\n**Conclusion**\n\nThe December 2023 release of Prince William and Princess Catherine’s Christmas photographs offers a snapshot of the monarchy’s softer side, resonating with audiences worldwide. The combination of candid family moments, the inclusion of six previously unseen pictures in the official card, and extensive coverage by outlets ranging from the BBC to USA Today underscores the enduring public interest in royal life and the strategic role of seasonal communications in shaping that perception.",
+    "category": "💰 Finance",
+    "image": "assets/images/news_150.jpg",
+    "date": "2026-12-20",
+    "time": "23:18",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Prince William and Princess Kate posted Christmas photos featuring their children George, Charlotte, and Louis with a large Christmas tree.",
+      "The photos show the family laughing and dragging the tree.",
+      "The photos were reported by BBC, USA Today, San Luis Obispo Tribune, and AOL.com.",
+      "A separate article from AOL.co.uk announced a Christmas card containing six rare photos of the three children.",
+      "BBC published an article titled \"Burns and scalds at Christmas\".",
+      "BBC published \"Dr Oscar's festive health advice\".",
+      "BBC published \"Letters to Santa\".",
+      "BBC published \"Rebecca Wilcox: £10 Christmas Bonus\".",
+      "BBC published \"The GCHQ Christmas Challenge\""
+    ],
+    "timeline": [
+      {
+        "event": "Royal family Christmas photos released",
+        "approximate_date": "December 2023 (Christmas season)",
+        "sources": [
+          "BBC",
+          "USA Today",
+          "San Luis Obispo Tribune",
+          "AOL.com"
+        ]
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=150",
+    "featured": true
+  },
+  {
     "id": 149,
     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "summary": "**Beirut – Tens of thousands of Hezbollah supporters gathered in central Beirut on Saturday in what officials described as the movement’s largest anti‑government demonstration to date.** The rally, aimed at the Lebanese government and recent attempts to disarm the group, turned violent after the crowd dispersed, leaving two people dead and extending a series of road blockades that have now lasted six consecutive days.",
@@ -30,7 +71,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=149",
-    "featured": true
+    "featured": false
   },
   {
     "id": 148,

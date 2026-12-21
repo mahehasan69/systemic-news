@@ -1,5 +1,77 @@
 [
   {
+    "id": 151,
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "summary": "**Ukrainian Strikes Shut Rail Traffic on Kerch Bridge, Prompting Cease‑Fire Call**",
+    "content": "**Ukrainian Strikes Shut Rail Traffic on Kerch Bridge, Prompting Cease‑Fire Call**\n\nKyiv confirmed on Thursday that Ukrainian forces struck the Kerch Bridge during the night of an unspecified date, halting all rail traffic between the Russian mainland and the annexed Crimean peninsula. The attack, which combined drones with missiles—including the so‑called Flamingo missile—disabled the railway line that runs across the bridge’s 19‑kilometre span, a vital conduit for Russian military and civilian logistics.\n\nThe Ukrainian Ministry of Defence said the strikes were part of a broader campaign to disrupt supply chains feeding Russian troops in the south. “All railway traffic to Crimea has been stopped,” a Kyiv spokesperson told the BBC, a statement later corroborated by The Times of India and the Saudi Gazette, which reported that the bridge’s rail component was rendered inoperable.\n\nCompleted in 2018, the Kerch Bridge is the only permanent land link connecting Russia to Crimea since the peninsula’s 2014 annexation. It carries both road and rail traffic, and its strategic importance has made it a recurring target. Earlier Ukrainian attacks had damaged the structure, but this is the first confirmed shutdown of its railway function, according to BBC reporting.\n\nPresident Volodymyr Zelenskyy responded with a televised appeal for an extended cease‑fire, a message broadcast by WRAL and other networks. The call reflects a dual strategy: while Ukrainian forces continue to target key Russian infrastructure, Kyiv is simultaneously seeking diplomatic avenues to de‑escalate the conflict. Zelenskyy’s plea is intended to pressure both Moscow and the international community to engage in negotiations that could lead to a broader pause in hostilities.\n\nThe interruption of rail service has immediate logistical implications for Russia. The bridge is a primary artery for moving troops, equipment and essential supplies to Crimea, a heavily militarised region that depends on mainland support. Analysts warn that the loss of rail capacity will force Russian forces to rely more heavily on road transport, which is slower and more vulnerable to further attacks. The operation also underscores the effectiveness of Ukraine’s drone and missile capabilities in striking high‑value targets deep within Russian‑controlled territory.\n\nBeyond the tactical impact, the strike has amplified political pressure on Moscow. Ukrainian officials have framed the rail shutdown as evidence that the war can be pushed back from the front lines, potentially reshaping the strategic calculus of both sides. International observers, including EU Today and Sky News, have highlighted the incident as a reminder of the fragility of the supply lines sustaining Russia’s southern war effort.\n\nLooking ahead, Zelenskyy’s cease‑fire request could open diplomatic channels, but Kyiv has signalled that further strikes on the bridge or other Russian infrastructure remain possible if negotiations stall. Multiple sources indicate that the Ukrainian military may continue to target logistical hubs to maintain pressure on Moscow while pursuing a negotiated pause.\n\nIn sum, the Ukrainian attacks that halted rail traffic on the Kerch Bridge represent a significant escalation in the conflict’s infrastructure warfare. The operation demonstrates Kyiv’s capacity to project force across the Black Sea and disrupt Russian logistics, while simultaneously prompting a high‑level appeal for a cease‑fire that could reshape diplomatic dynamics in the coming days.",
+    "category": "🌍 World",
+    "image": "assets/images/news_151.jpg",
+    "date": "2026-12-21",
+    "time": "04:59",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      {
+        "fact": "Ukrainian forces launched strikes on the Kerch/Crimean Bridge that halted rail traffic",
+        "sources": [
+          "BBC",
+          "The Guardian",
+          "Sky News",
+          "EU Today",
+          "RTE.ie",
+          "Saudi Gazette",
+          "The Times of India"
+        ]
+      },
+      {
+        "fact": "The strikes were described as using drones and missiles, including Flamingo missiles",
+        "sources": [
+          "The SOFX Report",
+          "Yahoo News UK"
+        ]
+      },
+      {
+        "fact": "Ukrainian officials/Kyiv authorities stated that all railway traffic to Crimea was stopped",
+        "sources": [
+          "BBC",
+          "The Times of India",
+          "Saudi Gazette"
+        ]
+      },
+      {
+        "fact": "President Volodymyr Zelenskyy called for an extended ceasefire following the attacks",
+        "source": "WRAL"
+      },
+      {
+        "fact": "The bridge is a key rail link between the Russian mainland and annexed Crimea",
+        "sources": [
+          "The Guardian",
+          "Sky News"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "event": "Earlier Ukrainian attacks damaged the bridge (unspecified date)",
+        "source": "Yahoo News UK"
+      },
+      {
+        "event": "New strike(s) hit the bridge, halting rail traffic",
+        "source": "BBC"
+      },
+      {
+        "event": "Zelenskyy urged an extended ceasefire after the latest attacks",
+        "source": "WRAL"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=151",
+    "featured": true
+  },
+  {
     "id": 150,
     "title": "William drags Christmas tree as family laugh in festive photos",
     "summary": "**Royal Family’s Christmas Photos Capture a Playful Holiday Moment**",
@@ -38,7 +110,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=150",
-    "featured": true
+    "featured": false
   },
   {
     "id": 149,

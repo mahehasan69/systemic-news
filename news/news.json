@@ -1,5 +1,36 @@
 [
   {
+    "id": 152,
+    "title": "What We Know About Iran’s Military Budget",
+    "summary": "**Washington — A growing body of reporting is illuminating the financial scope of the United States’ involvement in the conflict with Iran and the congressional response to those costs.**",
+    "content": "**Washington — A growing body of reporting is illuminating the financial scope of the United States’ involvement in the conflict with Iran and the congressional response to those costs.**\n\nA concrete figure has emerged from defense‑industry analysis: *Breaking Defense* estimates that the war in Iran has cost **$29 billion** to date, a sum that excludes “base damage” and reflects direct outlays for operations, equipment and support. The same coverage places that amount within a broader fiscal context. The U.S. House of Representatives recently approved a **$1.15 trillion** defense spending bill, a measure reported by *Time* and *Al Jazeera*, which also notes that the legislation expands military cooperation with Israel.\n\nLegislative scrutiny intensified during a recent hearing in which **Senator Jon Ossoff** questioned **Representative Bill Hegseth** about a funding request tied to the Iran conflict. FOX 5 Atlanta captured the exchange, highlighting concerns over the justification and oversight of the requested resources. A PBS video later showed Representatives Hegseth and **Mike Caine** defending the Trump administration’s request, describing the Iran war as “reigniting” and underscoring the political stakes attached to the budget.\n\nThe media has provided extensive analysis of the war’s cost. *The New York Times* ran “What We Know About Iran’s Military Budget,” outlining Tehran’s known defense expenditures and their intersection with U.S. policy. *The Atlantic* offered a counterpoint in “What We Don’t Know About the Iran War,” emphasizing gaps in public data and the difficulty of accurate cost accounting. *The Washington Post* compiled the latest figures in “The cost of the Iran war is mounting. Here’s the latest tally,” documenting the rapid escalation of expenses.\n\nThink‑tank and academic studies have added depth to the conversation. The Quincy Institute for Responsible Statecraft released “Iran War Costs: What We Know and Where We Might Be Headed,” tracing the trajectory of spending and projecting future fiscal pressures. The Harvard Kennedy School published “Why is the war in Iran so expensive?” which attributes high costs to logistics, advanced technology procurement and the geopolitical complexities of operating in the region.\n\nWhy the financial focus matters extends beyond raw numbers. The **$29 billion** war cost, set against a **$1.15 trillion** defense budget that also expands cooperation with Israel, raises questions about allocation priorities and the sustainability of current spending trajectories. Lawmakers and analysts are debating whether the trajectory aligns with broader U.S. strategic objectives in the Middle East. The scrutiny of Representative Hegseth’s request reflects a growing demand for transparency and accountability in how war‑related expenditures are justified to taxpayers.\n\nLooking ahead, congressional oversight will continue to shape the fiscal landscape of the Iran conflict. The defense spending bill, now law, provides the immediate funding framework, but further hearings—such as those led by Senator Ossoff—are expected to probe implementation and effectiveness. Additional reporting from outlets like PBS and FOX 5 Atlanta is likely to follow, offering real‑time updates on legislative debates and executive responses.\n\nIn sum, investigative journalism, think‑tank analysis and congressional oversight are converging to produce a clearer, though still incomplete, picture of the financial burden of the Iran war. The **$29 billion** cost estimate, situated within a **$1.15 trillion** defense budget, underscores the magnitude of the challenge facing U.S. policymakers. As hearings proceed and more data emerge, the debate over how best to fund, manage and potentially de‑escalate the conflict will remain a central issue for national‑security strategists and the American public.",
+    "category": "🌍 World",
+    "image": "assets/images/placeholder.jpg",
+    "date": "2026-12-21",
+    "time": "12:53",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The New York Times published an article titled \"What We Know About Iran’s Military Budget\".",
+      "The Atlantic published an article titled \"What We Don’t Know About the Iran War\".",
+      "PBS released a video titled \"WATCH: Hegseth, Caine defend Trump's funding request to Congress as Iran war reignites\".",
+      "The Washington Post published an article titled \"The cost of the Iran war is mounting. Here’s the latest tally.\".",
+      "Time Magazine reported that the U.S. House passed a $1.15 trillion defense spending bill.",
+      "FOX 5 Atlanta reported that Senator Jon Ossoff questioned Representative Bill Hegseth in a hearing.",
+      "Al Jazeera reported that the U.S. House passed a $1.15 trillion military bill expanding Israel cooperation.",
+      "Quincy Institute for Responsible Statecraft published an article titled \"Iran War Costs: What We Know and Where We Might Be Headed\".",
+      "Harvard Kennedy School published an article titled \"Why is the war in Iran so expensive?\".",
+      "Breaking Defense reported that the price tag for the Iran war has risen to $29 billion, not including base damage."
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=152",
+    "featured": true
+  },
+  {
     "id": 151,
     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "summary": "**Ukrainian Strikes Shut Rail Traffic on Kerch Bridge, Prompting Cease‑Fire Call**",
@@ -69,7 +100,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=151",
-    "featured": true
+    "featured": false
   },
   {
     "id": 150,

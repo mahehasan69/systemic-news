@@ -1,5 +1,56 @@
 [
   {
+    "id": 156,
+    "title": "Police hunt seventh suspect in Joanne Young case",
+    "summary": "**Wiltshire Police Seek Seventh Suspect in Joanne Young Abuse Case**",
+    "content": "**Wiltshire Police Seek Seventh Suspect in Joanne Young Abuse Case**\n\nWiltshire Police have issued a fresh public appeal for information about a seventh man believed to have taken part in the prolonged sexual abuse of Joanne Young. The appeal follows the conviction and imprisonment of six men, the sentencing of an Amazon manager for a related sexual attack, and a life‑term verdict for Young’s ex‑husband on charges of rape and ongoing abuse.\n\nThe new lead emerged after Philip Young, a relative of the victim, provided police with a description of an additional perpetrator captured on video. According to the force, the suspect is “large and hairy” – described in some reports as “overweight and hairy.” The footage shows the man abusing Young, prompting investigators to ask anyone who can identify him to come forward.\n\nThe six men already convicted were sentenced after a series of hearings that examined the extent of the abuse, which included allegations of chemical rape. Their sentences were reported by the BBC, ITV and regional outlets. In a separate but linked case, an Amazon manager received a custodial sentence for a sexual attack connected to the Young investigation, as reported by the London Evening Standard and ITV. Young’s ex‑husband was handed a life sentence for rape and continued abuse, a verdict confirmed by the BBC.\n\nDuring the trial of the sixth convicted man, the presiding judge called on digital platforms to disclose all relevant information, emphasizing the need for greater transparency to aid the investigation. The request highlights the challenges investigators face when crucial evidence may be stored on online services that are reluctant to release data.\n\nThe revelations have also strained support services. The head of Rape Crisis England reported a surge in calls to the charity’s hotline after the case details became public, reflecting heightened public concern and the broader societal impact of the abuse allegations.\n\nPolice say the search for the seventh suspect will continue to rely on digital evidence, a re‑examination of the video footage and tips from the public. Investigators have warned that any piece of information, however small, could prove decisive, and they have not ruled out further prosecutions should additional evidence emerge.\n\nThe Joanne Young case underscores the complexity of multi‑perpetrator abuse investigations and the role of coordinated media coverage in mobilising community assistance. As authorities press the public appeal, they hope to secure the breakthrough needed to bring all responsible parties to justice.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_156.jpg",
+    "date": "2026-12-22",
+    "time": "19:02",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Wiltshire Police are actively searching for a seventh suspect in the Joanne Young abuse case (Sky News, The Guardian, The Telegraph, Daily Mail).",
+      "Six men have been convicted and jailed for sexually abusing Joanne Young (BBC, BBC, ITV, The Coast).",
+      "An Amazon manager was sentenced for a sexual attack linked to the Joanne Young case (London Evening Standard, ITV).",
+      "Joanne Young's ex‑husband was sentenced to life imprisonment for rape and abuse of Joanne Young (BBC).",
+      "Philip Young, a relative, provided new information to police regarding the seventh suspect (Sky News).",
+      "A judge has called on digital platforms to disclose full information related to the sixth man's conviction (The Guardian).",
+      "Police have described the seventh suspect as a \"large and hairy\" or \"overweight hairy\" man (The Telegraph, Metro, The Sun, The Mirror).",
+      "Wiltshire Police issued a public appeal for information to identify the seventh suspect who was recorded abusing Joanne Young (The Guardian).",
+      "The head of Rape Crisis England reported that hot‑line services were inundated with calls following the Joanne Young revelations and other cases (The Guardian)."
+    ],
+    "timeline": [
+      {
+        "date": null,
+        "event": "Six men convicted and jailed for sexual abuse of Joanne Young."
+      },
+      {
+        "date": null,
+        "event": "Amazon manager sentenced for a sex attack linked to the case."
+      },
+      {
+        "date": null,
+        "event": "Ex‑husband sentenced to life imprisonment for rape and abuse of Joanne Young."
+      },
+      {
+        "date": null,
+        "event": "Police launch public appeal for information on a seventh suspect after new tip from Philip Young."
+      },
+      {
+        "date": null,
+        "event": "Rape Crisis England reports hot‑line surge following the case."
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=156",
+    "featured": true
+  },
+  {
     "id": 155,
     "title": "Sixth man jailed for sexual abuse of Joanne Young",
     "summary": "**Joanne Young Abuse Case – Convictions, Sentencing Discrepancies and Ongoing Debate Over Online Image Distribution**",
@@ -47,7 +98,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=155",
-    "featured": true
+    "featured": false
   },
   {
     "id": 154,

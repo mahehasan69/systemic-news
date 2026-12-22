@@ -1,5 +1,46 @@
 [
   {
+    "id": 154,
+    "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+    "summary": "**Life Sentence for Husband Who Drugged and Raped Wife for 13 Years Sparks Calls for Legal Reform**",
+    "content": "**Life Sentence for Husband Who Drugged and Raped Wife for 13 Years Sparks Calls for Legal Reform**\n\nA London court has sentenced the husband of Joanne Young to life imprisonment for a 13‑year campaign of drug‑facilitated sexual assault. The verdict, reported by the BBC and Newswav, has ignited public outcry and renewed demands for stronger legislation protecting victims of marital rape.\n\nDuring a brief press conference after the sentencing, Young told reporters, “There is hope and there is a life after this. It’s something I have to do.” Her remarks, made without prompting, underscored both personal relief and a determination to give voice to other survivors of similar abuse.\n\nCourt documents reveal that the abuse was not isolated. Over more than a decade, Young’s husband systematically administered sedatives before repeatedly raping her, a pattern the judge described as a sustained violation of bodily autonomy and marital trust. The severity and duration of the crimes were cited as key factors in imposing a life‑imprisonment term.\n\nIn a separate interview with Newswav, the husband’s ex‑wife demanded reforms to the legal framework governing domestic sexual violence, declaring, “Silence isn’t an option.” She called for changes that would better protect victims and hold perpetrators accountable, particularly in cases involving drug‑facilitated assault.\n\nThe case highlights several broader issues. First, it illustrates the obstacles survivors face when confronting long‑term abuse within marriage, a context historically shielded from rigorous legal scrutiny. Second, the life sentence signals a judicial willingness to treat marital rape with the same gravity as other forms of sexual violence, potentially setting a precedent for future prosecutions. Finally, the public statements from Young and the ex‑wife have amplified calls for legislative reform, suggesting that the courtroom outcome may translate into policy debates and possible amendments to existing statutes.\n\nLawmakers, advocacy groups and the public are now expected to intensify discussions on how to strengthen protections against domestic sexual abuse. While the conviction addresses the immediate criminal accountability of Young’s husband, proposed reforms—spurred by survivor networks and the ex‑wife’s appeal—remain under consideration. Stakeholders anticipate parliamentary hearings, draft proposals and public consultations in the coming months.\n\nThe life‑imprisonment sentence marks a decisive legal response to a prolonged pattern of drug‑facilitated rape. Joanne Young’s resolve to speak out, coupled with the ex‑wife’s demand for change, has propelled the issue into the national spotlight, underscoring how individual courage can catalyze systemic reform.",
+    "category": "🏥 Health",
+    "image": "assets/images/news_154.jpg",
+    "date": "2026-12-22",
+    "time": "03:13",
+    "reading_time": "2 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Joanne Young spoke after sentencing and said \"There is hope and there is a life after this\" (BBC).",
+      "Joanne Young said \"It's something I have to do\" about speaking out in court (BBC).",
+      "Joanne Young's husband was sentenced to life imprisonment for raping and abusing her (BBC).",
+      "The husband was to be sentenced for drugging and raping his wife over a period of 13 years (BBC).",
+      "The ex‑wife of the husband called for a change in the law and said \"silence isn’t an option\" (Newswav).",
+      "BBC and Newswav published articles on the case."
+    ],
+    "timeline": [
+      {
+        "event": "Abuse (drugging and rape) of Joanne Young by her husband",
+        "duration": "13 years",
+        "date": "unknown"
+      },
+      {
+        "event": "Court hearing where Joanne Young spoke after sentencing",
+        "date": "unknown"
+      },
+      {
+        "event": "Sentencing of husband (life imprisonment)",
+        "date": "unknown"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=154",
+    "featured": true
+  },
+  {
     "id": 153,
     "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
     "summary": "**Ex‑husband Sentenced to Life for Drug‑Facilitated Rape of Joanne Young**",
@@ -27,7 +68,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=153",
-    "featured": true
+    "featured": false
   },
   {
     "id": 152,

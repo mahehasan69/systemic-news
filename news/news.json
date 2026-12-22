@@ -1,5 +1,42 @@
 [
   {
+    "id": 157,
+    "title": "What we know about Ukraine's new ballistic missile",
+    "summary": "**Ukraine Deploys First Indigenous Ballistic Missile, President Zelensky Authorizes Further Long‑Range Strikes**",
+    "content": "**Ukraine Deploys First Indigenous Ballistic Missile, President Zelensky Authorizes Further Long‑Range Strikes**\n\nKyiv has confirmed the first successful launch of a domestically produced ballistic missile against a Russian military target, marking a milestone for Ukraine’s home‑grown weapons programme. President Volodymyr Zelenskyy has subsequently authorised additional long‑range strikes as the war enters its second year.\n\nThe missile, identified by Ukrainian officials as the FP‑7, was described by Fox News as an “ATACMS rival.”  Multiple outlets—including the BBC, DW, CBS News, and the Kyiv Independent—reported that the strike hit a Russian‑held target in occupied territory.  Reuters added that the FP‑7 is the first indigenous ballistic missile fielded by Ukrainian forces.\n\n**Indigenous Development and Future Plans**\n\nThe FP‑7 and its forthcoming successor, the FP‑9, are products of a concerted effort by Ukraine’s defence industry to lessen reliance on foreign suppliers for precision‑strike capabilities.  Until now, Ukraine’s long‑range options were limited to externally sourced systems such as the U.S.‑provided ATACMS.  By fielding an indigenous missile, Kyiv gains operational autonomy and a platform that can be produced, maintained, and upgraded domestically.\n\nUnited24 Media reported that the FP‑9 is being developed to reach distances of up to 1,000 km, potentially extending Ukraine’s strike envelope to targets previously out of range.  An analysis by the New Voice of Ukraine detailed the technical characteristics of the FP‑7 and FP‑9, emphasizing their potential to reshape the strategic balance on the front.\n\n**Strategic Timing**\n\nThe inaugural FP‑7 strike comes as both sides have intensified attacks on bridges and other logistical nodes ahead of the first Christmas ceasefire.  The BBC noted that disrupting supply lines before the holiday pause is a priority for both Moscow and Kyiv.  President Zelenskyy’s approval of further long‑range operations, reported by the Kyiv Independent, suggests that the FP‑7 will be integrated into a broader campaign to pressure Russian forces during the seasonal lull.\n\n**International Assessment**\n\nAnalysts cited by the New Voice of Ukraine view the FP‑7’s performance—and the projected reach of the FP‑9—as a significant escalation in Ukraine’s strike capability.  The ability to field an “ATACMS rival” domestically reduces the political sensitivities associated with external arms transfers, granting Kyiv greater flexibility in planning and executing precision attacks deep inside occupied zones.\n\n**Outlook**\n\nUkrainian officials indicate that additional long‑range missile strikes are likely, pending further presidential approval.  The BBC’s coverage of ongoing bridge attacks points to a continued focus on disrupting Russian logistics, a strategy that could be amplified by the new missile capability.  If the FP‑9 enters service within the next year, Ukraine could target locations up to 1,000 km away, expanding its operational reach well beyond the current front lines.\n\nIn sum, the successful deployment of the FP‑7 and President Zelenskyy’s green light for further long‑range operations represent a pivotal development in the conflict.  The missile’s inaugural strike demonstrates both technical viability and operational intent, while the forthcoming FP‑9 promises to broaden Kyiv’s strategic options as both sides intensify attacks on critical infrastructure ahead of the Christmas ceasefire.",
+    "category": "🌍 World",
+    "image": "assets/images/news_157.jpg",
+    "date": "2026-12-22",
+    "time": "23:49",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "BBC published an article titled “What we know about Ukraine's new ballistic missile”.",
+      "Fox News reported Ukraine used a home‑grown missile described as an “ATACMS rival” in a strike on Russia.",
+      "DW reported Ukraine claimed its first successful use of its own ballistic missile.",
+      "CBS News reported Ukraine struck Russia with a domestically produced ballistic missile for the first time, as stated by President Zelenskyy.",
+      "United24 Media reported Ukraine is developing a 1,000‑km‑range missile designated FP‑9.",
+      "Reuters reported Ukraine claimed its first successful FP‑7 ballistic missile strike.",
+      "The Kyiv Independent reported Ukraine successfully used a domestically produced ballistic missile against a Russian military target for the first time, as confirmed by President Zelenskyy.",
+      "The Kyiv Independent published an article stating President Zelensky approved new long‑range strikes against Russia.",
+      "BBC reported Russia and Ukraine increased attacks on bridges ahead of the first Christmas ceasefire.",
+      "BBC reported SpaceX performed a historic double catch of a Starship rocket.",
+      "The New Voice of Ukraine published an analysis of Ukraine's new home‑grown ballistic missiles.",
+      "BBC reported members of Diego Maradona’s medical team were found guilty of contributing to his death.",
+      "BBC reported thousands attended winter solstice celebrations at Stonehenge.",
+      "BBC reported a severe storm expected to cause major holiday disruption in the United States.",
+      "BBC reported a feature on Jude Bellingham’s Black Country pride.",
+      "BBC provided a guide on how to watch the Ursid meteor shower."
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=157",
+    "featured": true
+  },
+  {
     "id": 156,
     "title": "Police hunt seventh suspect in Joanne Young case",
     "summary": "**Wiltshire Police Seek Seventh Suspect in Joanne Young Abuse Case**",
@@ -48,7 +85,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=156",
-    "featured": true
+    "featured": false
   },
   {
     "id": 155,

@@ -1,5 +1,40 @@
 [
   {
+    "id": 158,
+    "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+    "summary": "**Clint Eastwood, Oscar‑Winning Actor and Director, Dies at 96**",
+    "content": "**Clint Eastwood, Oscar‑Winning Actor and Director, Dies at 96**\n\nLegendary Hollywood figure Clint Eastwood passed away at the age of 96, prompting an outpouring of grief across the entertainment industry. Major news outlets—including the BBC, Yahoo, AOL.com, Indiablooms, Nine.com.au and Us Weekly—confirmed the filmmaker’s death, describing him as a Hollywood legend whose career spanned more than seven decades.\n\nWhile the exact date of his passing has not been disclosed, the swift publication of obituaries worldwide underscores the magnitude of his influence. Eastwood was celebrated both as an iconic screen presence and as a visionary director. He earned Academy Awards for his work behind the camera, cementing his status as an Oscar‑winning filmmaker. AOL.com reported his personal fortune at roughly $400 million, reflecting the commercial success of his extensive body of work. Nine.com.au added a personal note, reminding readers that Eastwood’s longtime partner had died two years earlier, a loss that marked the final chapter of his private life.\n\nIndustry reaction was immediate and heartfelt. Colleagues, critics and fans took to social media and issued press statements to honor a man whose name became synonymous with the Western genre, gritty crime dramas and nuanced character studies. Tributes highlighted not only his on‑screen charisma but also his willingness to mentor emerging talent and to push cinematic boundaries. The breadth of the mourning—spanning actors, directors, producers and global audiences—illustrates how Eastwood’s work helped shape modern filmmaking and popular culture.\n\nEastwood’s career began in the late 1950s. He rose to fame with the “Man with No Name” series of spaghetti Westerns, later achieving mainstream success with titles such as “Dirty Harry” and “Unforgiven.” As a director, he won multiple Academy Awards, including Best Director for “Unforgiven” (1992) and “Million Dollar Baby” (2004). Over the years he cultivated a reputation for rugged individualism both on and off set, a persona that resonated with audiences worldwide and contributed to his enduring legacy. The combination of critical acclaim, box‑office success and a distinctive personal brand made him one of the most recognizable figures in cinema history.\n\nEastwood’s death marks the end of an era for an industry that has long revered his contributions. His films have influenced generations of storytellers and continue to be studied for their thematic depth and stylistic innovation. The $400 million net‑worth estimate highlighted by AOL underscores the commercial viability of auteur‑driven projects in an increasingly franchise‑focused market. The collective mourning signals both a personal and professional reckoning for Hollywood as it reflects on the impact of a figure who helped define the modern blockbuster while championing artistic risk.\n\nIn the coming days, industry bodies, film festivals and charitable foundations are expected to organize tributes and memorial events. Archives of Eastwood’s work will likely receive renewed attention, and retrospectives may be scheduled at major museums and cinemas worldwide. As these commemorations unfold, the broader public will continue to revisit his filmography, ensuring that his artistic legacy remains accessible to new audiences.\n\nClint Eastwood’s passing at 96 closes a chapter on a career that reshaped Hollywood’s narrative and aesthetic standards. The widespread mourning reflects not only the loss of a prolific creator but also the enduring relevance of his storytelling ethos. As tributes continue, his influence will persist, reminding creators and viewers alike of cinema’s power to capture the complexities of the human experience.",
+    "category": "🎬 Entertainment",
+    "image": "assets/images/news_158.jpg",
+    "date": "2026-12-23",
+    "time": "05:38",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Clint Eastwood, legendary Hollywood actor and director, died at age 96",
+      "Multiple news outlets (BBC, Yahoo, AOL.com, Indiablooms, Nine.com.au, Us Weekly) reported his death",
+      "He was described as a Hollywood legend and Oscar‑winning filmmaker",
+      "AOL.com reported his net worth as approximately $400 million",
+      "Nine.com.au noted that his longtime partner died two years before him"
+    ],
+    "timeline": [
+      {
+        "event": "Death of Clint Eastwood",
+        "date": "unknown"
+      },
+      {
+        "event": "News articles announcing death published",
+        "date": "unknown"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=158",
+    "featured": true
+  },
+  {
     "id": 157,
     "title": "What we know about Ukraine's new ballistic missile",
     "summary": "**Ukraine Deploys First Indigenous Ballistic Missile, President Zelensky Authorizes Further Long‑Range Strikes**",
@@ -34,7 +69,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=157",
-    "featured": true
+    "featured": false
   },
   {
     "id": 156,

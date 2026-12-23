@@ -1,5 +1,34 @@
 [
   {
+    "id": 160,
+    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "summary": "**Russian Strikes Surge on the Eve of Ukraine’s First Christmas Ceasefire**",
+    "content": "**Russian Strikes Surge on the Eve of Ukraine’s First Christmas Ceasefire**\n\n*December 24‑25, 2023 – Multiple Ukrainian cities were hit by a coordinated Russian missile, drone and artillery barrage that killed at least ten civilians and possibly as many as 27. The attacks, which also targeted key bridges, came just hours before a planned Christmas ceasefire was set to begin at midnight on December 25.*\n\n---\n\n**Intensified Assault Across Ukraine**\n\nOn December 24, Russian forces launched a wide‑scale offensive that struck both urban and rural areas throughout Ukraine. Missiles, unmanned aerial vehicles and artillery shells hit residential districts, schools and medical facilities, prompting Ukrainian officials to report extensive damage and a growing death toll. \n\nIn the final hours before the ceasefire was to take effect, the focus shifted to bridges – critical arteries for civilian movement and military logistics. Both sides intensified strikes on these structures, a pattern highlighted by the BBC, in an effort to disrupt supply lines and limit mobility ahead of the truce.\n\n**Casualties and Infrastructure Damage**\n\nSeparate reports published between December 23 and 24 gave civilian death figures ranging from ten to 27, reflecting the chaotic conditions on the ground and the difficulty of immediate verification. In addition to the loss of life, the bridge attacks have severely damaged Ukraine’s transport network, raising concerns about the ability of humanitarian convoys to reach besieged communities once the ceasefire begins. The destruction also threatens to extend reconstruction efforts that have already strained Ukraine’s resources after two years of conflict.\n\n**Strategic Context**\n\nThe strikes occurred against the backdrop of Russia’s 2022‑2023 invasion, which has seen repeated attempts at negotiated pauses for humanitarian reasons. The Christmas ceasefire, slated to start at midnight on December 25, was to be the first internationally observed truce of the war, intended to allow civilians to observe the holiday and to facilitate aid deliveries. Analysts cited in verified sources suggest that the timing of the Russian barrage was meant to pressure Kyiv ahead of the pause, seeking concessions or to weaken Ukrainian resolve before the lull.\n\n**Implications for the Ceasefire**\n\nBy escalating violence just before the truce, Russia risked undermining the fragile trust required for the ceasefire to hold. The intensified bridge strikes could become a point of contention in negotiations, as each side may view the damage as leverage or as a breach of good‑faith conduct. The civilian casualties are likely to galvanize international opinion, prompting calls for stronger enforcement mechanisms and for United Nations monitoring of compliance.\n\n**Outlook**\n\nHumanitarian agencies have prepared to scale up aid deliveries once the ceasefire is in effect, but the damaged bridges could impede those efforts unless rapid repairs are undertaken. Observers will watch closely to see whether both parties respect the pause, especially given the recent surge in hostilities. In the coming days, Ukraine and its allies are expected to seek accountability for the pre‑truce attacks and to reinforce the credibility of the Christmas ceasefire.\n\n**Conclusion**\n\nThe late‑December Russian missile, drone and artillery campaign, coupled with a focused wave of bridge attacks, has heightened the stakes for the inaugural Christmas ceasefire. The civilian casualties and infrastructure damage underscore the relentless toll of the conflict even as the world hopes for a brief respite. Whether the ceasefire can deliver a peaceful holiday will depend on the willingness of both sides to restrain further aggression and on the international community’s capacity to enforce the pause and support Ukraine’s humanitarian needs.",
+    "category": "🌍 World",
+    "image": "assets/images/news_160.jpg",
+    "date": "2026-12-23",
+    "time": "19:53",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Russian missile, drone and artillery strikes hit multiple locations in Ukraine on the eve of the scheduled Christmas ceasefire.",
+      "Ukrainian authorities reported civilian casualties from the attacks.",
+      "Both Russia and Ukraine increased attacks on bridges in Ukraine ahead of the ceasefire (BBC).",
+      "The attacks occurred on the same day as the planned Christmas truce, which was to begin on 25 December 2023."
+    ],
+    "timeline": [
+      "Day before 25 Dec 2023 – Russian forces launched missile, drone and artillery strikes across Ukraine.",
+      "Hours before the scheduled Christmas ceasefire – attacks on bridges intensified (BBC).",
+      "Various reports published on 23–24 Dec 2023 describing the casualties and damage."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=160",
+    "featured": true
+  },
+  {
     "id": 159,
     "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
     "summary": "**Clint Eastwood, Oscar‑Winning Actor and Filmmaker, Dies at 96**",
@@ -42,7 +71,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=159",
-    "featured": true
+    "featured": false
   },
   {
     "id": 158,

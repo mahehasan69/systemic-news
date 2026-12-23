@@ -1,5 +1,50 @@
 [
   {
+    "id": 159,
+    "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+    "summary": "**Clint Eastwood, Oscar‑Winning Actor and Filmmaker, Dies at 96**",
+    "content": "**Clint Eastwood, Oscar‑Winning Actor and Filmmaker, Dies at 96**\n\nClint Eastwood, the iconic Hollywood actor and Oscar‑winning director, died of natural causes on Tuesday at his home in Carmel, California, at the age of 96, a family spokesperson confirmed. The spokesperson declined to provide further details beyond the cause of death and the location.\n\nThe news quickly spread through wire services and major entertainment outlets, prompting a wave of tributes that highlighted Eastwood’s dual legacy as a magnetic screen presence and a visionary filmmaker. The breadth of coverage underscores the lasting impact of a career that reshaped American cinema over six decades.\n\nBorn in 1930, Eastwood first captured public attention in the 1960s with his portrayal of the enigmatic “Man with No Name” in Sergio Leone’s Spaghetti Westerns. The character’s stoic demeanor and minimalist dialogue redefined the Western anti‑hero and introduced a grittier aesthetic to mainstream American film. A decade later, Eastwood became synonymous with the hard‑edged urban cop in the “Dirty Harry” series, a role that resonated amid the social turbulence of the 1970s and cemented his status as one of cinema’s most recognizable figures.\n\nBeyond acting, Eastwood earned critical acclaim as a director and producer. In the 1990s and early 2000s he secured four Academy Awards for two seminal films: *Unforgiven* (1992) and *Million Dollar Baby* (2004). Both movies won Oscars for Best Picture, Best Director, and Best Adapted Screenplay, showcasing Eastwood’s ability to translate complex, morally ambiguous stories into compelling, award‑winning cinema. *Unforgiven* offered a reflective, deconstructive take on the Western genre, while *Million Dollar Baby* explored ambition, loss, and redemption within the world of boxing.\n\nThe announcement of Eastwood’s death has prompted an outpouring of remarks from colleagues, critics, and political figures, all acknowledging his artistic legacy and his contributions to American cultural identity. Film festivals and institutions are already planning memorial screenings and retrospectives, ensuring that his body of work will continue to be examined and celebrated by new generations. His continued activity in filmmaking well into his nineties has also sparked discussion about age, creativity, and the evolving role of veteran artists in a rapidly changing media landscape.\n\nIn the days ahead, major news outlets will publish in‑depth obituaries that compile interviews, archival footage, and analyses of Eastwood’s career trajectory. Film scholars are expected to convene panels at upcoming industry events to assess his influence on genre conventions, directorial style, and independent filmmaking. The family’s spokesperson indicated that private funeral arrangements are underway, with a public memorial likely to be organized by the Hollywood community in the coming weeks.\n\nClint Eastwood’s death marks the end of a life that spanned the evolution of modern cinema—from the golden age of Westerns to contemporary auteur‑driven storytelling. His ability to embody complex characters and to craft powerful narratives behind the camera forged a legacy that will endure in both popular memory and academic discourse. As tributes pour in and retrospectives are scheduled, the film world will continue to reflect on how a single individual shaped the narratives, aesthetics, and moral questions that define American film.",
+    "category": "🎬 Entertainment",
+    "image": "assets/images/news_159.jpg",
+    "date": "2026-12-23",
+    "time": "13:30",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Clint Eastwood died of natural causes in Carmel, California",
+      "Clint Eastwood was 96 years old at the time of death",
+      "His death was confirmed by a family spokesperson",
+      "He was a legendary Hollywood actor and Oscar‑winning filmmaker",
+      "He portrayed iconic characters such as \"Dirty Harry\" Callahan and the \"Man with No Name\"",
+      "He won four Academy Awards for directing and producing \"Unforgiven\" and \"Million Dollar Baby\""
+    ],
+    "timeline": [
+      {
+        "event": "Clint Eastwood death",
+        "date": "Tuesday (date not specified)",
+        "location": "Carmel, California"
+      },
+      {
+        "event": "Career highlights – portrayal of \"Dirty Harry\" Callahan",
+        "date": "1970s (not specified in articles)"
+      },
+      {
+        "event": "Career highlights – role as \"Man with No Name\"",
+        "date": "1960s (not specified in articles)"
+      },
+      {
+        "event": "Academy Awards for \"Unforgiven\" and \"Million Dollar Baby\"",
+        "date": "1990s (not specified in articles)"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=159",
+    "featured": true
+  },
+  {
     "id": 158,
     "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
     "summary": "**Clint Eastwood, Oscar‑Winning Actor and Director, Dies at 96**",
@@ -32,7 +77,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=158",
-    "featured": true
+    "featured": false
   },
   {
     "id": 157,

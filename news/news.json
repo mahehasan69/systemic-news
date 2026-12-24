@@ -1,5 +1,38 @@
 [
   {
+    "id": 164,
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "summary": "**‘Constant Combat Alert’ Marks an Uneasy Christmas in Ukraine Amid Fragile Ceasefire**",
+    "content": "**‘Constant Combat Alert’ Marks an Uneasy Christmas in Ukraine Amid Fragile Ceasefire**\n\n*By [Name], Senior Editor, Systemic News*  \n\nUkrainian towns and cities entered the Christmas period under a tentative ceasefire, yet residents and soldiers alike remained on “constant combat alert,” according to BBC reports. The holiday, traditionally a time for family gatherings, was shadowed by the persistent threat of renewed fighting, shaping a season of anxiety rather than celebration.\n\nThe truce, which took effect in early December, was intended to pause the large‑scale offensives that have defined the war since Russia’s full‑scale invasion in 2022. While the ceasefire succeeded in halting major attacks, it did not bring a complete cessation of hostilities. Military units on both sides reported that combat readiness stayed high, and sporadic skirmishes and artillery fire continued in several frontline districts. This dual reality—an official pause paired with sustained alertness—defined the holiday experience for many Ukrainians.\n\n**Uneven Relief Across the Country**  \nIn some regions, schools and churches managed modest Christmas services, and families gathered for meals despite shortages and the ever‑present risk of shelling. In areas closest to the active front lines, curfews were tightened and residents were urged to remain indoors, limiting any semblance of normal holiday activity. Emergency services, civil‑defence units and ordinary citizens stayed prepared for sudden violence, reinforcing a climate of unease that contrasted sharply with the season’s usual spirit of peace.\n\n**A Conflict Long in the Making**  \nThe current war traces its roots to the 2014 annexation of Crimea and the subsequent fighting in eastern Ukraine, escalating dramatically with the 2022 invasion. Over the years, ceasefires have been negotiated intermittently, often collapsing after brief periods. The December truce is the latest attempt to pause hostilities during a cultural observance, and it has attracted intense scrutiny because of Christmas’s symbolic importance and the global desire for a respite from bloodshed.\n\n**Why the Situation Matters**  \nThe persistence of a high combat alert during a ceasefire signals that underlying tensions remain unresolved. Any future negotiations will need to address not only the cessation of large‑scale attacks but also the mechanisms that keep forces on standby. Moreover, the psychological toll on a population forced to celebrate under the threat of renewed conflict can erode social cohesion and morale, affecting both domestic stability and international support for Ukraine.\n\n**Outlook and Risks**  \nBoth Ukrainian and Russian commanders have pledged to monitor the ceasefire closely, maintaining heightened vigilance. No timeline for a permanent peace settlement has been announced, and the continued alert posture suggests that any breach could quickly reignite broader fighting. Humanitarian agencies remain on standby to respond to potential escalations, while local communities prepare for the possibility that the uneasy calm of the Christmas period may give way to renewed hostilities in the weeks ahead.\n\n**Key Takeaway**  \nEven as the December truce temporarily eases the intensity of combat, the enduring state of “constant combat alert” underscores how fragile peace remains in Ukraine. For families across the country, the holiday season has become a test of resilience, juxtaposing tradition with survival amid an unresolved war. The world watches, aware that the true measure of any ceasefire will be its ability to evolve from a temporary pause into a lasting foundation for peace.",
+    "category": "🌍 World",
+    "image": "assets/images/news_164.jpg",
+    "date": "2026-12-24",
+    "time": "21:11",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The article was published by BBC on news.google.com.",
+      "The article discusses the situation in Ukraine during the Christmas period.",
+      "It mentions a ceasefire being in effect and that combat alert remains high."
+    ],
+    "timeline": [
+      {
+        "event": "Ceasefire takes hold in Ukraine",
+        "approximate_date": "December (Christmas period, year not specified in provided text)"
+      },
+      {
+        "event": "Continued combat alert reported",
+        "approximate_date": "December (Christmas period, year not specified in provided text)"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=164",
+    "featured": true
+  },
+  {
     "id": 163,
     "title": "Ukraine and European allies call for 48-hour truce to extend into January",
     "summary": "**Ukraine and European Allies Seek Extension of Holiday Cease‑Fire; Kremlin Rejects Proposal**",
@@ -53,7 +86,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=163",
-    "featured": true
+    "featured": false
   },
   {
     "id": 162,

@@ -1,5 +1,29 @@
 [
   {
+    "id": 162,
+    "title": "Drone restrictions introduced at over 150 UK defence sites",
+    "summary": "**UK Introduces Anti‑Drone Zones at Defence and Military Sites**",
+    "content": "**UK Introduces Anti‑Drone Zones at Defence and Military Sites**\n\nLondon – The United Kingdom has designated anti‑drone zones at more than 150 defence and military locations, making any unauthorised drone flight within these areas a criminal offence. The move, reported by BBC, Sky News, inkl, UK Defence Journal and Yahoo News UK, responds to a sharp rise in drone activity near sensitive installations.\n\nSecurity officials say the number of recorded drone incidents involving defence sites climbed to 340 in 2026, heightening concerns about surveillance, espionage and potential disruption of critical operations. By criminalising unauthorised flights in the newly defined zones, the government aims to deter hostile actors and protect assets vital to national security.\n\nThe zones cover a broad spectrum of sites, including air bases, naval yards and intelligence facilities. Within each zone, remotely piloted aircraft may be operated only with explicit permission. Breaches will be prosecuted under existing criminal law, and enforcement powers have been granted to the relevant authorities to intervene, seize equipment and pursue legal action against violators. Officials also indicated that the network of protected areas could be expanded if further threats emerge.\n\nThe policy reflects growing anxiety over the accessibility of commercial drone technology. While drones serve legitimate civilian purposes, their low cost, ease of use and high‑resolution imaging capabilities make them attractive tools for illicit surveillance. Several recent unauthorised incursions near defence sites have prompted calls for stronger regulatory measures, and the anti‑drone zones represent the latest effort to align the legal framework with the evolving threat landscape.\n\nExperts note that the measure has implications beyond the protection of military assets. Clear legal boundaries send a strong signal to domestic hobbyists and foreign actors that attempts to gather intelligence or interfere with defence operations will be met with swift prosecution. The criminalisation also gives law‑enforcement agencies a clearer mandate to act, potentially narrowing the window for hostile surveillance or sabotage.\n\nEnforcement begins immediately, with patrols and monitoring equipment deployed to the designated zones. Authorities have said the list of protected sites will be reviewed regularly and may be expanded based on future incident patterns. No specific timetable for additional designations has been disclosed, but the new framework allows for rapid response to emerging vulnerabilities.\n\nIn summary, the establishment of anti‑drone zones at over 150 defence and military locations marks a decisive shift in the United Kingdom’s approach to aerial security. By criminalising unauthorised drone flights and preparing for broader enforcement, the policy seeks to curb the rising number of incidents, safeguard critical infrastructure and reinforce the nation’s overall defence posture.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_162.jpg",
+    "date": "2026-12-24",
+    "time": "07:15",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The United Kingdom has introduced drone restrictions/anti‑drone zones at more than 150 defence or military locations.",
+      "Unauthorised drone flights at these sites are now criminalised.",
+      "The policy is reported by BBC, Sky News, inkl, UK Defence Journal and Yahoo News UK."
+    ],
+    "timeline": [],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=162",
+    "featured": true
+  },
+  {
     "id": 161,
     "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
     "summary": "**Christmas Cease‑Fire in Ukraine Faces Immediate Violations Amid Ongoing Russian Strikes**",
@@ -55,7 +79,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=161",
-    "featured": true
+    "featured": false
   },
   {
     "id": 160,

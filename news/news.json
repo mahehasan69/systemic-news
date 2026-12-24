@@ -1,5 +1,61 @@
 [
   {
+    "id": 163,
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "summary": "**Ukraine and European Allies Seek Extension of Holiday Cease‑Fire; Kremlin Rejects Proposal**",
+    "content": "**Ukraine and European Allies Seek Extension of Holiday Cease‑Fire; Kremlin Rejects Proposal**\n\nKyiv and a coalition of European partners have called for the limited 48‑hour cease‑fire, originally set to end in late December, to be prolonged into January. The appeal comes amid the Christmas and Orthodox‑Christmas holidays and runs parallel to Ukrainian President Volodymyr Zelenskyy’s separate request for a two‑week pause in fighting. Both initiatives are presented as humanitarian measures aimed at reducing civilian casualties and facilitating aid delivery during a period of heightened vulnerability.\n\nThe request was reported by a wide range of international outlets, including the BBC, Reuters, Deutsche Welle, The Guardian, Al Jazeera, Yahoo, Euronews, Politico and The Independent. According to these sources, Ukrainian officials and their European allies presented a unified stance, arguing that the temporary halt should be lengthened to cover the holiday season. The Guardian highlighted Zelenskyy’s appeal for a two‑week cessation to allow families to observe Christmas and to enable humanitarian corridors to operate with reduced risk.\n\nMoscow has publicly dismissed the proposal. The BBC noted that Russian officials rejected any extension of the 48‑hour truce, insisting that the pause remain confined to its original timeframe. Al Jazeera added that both Moscow and Kyiv have accused each other of violating the cease‑fire during the holidays, underscoring the fragility of the lull and the deep mistrust that continues to shape the conflict.\n\nThe humanitarian rationale for an extended cease‑fire centers on civilian safety and the urgent need for aid. The holiday season typically sees increased civilian movement and the concentration of vulnerable populations, making any escalation especially perilous. Ukrainian authorities hope a longer pause will lower the risk of civilian deaths and create a window for humanitarian organizations to deliver food, medical supplies and other essential assistance to besieged areas. European allies have framed the extension as a moral imperative consistent with international humanitarian law.\n\nThe divergent responses from Kyiv and Moscow highlight the broader diplomatic impasse that defines the war. While Ukraine and its Western partners are willing to explore temporary de‑escalation measures, the Kremlin’s outright rejection signals a reluctance to concede any additional pause that could be perceived as weakening its strategic position. This stalemate has immediate implications for civilians caught in the crossfire and for the operational capacity of aid agencies in the region.\n\nLooking ahead, analysts expect diplomatic channels involving Ukraine, Russia and European mediators to become active after the holiday period. Negotiations could focus on the truce’s duration and conditions, with monitoring bodies and international observers poised to track any shifts in Moscow’s stance or concrete commitments from Kyiv and its allies.\n\nIn sum, the push to extend the 48‑hour cease‑fire into January underscores the acute humanitarian pressures facing Ukraine during the Christmas season and the complex interplay of diplomatic overtures and entrenched positions. Although the Kremlin has so far dismissed the proposal, continued advocacy by Ukraine and European partners keeps the prospect of a longer truce on the international agenda, with potential ramifications for both humanitarian relief and the broader trajectory of the conflict.",
+    "category": "🌍 World",
+    "image": "assets/images/news_163.jpg",
+    "date": "2026-12-24",
+    "time": "15:36",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "Ukraine and European allies publicly requested that the existing 48‑hour cease‑fire be extended into January.",
+      "Ukrainian President Volodymyr Zelenskyy called for a two‑week Christmas cease‑fire.",
+      "The calls were made during the Christmas/Orthodox‑Christmas holiday period.",
+      "Multiple news outlets (BBC, Reuters, DW, The Guardian, Al Jazeera, Yahoo, Euronews, Politico, The Independent) reported the same request.",
+      "Al Jazeera reported that Russia and Ukraine accused each other of cease‑fire violations during the holiday period.",
+      "BBC reported that the Kremlin dismissed the calls to extend the 48‑hour truce."
+    ],
+    "timeline": [
+      {
+        "event": "Call for 48‑hour truce extension into January",
+        "approximate_date": "Late December 2023 (holiday period)",
+        "sources": [
+          "BBC",
+          "Reuters",
+          "DW",
+          "The Guardian",
+          "Yahoo",
+          "Euronews",
+          "Politico",
+          "The Independent"
+        ]
+      },
+      {
+        "event": "Zelenskyy’s appeal for a two‑week Christmas cease‑fire",
+        "approximate_date": "Late December 2023 (Christmas period)",
+        "sources": [
+          "The Guardian"
+        ]
+      },
+      {
+        "event": "Kremlin’s dismissal of the extension request",
+        "approximate_date": "Late December 2023 (following the calls)",
+        "sources": [
+          "BBC"
+        ]
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=163",
+    "featured": true
+  },
+  {
     "id": 162,
     "title": "Drone restrictions introduced at over 150 UK defence sites",
     "summary": "**UK Introduces Anti‑Drone Zones at Defence and Military Sites**",
@@ -21,7 +77,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=162",
-    "featured": true
+    "featured": false
   },
   {
     "id": 161,

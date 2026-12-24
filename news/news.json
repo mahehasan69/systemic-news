@@ -1,5 +1,63 @@
 [
   {
+    "id": 161,
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+    "summary": "**Christmas Cease‑Fire in Ukraine Faces Immediate Violations Amid Ongoing Russian Strikes**",
+    "content": "**Christmas Cease‑Fire in Ukraine Faces Immediate Violations Amid Ongoing Russian Strikes**\n\nA U.S.‑brokered two‑day Christmas truce was slated to begin at 23:01 Kyiv time on 24 December 2023. On the very day the pause was to start, Russian forces launched a coordinated wave of attacks across Ukraine that killed at least 14 and possibly as many as 19 civilians and set the Kyiv office of the International Red Cross ablaze.\n\n**Violence on the Eve of the Truce**\n\nFrom roughly 08:00 to 20:00 Kyiv time, Russian missiles and artillery struck both military and civilian targets nationwide. By 20:00, media reports were confirming a civilian death toll in the 14‑19 range. The scheduled cease‑fire time passed while combat continued, prompting some broadcasters, such as CBC, to note that the truce had not yet begun. Other outlets, however, reported that the pause was observed as planned, underscoring the confusion surrounding its implementation.\n\n**Red Cross Office Hit on Christmas Day**\n\nThe next day, 25 December, a Russian strike hit the International Red Cross office in Kyiv, igniting a fire that destroyed the facility, according to France 24. The attack on a humanitarian site highlighted the difficulty of enforcing a cease‑fire in a conflict where front‑line positions and civilian infrastructure are often intermingled.\n\n**Ukrainian Skepticism**\n\nUkrainian officials and the public have described the truce as “rare and fragile,” questioning whether Russian commanders received the cease‑fire directive or chose to ignore it. The civilian casualties and the Red Cross attack have reinforced doubts that a short‑term pause can be sustained without robust monitoring.\n\n**Diplomatic Implications**\n\nThe Christmas cease‑fire was intended as a humanitarian gesture, giving families a brief respite after two years of relentless fighting that began with Russia’s invasion in February 2022. Its partial observance may serve as a barometer for the broader diplomatic environment. If the truce can be upheld, even imperfectly, it could open a window for negotiations on a longer or formalised cease‑fire involving additional international actors. Conversely, the apparent breaches may harden Ukrainian resolve to reject future limited pauses that lack concrete security guarantees.\n\n**Outlook Through 26 December**\n\nThe cease‑fire is scheduled to run through 26 December, provided both sides adhere to the terms. Ukrainian authorities say they will monitor compliance closely and are prepared to respond to any violations. Although no formal international observers are on the ground, their assessments of the truce’s effectiveness are expected to inform future diplomatic initiatives. The United States, which brokered the holiday pause, is likely to engage both Kyiv and Moscow in the coming days to discuss the possibility of a more durable cessation of hostilities.\n\n**Key Takeaway**\n\nThe Christmas cease‑fire, while symbolically important, remains fragile and unevenly observed. Continued civilian casualties and the targeting of humanitarian infrastructure demonstrate the challenges of imposing a temporary halt in a war where front‑line dynamics shift rapidly and mutual trust is minimal. The episode underscores the need for stronger verification mechanisms and broader international involvement if future cease‑fires are to move beyond symbolic gestures and become effective tools for reducing civilian suffering in Ukraine.",
+    "category": "🌍 World",
+    "image": "assets/images/news_161.jpg",
+    "date": "2026-12-24",
+    "time": "00:08",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A Christmas ceasefire (holiday truce) was scheduled to begin in Ukraine on Christmas Eve 2023",
+      "The ceasefire was set for a two‑day period",
+      "The ceasefire was to start at 11:01 p.m. Kyiv time",
+      "Russian forces carried out large‑scale attacks on Ukrainian targets on the day the ceasefire was to begin",
+      "The attacks resulted in civilian deaths (reports of at least 14, 17, or 19 killed)",
+      "Ukrainians expressed skepticism about the U.S.-brokered ceasefire",
+      "A Russian attack set the Kyiv offices of the International Red Cross ablaze",
+      "The truce was described by multiple outlets as rare and fragile"
+    ],
+    "timeline": [
+      {
+        "date": "2023-12-24",
+        "time": "~08:00‑20:00 Kyiv time",
+        "event": "Russian forces launch large‑scale attacks across Ukraine, including a deadly barrage"
+      },
+      {
+        "date": "2023-12-24",
+        "time": "~20:00 Kyiv time",
+        "event": "Reports emerge of civilian deaths (14‑19 killed) from the attacks"
+      },
+      {
+        "date": "2023-12-24",
+        "time": "23:01 Kyiv time",
+        "event": "Scheduled start of the Christmas ceasefire (11:01 p.m. Kyiv time)"
+      },
+      {
+        "date": "2023-12-24",
+        "time": "23:30+ Kyiv time",
+        "event": "CBC notes the ceasefire start time had already passed; other outlets report the ceasefire began"
+      },
+      {
+        "date": "2023-12-25",
+        "event": "Two‑day ceasefire period continues; Ukrainian officials and public express skepticism"
+      },
+      {
+        "date": "2023-12-25",
+        "event": "Red Cross office in Kyiv is hit by a Russian attack and set ablaze (reported by France 24)"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=161",
+    "featured": true
+  },
+  {
     "id": 160,
     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
     "summary": "**Russian Strikes Surge on the Eve of Ukraine’s First Christmas Ceasefire**",
@@ -26,7 +84,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=160",
-    "featured": true
+    "featured": false
   },
   {
     "id": 159,

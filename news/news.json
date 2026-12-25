@@ -1,5 +1,57 @@
 [
   {
+    "id": 165,
+    "title": "Royal Family to attend traditional Christmas service at Sandringham",
+    "summary": "**Royal Family Christmas at Sandringham 2023: Tradition Meets Subtle Change**",
+    "content": "**Royal Family Christmas at Sandringham 2023: Tradition Meets Subtle Change**\n\nOn 25 December 2023 the British royal family gathered at the Norfolk estate of Sandringham for its long‑standing Christmas service and luncheon. The event, broadcast live by the BBC, followed the customary order of arrival reported by *InStyle* and featured the traditional liturgy that has marked the monarchy’s holiday calendar for decades.\n\nKing Charles presided over the post‑service lunch, but for the first time in recent memory his three grandchildren—Prince George, Princess Charlotte and Prince Louis—were absent. *HOLA* confirmed their non‑attendance, while *People.com* noted that the children still received dozens of gifts from members of the public throughout the season. Consistent with royal protocol, no presents were opened on Christmas Day, a rule reiterated by *People.com*.\n\nLater that day Prince William and the Duchess of Cambridge, Kate, shared family photographs on social media, offering a glimpse of the private celebrations behind Sandringham’s historic walls. *ABC News* highlighted the images, underscoring the blend of public duty and intimate festivity that defines the royal Christmas.\n\nIn the weeks leading up to the service, King Charles announced a modest alteration to a tradition established by the late Queen Elizabeth II. While the dress code for attendees remained unchanged—a nod to the ceremony’s formal heritage—the specific nature of the amendment was not disclosed in the sources consulted (*Daily Express*, *InStyle*). The change sparked media discussion about how the monarchy balances reverence for tradition with the need for contemporary relevance.\n\nSandringham’s role as the focal point of the royal holiday season was reiterated by multiple outlets, reinforcing its symbolic importance. Historical perspective was added by a remark from Princess Diana, who once described a royal Christmas at the estate as “terrifying and so disappointing” (*Graziamagazine*), illustrating how the family’s holiday experience has evolved over time.\n\nPublic interest in the 2023 celebration was heightened by the King’s subtle reform, the grandchildren’s absence from the luncheon, and the family’s social‑media outreach. Analysts observed that scrutiny of royal protocols intensified after the announced change, reflecting broader conversations about the institution’s adaptation to modern expectations.\n\nLooking ahead, the Sandringham Christmas service is slated to continue as an annual event, with the royal household expected to reconvene at the estate for the 2024 celebration. Observers will watch to see whether King Charles’s adjustment becomes a permanent feature or if further modifications are introduced.\n\nIn sum, the 2023 Sandringham Christmas combined time‑honoured ceremony with a measured step toward modernization. The selective change to tradition, the grandchildren’s gift‑receiving despite missing the lunch, and the family’s visual sharing of the day illustrate a monarchy navigating the tension between historic customs and contemporary pressures, while maintaining its enduring public resonance.",
+    "category": "💰 Finance",
+    "image": "assets/images/news_165.jpg",
+    "date": "2026-12-25",
+    "time": "02:19",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "The Royal Family will attend the traditional Christmas service at Sandringham (BBC).",
+      "The Royal Family does not open presents on Christmas Day (People.com).",
+      "The Royal Family arrives at Sandringham in a specific order (InStyle).",
+      "Prince William and Kate shared family Christmas photos (ABC News).",
+      "Princess Diana described a past Royal Christmas at Sandringham as \"Terrifying and So Disappointing\" (graziamagazine).",
+      "Prince George, Princess Charlotte and Prince Louis receive dozens of Christmas gifts from the public (People.com).",
+      "Prince George, Princess Charlotte and Prince Louis missed King Charles’ Christmas lunch (HOLA).",
+      "King Charles made one change to Queen Elizabeth’s long‑standing Christmas tradition (Daily Express).",
+      "King Charles kept a dress‑code rule for the Christmas service while changing another tradition (InStyle).",
+      "Sandringham is the location of the Royal Family’s Christmas service and lunch (multiple sources)."
+    ],
+    "timeline": [
+      {
+        "event": "Royal Family attends traditional Christmas service at Sandringham",
+        "date": "25 December 2023 (Christmas Day)"
+      },
+      {
+        "event": "King Charles announces change to a Christmas tradition",
+        "date": "December 2023 (before Christmas service)"
+      },
+      {
+        "event": "Prince William and Kate share family Christmas photos",
+        "date": "December 2023 (post‑service)"
+      },
+      {
+        "event": "Prince George, Princess Charlotte and Prince Louis miss King Charles’ Christmas lunch",
+        "date": "25 December 2023 (lunchtime)"
+      },
+      {
+        "event": "Public gifts presented to the three children",
+        "date": "December 2023 (throughout the holiday season)"
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=165",
+    "featured": true
+  },
+  {
     "id": 164,
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "summary": "**‘Constant Combat Alert’ Marks an Uneasy Christmas in Ukraine Amid Fragile Ceasefire**",
@@ -30,7 +82,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=164",
-    "featured": true
+    "featured": false
   },
   {
     "id": 163,

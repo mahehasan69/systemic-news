@@ -1,5 +1,41 @@
 [
   {
+    "id": 167,
+    "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+    "summary": "**King Charles III Calls for “Selfless Humanity” in Christmas Broadcast Amid Growing AI Debate**",
+    "content": "**King Charles III Calls for “Selfless Humanity” in Christmas Broadcast Amid Growing AI Debate**\n\nLondon – In his annual Christmas address, aired on December 25, 2023, King Charles III warned that the rapid advance of technology and artificial intelligence must not eclipse what he described as the “light of humanity.” The speech, recorded earlier in December at the monarch’s Highgrove estate, marked the first time the private residence was used for the traditional message.\n\nSpeaking in a tone that blended solemnity with optimism, the king highlighted the “white heat” of technological change and urged citizens to safeguard compassion, empathy and moral responsibility as digital tools become ever more embedded in daily life. He cautioned that unchecked progress in AI and related technologies could erode core human values, insisting that these qualities must remain the guiding light for societies navigating a tech‑driven future.\n\nCharles’s remarks echo a broader public conversation in the United Kingdom about the speed at which AI systems are being integrated into work, education and personal communication. Over recent months, policymakers, industry leaders and civil‑society groups have called for clearer ethical frameworks and stronger regulation of AI development. The monarch’s appeal adds a moral dimension to those discussions, emphasizing that technological advancement should serve, rather than supplant, human dignity.\n\nRoyal Christmas messages have traditionally provided a platform for the sovereign to address pressing social issues—from peace and poverty to climate change. This year’s focus on technology continues that tradition and aligns with the king’s long‑standing advocacy for responsible innovation and environmental stewardship. By framing the issue in terms of “selfless humanity,” Charles linked the ethical use of AI to broader themes of community, stewardship and the common good—issues that have featured prominently in his public engagements since his accession.\n\nThe broadcast is expected to influence ongoing debates about AI ethics and regulation across the United Kingdom. Lawmakers have already signalled an intent to review existing frameworks, and the king’s call may accelerate calls for comprehensive policy measures that balance innovation with safeguards for human rights and societal well‑being. Advocacy groups have welcomed the royal endorsement, noting that high‑profile attention can help translate abstract concerns into concrete legislative action.\n\nIn the weeks ahead, the conversation sparked by the Christmas address is likely to move from the media sphere into parliamentary committees, industry roundtables and academic forums. Stakeholders are expected to propose specific guidelines on transparency, accountability and bias mitigation in AI systems, while civil‑society organisations may push for public consultations to ensure diverse voices shape the regulatory landscape.\n\nThe key takeaway from Charles III’s Christmas broadcast is a reminder that technological progress, however transformative, must be anchored in human values. By invoking the “light of humanity” and warning against the “white heat” of unchecked innovation, the monarch called for a collective resolve to keep compassion, responsibility and ethical stewardship at the heart of the digital age. As the United Kingdom and the global community grapple with the implications of AI, the royal appeal underscores the enduring relevance of moral leadership in shaping a future where technology enhances, rather than eclipses, the human spirit.",
+    "category": "🤖 AI & Technology",
+    "image": "assets/images/news_167.jpg",
+    "date": "2026-12-25",
+    "time": "22:41",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "King Charles III delivered his annual Christmas message in 2023.",
+      "The message was recorded and broadcast on Christmas Day (December 25, 2023).",
+      "He warned that technology, including artificial intelligence, must not eclipse the \"light of humanity\".",
+      "He referred to the rapid pace of technological change as a \"white heat\" that must be managed.",
+      "He called for \"selfless humanity\" and urged people to retain human values amid technological advances.",
+      "The broadcast was delivered from his home at Highgrove, marking the first time he recorded the message there."
+    ],
+    "timeline": [
+      {
+        "date": "December 2023 (recording)",
+        "event": "King Charles III records his Christmas message at Highgrove."
+      },
+      {
+        "date": "December 25, 2023",
+        "event": "Recorded message is broadcast to the public as the annual Christmas address."
+      }
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=167",
+    "featured": true
+  },
+  {
     "id": 166,
     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
     "summary": "**Ukraine‑Russia Christmas Truce Holds Amid Pope’s Call for “Peace of Christmas”**",
@@ -40,7 +76,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=166",
-    "featured": true
+    "featured": false
   },
   {
     "id": 165,

@@ -1,5 +1,38 @@
 [
   {
+    "id": 168,
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "summary": "**Russian Missile Strikes Hit Kyiv Hours After Christmas Ceasefire Ends**",
+    "content": "**Russian Missile Strikes Hit Kyiv Hours After Christmas Ceasefire Ends**\n\nA wave of Russian missile attacks struck Kyiv within hours of the expiration of a 48‑hour Christmas ceasefire, shattering the brief pause in fighting and prompting urgent warnings from the city’s mayor. The strikes, reported by a broad coalition of international news outlets, damaged residential blocks and critical infrastructure, reigniting tensions that both Moscow and Kyiv claim were already being breached during the truce.\n\nThe ceasefire was announced on 25 December 2023 as a humanitarian gesture for the holiday season. According to Deutsche Welle, it began at midnight on Christmas Day and was scheduled to conclude on 27 December. As the agreed period drew to a close, Kyiv’s mayor publicly warned that a ballistic missile attack was imminent. Within minutes to a few hours after the ceasefire formally expired, outlets including the BBC, Al Jazeera, CBS, The Times and others reported that Russian forces launched missiles toward the Ukrainian capital.\n\nThe strikes hit a mix of civilian and strategic targets. The Kyiv Independent documented damage to residential buildings and noted hits on infrastructure that supports essential city services. Monitoring by NewsCord indicates that at least thirty news organizations covered the incident, underscoring its rapid global dissemination. In the immediate aftermath, the mayor relayed the extent of the damage, urged residents to remain vigilant, and warned that further attacks were possible.\n\nBoth Russian and Ukrainian officials have already exchanged accusations of ceasefire violations. Ukrainian authorities contend that the missile barrage represents a clear breach of the truce, while Russian representatives have suggested that Ukraine failed to uphold its side of the agreement. The mutual blame reflects a broader pattern of distrust that has complicated previous attempts at temporary pauses in fighting and raises questions about the enforceability of humanitarian gestures when strategic objectives remain at odds.\n\nThe significance of the post‑truce attacks extends beyond the physical damage. The resumption of hostilities at the end of a holiday ceasefire sends a stark signal to the international community that diplomatic overtures remain fragile. Humanitarian agencies have warned that renewed strikes on residential areas exacerbate civilian suffering and complicate aid delivery, while attacks on critical infrastructure threaten to disrupt essential services for Kyiv’s population.\n\nAnalysts anticipate a heightened risk of additional missile launches now that the formal ceasefire window has closed. Diplomatic channels are expected to be activated in an effort to negotiate a new temporary truce, though the willingness of either side to pause combat remains uncertain. International media continue to monitor and report on the humanitarian impact in Kyiv, providing real‑time updates that may influence foreign‑policy responses and potential aid initiatives.\n\nThe episode serves as a reminder that even brief, well‑intentioned pauses in warfare can be swiftly undone when underlying strategic calculations shift. While the Christmas ceasefire offered a momentary respite for civilians, its abrupt termination and the ensuing missile attacks underscore the volatility of the front line and the precariousness of any negotiated lull. The coming weeks will test whether diplomatic efforts can restore a measure of calm or whether Kyiv will face further escalations in the absence of a binding truce.",
+    "category": "🌍 World",
+    "image": "assets/images/news_168.jpg",
+    "date": "2026-12-26",
+    "time": "02:53",
+    "reading_time": "3 min read",
+    "author": "SYSTEMIC NEWS",
+    "confidence": 50,
+    "facts": [
+      "A missile attack on Kyiv was reported by multiple outlets after the Christmas ceasefire expired.",
+      "The Kyiv mayor publicly warned of a ballistic missile attack as the ceasefire ended.",
+      "The ceasefire was described as a 48‑hour Christmas truce in several reports.",
+      "Russia launched missiles targeting Kyiv shortly after the truce ended, according to BBC, Al Jazeera, CBS, The Times, and other sources.",
+      "The attacks struck residential buildings and critical infrastructure in Kyiv, as reported by The Kyiv Independent.",
+      "The event was covered by at least 30 different news outlets (NewsCord).",
+      "Both Russian and Ukrainian officials accused each other of violating the ceasefire."
+    ],
+    "timeline": [
+      "December 25, 2023 (Christmas) – A 48‑hour ceasefire between Russia and Ukraine begins (as reported by DW).",
+      "December 27, 2023 – The ceasefire expires.",
+      "Shortly after expiration (minutes to hours) – Multiple sources report missile attacks on Kyiv (BBC, Al Jazeera, CBS, The Times, etc.).",
+      "Following the attacks – Kyiv mayor issues warnings and reports damage to residential buildings and infrastructure (Kyiv Independent, Newsweek)."
+    ],
+    "sources": [
+      "news.google.com"
+    ],
+    "url": "article.html?id=168",
+    "featured": true
+  },
+  {
     "id": 167,
     "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
     "summary": "**King Charles III Calls for “Selfless Humanity” in Christmas Broadcast Amid Growing AI Debate**",
@@ -33,7 +66,7 @@
       "news.google.com"
     ],
     "url": "article.html?id=167",
-    "featured": true
+    "featured": false
   },
   {
     "id": 166,
